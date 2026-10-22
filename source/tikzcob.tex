@@ -320,6 +320,12 @@
     \coordinate (-rightelbow) at ($(-mid) + (0.25,0.1)$);
     \coordinate (-leftelbow) at ($(-mid) + (-0.25,-0.1)$);
   },
+  zigzag2/.pic = {
+    \draw (0,0)--(-0.7,0) [elbow left] coordinate (-mid) [elbow right] --
+    +(-0.7,0) coordinate (-top2);
+    \coordinate (-rightelbow) at ($(-mid) + (-0.25,-0.1)$);
+    \coordinate (-leftelbow) at ($(-mid) + (0.25,0.1)$);
+  },
   cusp1/.pic = {
     %top
     \coordinate (-top1) at (0,0);

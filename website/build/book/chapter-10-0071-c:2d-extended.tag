@@ -22,7 +22,7 @@ Informally, an extended 2d TQFT is a theory in which we allow:
  and to each of those, assign corresponding algebraic data (to be specified later), subject to appropriate gluing laws. 
 </p>
 <p>
-As mentioned before, the natural language for this is the language of (weak) 2-categories: the 0-, 1-, and 2-dimensional manifolds and bordisms form a 2-category, which we will denote by $\mathbf{Bord}_2$; this category has a natural symmetric monoidal structure, given by disjoint union. Thus, we give the following preliminary definition. 
+As mentioned before, the natural language for this is the language of (weak) 2-categories: the 0-, 1-, and 2-dimensional manifolds and bordisms form a 2-category, which we will denote by $\mathbf{Bord}_2$; this 2-category has a natural symmetric monoidal structure, given by disjoint union. Thus, we give the following preliminary definition. 
 </p>
 <p>
 <article class="env-predefinition" id="">

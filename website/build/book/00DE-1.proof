@@ -8,7 +8,7 @@
     <div class="centered"><img class="includegraphics" src="/static/figures/c18-eqfig05.svg"></div>
 </div>
     <p>
-       We refer the reader to <span class="cite">[<a href="/bibliography/balsam-kirillov">balsam-kirillov</a>]</span> for the proof that so defined $\gamma $ satisfies $\gamma _{A\otimes B}=\gamma _ A\circ \gamma _ B$; another proof of centrality of $E$ is given in <span class="cite">[<a href="/bibliography/etingof-fusion">etingof-fusion</a>, <span class="postnote">Proposition 7.18.5</span>]</span>. 
+       We refer the reader to <span class="cite">[<a href="/bibliography/balsam-kirillov">balsam-kirillov</a>]</span> for the proof that the so-defined $\gamma $ satisfies $\gamma _{A\otimes B}=(\gamma _ A\otimes 1_ B)\circ (1_ A\otimes \gamma _ B)$; another proof of centrality of $E$ is given in <span class="cite">[<a href="/bibliography/etingof-fusion">etingof-fusion</a>, <span class="postnote">Proposition 7.18.5</span>]</span>. 
     <p>
       Construction of isomorphism $\gamma '$ is similar and is left to the reader. 
       <span class="qed">$\square$</span>

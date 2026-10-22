@@ -2,13 +2,38 @@
 \input{figpre.tex}
 \begin{document}
 $\displaystyle
-\begin{tikzpicture}[scale=0.7]
-    \draw[lightyellow] (-0.5,0) to[out = -90, in =90] (-1.5,-2)
-          -- (-0.5,-2) to[out = 90, in =90, looseness = 2] (0.5,-2)
-          -- (1.5, -2) to[out =90, in =-90] (0.5, 0)--cycle;
-    \draw[thick, ->] (-0.5,0) -- (0.5,0);
-    \draw[thick, ->](-1.5,-2) -- (-0.5,-2);
-    \draw[thick, ->](0.5,-2) -- (1.5,-2);
+\begin{aligned}
+\begin{aligned}
+  &\begin{tikzpicture}[vcenter]
+    \node (x) at (3,0) {$B$};
+    \node (y) at (0,0) {$B\otimes A\otimes B$};
+    % 1-morphisms
+    \draw[->, thick, bend left=35] (x) to
+                  node[below, scale=0.8] {$\coev\otimes 1_B$} (y);
+    \draw[->, thick, bend right=35] (x) to
+                  node[above,scale=0.8] {$1_B\otimes\tcoev$} (y);
+    % 2-morphism as a double arrow between the 1-morphisms
+    \draw[line width=0.6pt, double distance=1.5pt,->] (1.5,0.25) -- (1.5,-0.25)
+    node[midway, right] {$\Phi$};
   \end{tikzpicture}
+  =
+  \begin{tikzpicture}[vcenter]
+    \node (x) at (3,0) {$B$};
+    \node (y) at (0,0) {$B\otimes A\otimes B$};
+    % 1-morphisms
+    \draw[->, thick, bend left=35] (x) to
+                  node[below, scale=0.8] {$\coev\otimes 1_B$} (y);
+    \draw[->, thick, bend right=35] (x) to
+                  node[above,scale=0.8] {$1_B\otimes\tcoev$} (y);
+    % 2-morphism as a double arrow between the 1-morphisms
+    \draw[line width=0.6pt, double distance=1.5pt,->] (1.5,0.25) -- (1.5,-0.25)
+    node[midway, right] {$\Psi$};
+  \end{tikzpicture}\\
+  &\qquad \Phi =\bigl((1_B\otimes\eps_-)\circ 1\bigr)
+                \bigl(1\circ\be^{-1}\bigr)\\
+  &\qquad \Psi = \bigl(1\circ\tilde\be\bigr)
+                 \bigl((\tilde\eta_+\otimes 1_B)\circ  1\bigr)
+\end{aligned}
+\end{aligned}
 $
 \end{document}

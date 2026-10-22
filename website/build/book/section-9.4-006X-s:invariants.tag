@@ -13,6 +13,16 @@ Namely, let $M$ be a bimodule over an associative algebra $A$ (no further restri
  where $\operatorname{Hom}$ is computed in the category of $A$-bimodules, or equivalently, modules over $A^ e=A\otimes A^{\mathrm{op}}$. 
 </p>
 <p>
+We will sometimes use an alternative (non-standard) notation for the functor of coinvariants: 
+</p>
+<div class="equation" id="00JB">
+    <span class="equation-label"><a href="/tag/00JB" data-tag="00JB">9.4.4</a></span>
+    <div>\begin{equation} \label{e:circtensor} \setbox 0\hbox{\large $\circlearrowleft $} \rlap {\hbox to\wd 0{\hss $\times $\hss }}\box 0_ A M = M_ A = M/\langle am-ma\rangle , \end{equation}</div>
+</div>
+<p>
+ expressing the idea that this is “cyclic tensor product over $A$”. 
+</p>
+<p>
 Standard results of algebra show that the functor of invariants is left exact, and the functor of coinvariants is right exact. The corresponding derived functors are called <em>Hochschild (co)homology</em> of $A$ with coefficients in $M$ (see, e.g., <span class="cite">[<a href="/bibliography/pierce">Pie1982</a>, <span class="postnote">Section 11.1</span>]</span>): 
 </p>
 <div class="equation">
@@ -25,7 +35,7 @@ Standard results of algebra show that the functor of invariants is left exact, a
   \begin{align*}  HH^0(A)& =A^{(A)}=z(A),\\  HH_0(A)& =A_{(A)}= A/[A,A]. \end{align*}
 </div>
 <p>
-For a general associative algebra, there is no relation between the functors of invariants and coinvariants. However, if $A$ is a symmetric separable Frobenius algebra, things are simplified. Namely, consider the map $p\colon M\to M$ given by 
+For a general associative algebra, there is no relation between the functors of invariants and coinvariants. However, if $A$ is a separable symmetric Frobenius algebra, things are simplified. Namely, consider the map $p\colon M\to M$ given by 
 </p>
 <div class="equation">
   \[  m\mapsto \sum w^{-1} x_ imx^ i=\sum x_ imx^ i w^{-1}.  \]
@@ -43,21 +53,21 @@ For a general associative algebra, there is no relation between the functors of 
 Note that since the functor of invariants is left exact and the functor of coinvariants is right exact, this shows that for a separable symmetric Frobenius algebra, both functors are exact so that higher Hochschild (co)homology vanishes. 
 </p>
 <p>
-As an application, given a right $A$-module $M_ A$ and a left $A$-module ${}_ A N$, there are two versions of tensor product over $A$: 
+As an application, given a right $A$-module $M_ A$ and a left $A$-module ${}_ A N$, their tensor product over $\mathbf{k}$ is an $A$-bimodule. Applying to this bimodule the functors of (co)invariants, we get two versions of tensor product over $A$: 
 </p>
 <div class="equation" id="0070">
-    <span class="equation-label"><a href="/tag/0070" data-tag="0070">9.4.4</a></span>
-    <div>\begin{equation} \label{e:tensor-types} \begin{aligned}  M\otimes _ A N & = \operatorname{Coinv}(M\otimes N) = M \otimes N/\langle ma\otimes n- m\otimes an\rangle ,\\  M\otimes ^ A N & =\operatorname{Inv}(M\otimes N) \\ & =\bigl \{ x=\sum m_ i\otimes n_ i\in M\otimes N \;  | \; \sum m_ ia\otimes n_ i=\sum m_ i\otimes an_ i\bigr \} . \end{aligned} \end{equation}</div>
+    <span class="equation-label"><a href="/tag/0070" data-tag="0070">9.4.5</a></span>
+    <div>\begin{equation} \label{e:tensor-types} \begin{aligned}  M\otimes _ A N & = \setbox 0\hbox{\large $\circlearrowleft $} \rlap {\hbox to\wd 0{\hss $\times $\hss }}\box 0_ A (M\otimes N) = M \otimes N/\langle ma\otimes n- m\otimes an\rangle ,\\  M\otimes ^ A N & =(M\otimes N)^ A \\ & =\bigl \{ x=\sum m_ i\otimes n_ i\in M\otimes N \;  | \; \sum m_ ia\otimes n_ i=\sum m_ i\otimes an_ i\bigr \} . \end{aligned} \end{equation}</div>
 </div>
 <p>
- The first of these spaces (which is by far the more common) is a quotient of $M\otimes N$; the second is a subspace. As an immediate corollary of Lemma&#160;<a href="/tag/006Z" data-tag="006Z">9.4.1</a>, we see that for a separable symmetric Frobenius algebra, we have a canonical isomorphism $M \otimes _ A N \simeq M\otimes ^ A N$. 
+ The first of these spaces (which is by far the more common) is a quotient of $M\otimes N$; the second, commonly called <em>balanced product</em>, is a subspace. As an immediate corollary of Lemma&#160;<a href="/tag/006Z" data-tag="006Z">9.4.1</a>, we see that for a separable symmetric Frobenius algebra, we have a canonical isomorphism $M \otimes _ A N \simeq M\otimes ^ A N$. 
 </p>
 <p>
 <article class="env-exercise" id="00GB">
-  <p><a class="environment-identifier" href="/tag/00GB">Exercise <span data-tag="00GB">9.4.1</span>.</a> Let $A$ be an algebra, and let $M$ be a finite-dimensional $A$-bimodule. Recall that in this case, the dual vector space $M^*$ also has a canonical structure of $A$-bimodule, see Exercise&#160;<a href="/tag/003J" data-tag="003J">5.2.1</a>. </p>
+  <p><a class="environment-identifier" href="/tag/00GB">Exercise <span data-tag="00GB">9.4.1</span>.</a> Let $A$ be an algebra, and let $M$ be a finite-dimensional $A$-bimodule. Recall that in this case, the dual vector space $M^*$ also has a canonical structure of an $A$-bimodule, see Exercise&#160;<a href="/tag/003J" data-tag="003J">5.2.1</a>. </p>
   <p><ol>
   <li><p>
-Show that we have canonical isomorphisms $(M^*)_ A\simeq (M^ A)^*$, $(M^*)^ A\simeq (M^ A)_*$. 
+Show that we have canonical isomorphisms $(M^*)_ A\simeq (M^ A)^*$, $(M^*)^ A\simeq (M_ A)^*$. 
 </p>
 </li><li><p>
 Assume in addition that $A$ is a symmetric Frobenius algebra. Show that the following formula defines a non-degenerate bilinear pairing 
@@ -66,7 +76,7 @@ Assume in addition that $A$ is a symmetric Frobenius algebra. Show that the foll
   \begin{align*}  z(A)\otimes A/[A,A]& \to \mathbf{k}\\  z\otimes [a]& \mapsto \varepsilon (za). \end{align*}
 </div>
 <p>
- Deduce from this that the following formula defines a non-degenerate symmetric bilinear form on $A/[A,A]$: 
+ Deduce from this that if $A$ is a separable symmetric Frobenius algebra, then the following formula defines a non-degenerate symmetric bilinear form on $A/[A,A]$: 
 </p>
 <div class="equation">
   \[  ([a],[b])=\varepsilon (\sum ax_ ibx^ i)  \]
@@ -75,7 +85,7 @@ Assume in addition that $A$ is a symmetric Frobenius algebra. Show that the foll
  where $x_ i, x^ i$ are dual bases in $A$ with respect to Frobenius pairing. 
 </p>
 </li><li><p>
-Show that if $A$ is a symmetric Frobenius algebra, then $z(A)$ is automatically a commutative Frobenius algebra with the same counit. 
+Show that if $A$ is a separable symmetric Frobenius algebra, then $z(A)$ is automatically a commutative Frobenius algebra with the same counit. 
 </p>
 </li>
 </ol></p>

@@ -1,5 +1,5 @@
 <article class="env-definition" id="00HC">
-  <p><a class="environment-identifier" href="/tag/00HC">Definition <span data-tag="00HC">19.5.1</span>.</a> Let $D \in N$ be an embedded disk. We define a null graph $\boldsymbol {\Gamma } = c_1 \Gamma _1 + \cdots + c_ n \Gamma _ n \in \mathrm{VGraph}(N)$ to be a linear combination of clolored graphs in $N$ such that: </p>
+  <p><a class="environment-identifier" href="/tag/00HC">Definition <span data-tag="00HC">19.5.1</span>.</a> Let $D \in M$ be an embedded disk. We define a null graph $\boldsymbol {\Gamma } = c_1 \Gamma _1 + \cdots + c_ n \Gamma _ n \in \mathrm{VGraph}(M)$ to be a linear combination of clolored graphs in $M$ such that: </p>
   <p><ol>
   <li><p>
 $\Gamma $ is transerversal to $\partial D$ (i.e., no vertices of $\Gamma _ i$ are on the boundary of $D$ and edges of each $\Gamma _ i$ meet $\partial D$ transversally). 

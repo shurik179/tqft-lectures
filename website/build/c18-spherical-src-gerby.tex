@@ -18,9 +18,10 @@ $\bigoplus_{i\in \OC}\End(X_i)$. All our formulas will be independent of the
 choice of representatives.
 
 It is known that any pivotal category is monoidally equivalent to a strictly
-pivotal category, i.e., a category in which $V^{**}=V$. Therefore in most
-formulas below we will suppress $\de$, in the same way as when working with
-monoidal categories, we frequently suppress the associativity isomorphisms.
+pivotal category, i.e., a category in which $V^{**}=V$ and $\de=\id$. Therefore
+in most formulas below we will suppress $\de$, in the same way as when working
+with monoidal categories, we frequently suppress the associativity
+isomorphisms.
 
 
 
@@ -86,7 +87,7 @@ An example of such a diagram is shown in \firef{f:diagram2}.
 \begin{figure}[ht]
   \centering
   \includegraphics{figures/c18-fig02.svg}
-  \caption{An example of $\calC$-colored diagram}\label{f:diagram2}
+  \caption{An example of a $\calC$-colored diagram.}\label{f:diagram2}
 \end{figure}
 
 
@@ -117,7 +118,8 @@ $\Gamma_2$ on the right of $\Gamma_1$ in the same strip.
 \qquad\qquad
   \includegraphics{figures/c18-fig04.svg}
 
-\caption{Composition and tensor product of diagrams}
+\caption{Composition and tensor product of
+  diagrams.}\label{f:diagram-operations}
 \end{figure}
 
 
@@ -129,7 +131,7 @@ $\Gamma_2$ on the right of $\Gamma_1$ in the same strip.
   there is a unique way to assign to each $\calC$-colored diagram $\Gamma$ a
   morphism $F(\Gamma)\colon F_\ttop(\Gamma)\to F_\bbot(\Gamma)$ such that
   \begin{enumerate}
-    \item $F(\Gamma)$ only depends on isotopy class of $\Gamma$
+    \item $F(\Gamma)$ only depends on the isotopy class of $\Gamma$
     \item $F(\Gamma_2\circ \Gamma_1)=F(\Gamma_2) F(\Gamma_1)$
     \item $F(\Gamma_2\otimes \Gamma_1)=F(\Gamma_2)\otimes F(\Gamma_1)$
     \item For a diagram that consists of a single box colored by $\ph$ as in
@@ -195,10 +197,9 @@ $[X:X_i]$ by
 $$
   [X:X_i]=\dim \Hom(X_i, X).
 $$
-Semisimplicity immediately implies
-that then
+Semisimplicity immediately implies that
 $$
-  X\simeq \bigoplus_{\OC} n_i X_i, \quad n_i = [X:X_i].
+  X\simeq \bigoplus_{i\in\OC} n_i X_i, \quad n_i = [X:X_i].
 $$
 In fact, one has a stronger statement.
 \begin{lemma}\label{l:simple}
@@ -216,14 +217,14 @@ an involution $*$ on the set $\OC$ such that $X_i^*\simeq X_{i^*}$.
   Show that $[X_i\otimes X_j:\one]=\de_{i, j^*}$.
 \end{exercise}
 
-\begin{remark}
+\begin{remark}\label{r:no-identify-duals}
   It is tempting (and is frequently done in physics papers) to choose
   isomorphisms $X_{i}^*\simeq X_{i^*}$ and write $X_i^*=X_{i^*}$. However, this
   can lead to trouble, so we will not be doing this.
 \end{remark}
 
 
-We denote by $\dim X\in \kk$ dimension of an object $X\in \calC$ (see
+We denote by $d_X=\dim X\in \kk$ the dimension of an object $X\in \calC$ (see
 \deref{d:spherical}); in particular, we will use notation
 $$
 d_i=\dim X_i
@@ -237,16 +238,19 @@ for dimensions of simple objects. Obviously, $\dim \one =1$.
     \item For a simple $X=X_i$, its dimension $d_i$ is non-zero.
   \end{enumerate}
 \end{lemma}
+The proof is left to the reader as an exercise.
 
-\begin{remark}
-  In general, dimensions are not integers; for example, in so-called Fibonacci
-  category we have an object $X$ satisfying $X\otimes X\simeq X\oplus \one$,
-  which implies that $\dim X= (1\pm \sqrt{5})/2$. It can be shown, however, that
-  in a spherical fusion category dimensions are always algebraic integers (see
+\begin{remark}\label{r:dims-algebraic}
+  In general, dimensions are not integers; for example, in the so-called
+  Fibonacci category we have an object $X$ satisfying
+  $X\otimes X\simeq X\oplus \one$, which implies that
+  $\dim X= (1\pm \sqrt{5})/2$. It can be shown, however, that in a spherical
+  fusion category dimensions are always algebraic integers (see
   \cite[Corollary 4.7.13]{etingof-fusion}).
 \end{remark}
 
-\begin{definition}\index{dimension!of fusion category}
+\begin{definition}\label{d:dimension-category}
+  \index{dimension!of fusion category}
   The dimension of a spherical fusion category is defined by
   $$
     \dim(\calC)=\sum_{X\in \OC} d_X^2.
@@ -258,18 +262,18 @@ for dimensions of simple objects. Obviously, $\dim \one =1$.
   a finite group $G$. Then $\dim (\Rep G)=|G|$.
 \end{example}
 
-\begin{remark}
-  If $\calC$ is pivotal but not necessarily spherical, we can still define its
-  dimension by $\dim \calC=\sum d_X d_{X^*}$. Moreover, one can show that
-  $|X|^2=d_X d_{X^*}$ is independent of a choice of the pivotal structure and in
-  fact can be defined without using pivotal structure at all
-  (\cite[Section 7.21]{etingof-fusion}); thus, $\dim \calC$ is well-defined
-  for any fusion category. However, we will only be using it for spherical
-  categories.
+\begin{remark}\label{r:dimension-non-spherical}
+  If $\calC$ is a fusion category which is pivotal but not necessarily
+  spherical, we can still define its dimension by $\dim \calC=\sum d_X d_{X^*}$.
+  Moreover, one can show that $|X|^2=d_X d_{X^*}$ is independent of a choice of
+  the pivotal structure and in fact can be defined without using pivotal
+  structure at all (\cite[Section 7.21]{etingof-fusion}); thus, $\dim \calC$
+  is well-defined for any fusion category. However, we will only be using it for
+  spherical categories.
 \end{remark}
 
 \begin{theorem}\label{t:dim-nonzero}
-  Let $\calC$ be a pivotal fusion category over a field $\kk$ of
+  Let $\calC$ be a spherical fusion category over a field $\kk$ of
   characteristic zero. Then
   \begin{enumerate}
     \item $\dim \calC\ne 0$.
@@ -305,11 +309,11 @@ non-negative integers:
 $$
   [X_i][X_j]=\sum_k N_{ij}^k [X_k]
 $$
-(these constants are sometimes called the \emph{Clebsch--Gordan coefficients}).
-One can also turn the ring $\Gr(\calC)$ into an algebra over $\kk$ by defining
-$$
+(these constants are sometimes called the \emph{fusion coefficients}). One can
+also turn the ring $\Gr(\calC)$ into an algebra over $\kk$ by defining
+\begin{equation}\label{e:verlinde}
   \Gr_\kk(\calC)=\Gr(\calC)\otimes_\Z \kk,
-$$
+\end{equation}
 in other words, replacing the abelian group with basis $[X_i]$ by a vector space
 over $\kk$ with the same basis; in physics, this algebra is sometimes called the
 \emph{Verlinde algebra}\index{Verlinde algebra} of $\calC$.
@@ -325,7 +329,7 @@ over $\kk$ with the same basis; in physics, this algebra is sometimes called the
 \begin{exercise}\label{ec:virtual-regular}
   Let $\calC$ be a spherical fusion category. Let
   $\dd \in \Gr_\kk(\calC)$ be defined by
-  \begin{equation}\label{d:dd}
+  \begin{equation}\label{e:dd}
     \dd = \sum_{X\in \OC}d_X [X].
   \end{equation}
   Prove that then, for any $y \in \Gr_\kk(\calC)$, we have
@@ -345,15 +349,15 @@ Our next goal is to show that for spherical fusion categories, we can repeat
 many of the same constructions we did for Frobenius algebras. We begin with the
 most fundamental one, the Frobenius pairing.
 
-Recall that for a symmetric Frobenius algebra $A$, we have a counit $\eps\colon
-A\to \kk$ which gives rise to non-degenerate symmetric bilinear pairing
-$(a,b)=\tr(ab)$. More generally, for any $n\ge 1$ we defined the map
+Recall that for a symmetric Frobenius algebra $A$, we have a counit
+$\eps\colon A\to \kk$ which gives rise to a non-degenerate symmetric bilinear
+pairing $(a,b)=\eps(ab)$. More generally, for any $n\ge 1$ we defined the map
 \begin{align*} A^{\otimes n}&\to \kk\\ a_1\otimes\dots\otimes a_n &\mapsto \eps
 (a_1\dots a_n) \end{align*} which was invariant under cyclic permutation of
 arguments.
 
 It is easy to define an analog of this for spherical categories.
-\begin{definition}
+\begin{definition}\label{d:bracket-functor}
   Let $\calC$ be a spherical fusion category. We define the
   functor $\calC^{\boxtimes n}\to \vecf$ by
   $$
@@ -398,13 +402,13 @@ $\<\ \>\colon \calC^{\boxtimes S}\to \vecf$ for any cyclically ordered set $S$.
 For $\ph\in \<A_1\boxtimes\dots\boxtimes A_m, X\>$,
 $\psi \in \<X^*, B_1, \dots, B_n\>$ we can define their composition
 \begin{equation}\label{e:composition}
-  \ph\cc{X} \psi =(1\otimes\ev_X\otimes 1)\ph\otimes \psi\in
+  \ph\cc{X} \psi =(1\otimes\ev_{X^*}\otimes 1)(\ph\otimes \psi)\in
   \<A_1, \dots, A_m, B_1, \dots, B_n\>.
 \end{equation}
 In particular, taking direct sum over all simple $X$, we get a morphism
 \begin{equation}\label{e:contraction}
   \bigoplus_{X\in \OC}\<A_1, \dots, A_m, X\>\otimes \<X^*, B_1, \dots, B_n\>
-   \simeq \<A_1, \dots, A_m, B_1, \dots, B_n\>
+   \to \<A_1, \dots, A_m, B_1, \dots, B_n\>
 \end{equation}
 
 
@@ -425,7 +429,7 @@ non-degenerate pairing $\Hom_\calC(A,B)\otimes \Hom_\calC(A^*,B^*)\to \kk$
 defined by
 \begin{equation}\label{e:pairing}
 (\ph, \ph')=(\one\xto{\coev_A}A\otimes A^*\xto{\ph\otimes \ph'}
-  B\otimes B^*\xto{\ev_B}\one).
+  B\otimes B^*\xto{\ev_{B^*}}\one).
 \end{equation}
 In particular, this gives us a non-degenerate pairing
 \begin{equation}\label{e:dual}
@@ -444,7 +448,7 @@ and thus, functorial isomorphisms $\<A_1,\dots,A_n\>^*\simeq
   \end{equation}
   by
   $$
-    (\one\xto{\coev_A}A\otimes A^*\xto{\ph\otimes \ph'}X\otimes X^*)
+    (\one\xto{\coev_A}A\otimes A^*\xto{\ph\otimes \psi}X\otimes X^*)
     = (\ph, \psi)_X \cdot \coev_X
   $$
   (note that since $X$ is simple, Schur's lemma implies that the space
@@ -461,7 +465,7 @@ space $\< A_1\boxtimes\dots\boxtimes A_n\>=\Hom(\one, A_1\otimes\dots\otimes
 A_n)$, up to a canonical isomorphism, only depends on the cyclic order of $A_1,
 \dots, A_n$. Moreover, we have canonical isomorphisms
 $$
-   \Hom(A_1\otimes \dots A_k, B_1\otimes\dots\otimes B_m)\simeq
+   \Hom(A_1\otimes \dots\otimes A_k, B_1\otimes\dots\otimes B_m)\simeq
    \<B_1, \dots, B_m,
   A_k^*,\dots, A_1^*\>.
 $$
@@ -529,7 +533,7 @@ give it here in the form written down in \cite{kirillov-stringnet}.
 \begin{theorem}\label{t:evaluation-disk}
   There is a unique way to assign to every $\calC$-colored
   planar graph $\Ga$ in a disk $D\subset \R^2$ a vector
-  \begin{equation}
+  \begin{equation}\label{e:evaluation-disk}
     \<\Ga\>_D\in\<A_1^{\eps_1}\boxtimes\dots\boxtimes A_k^{\eps_k}\>
   \end{equation}
   where $A_1, \dots, A_k$ are colors of edges meeting the boundary
@@ -669,9 +673,8 @@ graph on the sphere.
   identify $S^2\setminus\{p\}\simeq \R^2$ and thus define
   $\<\Ga\>_{S^2\setminus\{p\}}\in \kk$.
 
-  Then so-defined $\<\Ga\>_{S^2\setminus\{p\}}$ does not depend on the choice
-  of point
-  $p$.
+  Then the so-defined $\<\Ga\>_{S^2\setminus\{p\}}$ does not depend on the
+  choice of point $p$.
 \end{lemma}
 Indeed, it suffices to show that the number $\<\Ga\>_{S^2\setminus\{p\}}$ does
 not
@@ -686,7 +689,7 @@ also explains the name).
 
 To simplify the future constructions, we introduce two additional conventions
 for working with colored graphs.
-\begin{convention}\label{c:summation_convention}
+\begin{convention}\label{conv:summation}
   If a colored graph contains a pair of
   vertices, one with outgoing edges labeled $A_1,\dots, A_n$ and
   the other with edges labeled $A_n^*,\dots, A_1^*$, and the vertices are
@@ -697,7 +700,7 @@ for working with colored graphs.
   are dual bases with respect to the pairing \eqref{e:dual}.
 \end{convention}
 
-\begin{convention}
+\begin{convention}\label{conv:regular-color}
   A dashed line in a colored graph will
   stand for the sum of all colorings of an edge by
   simple objects $i$, each taken with coefficient $d_i=\dim X_i$:
@@ -709,7 +712,7 @@ Using these conventions, we can formulate some properties of colored graphs.
   We have the following equalities \textup{(}here and below, equality of two
   colored graphs should be understood as equality $\<\Ga_1\>=\<\Ga_2\>$\textup{)}:
 
-  \begin{align}\includegraphics{figures/c18-eqfig04.svg}\end{align}
+  \begin{align}\label{e:dashed-loop}\includegraphics{figures/c18-eqfig04.svg}\end{align}
 \end{lemma}
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Canonical algebra}\label{s:canonical-alg}
@@ -725,7 +728,7 @@ obvious analog for spherical fusion categories.
   \end{equation}
   Then we have the following properties:
   \begin{enumerate}
-    \item So defined $E$ is independent of the choice of representatives of
+    \item The so-defined $E$ is independent of the choice of representatives of
     isomorphism classes of simple objects: different choices give canonically
     isomorphic objects $E$.
 
@@ -741,7 +744,7 @@ obvious analog for spherical fusion categories.
 \end{lemma}
  The proof  is straightforward; details can be found, e.g.,
   in \cite{balsam-kirillov}.
-\begin{remark}
+\begin{remark}\label{r:canonical-algebra}
   If we consider $E$ as an object in $\calC\boxtimes\calC^\mop$, then one can
   show that it has a canonical structure of an algebra in that category; this
   algebra is sometimes called the \emph{canonical algebra} of $\calC$, see
@@ -752,10 +755,9 @@ obvious analog for spherical fusion categories.
 
 We also have an analog of bicentrality (compare with \leref{l:bicentral}).
 \begin{lemma}\label{l:cat-bicentral}
-  Let $\calC$ be a spherical fusion categor, and let $E\in \calC\boxtimes\calC$
-  be defined by \eqref{e:spherical-E}. Then $E$ is bicentral:
-  for any $A\in \calC$, we have canonical
-  functorial isomorphisms
+  Let $\calC$ be a spherical fusion category, and let $E\in \calC\boxtimes\calC$
+  be defined by \eqref{e:spherical-E}. Then $E$ is bicentral: for any
+  $A\in \calC$, we have canonical functorial isomorphisms
     \begin{align*}
       \ga_A\colon \bigoplus (A\otimes X_i) \boxtimes X_i^* &\simeq
         \bigoplus X_i \boxtimes (X_i^* \otimes A)\\
@@ -764,25 +766,25 @@ We also have an analog of bicentrality (compare with \leref{l:bicentral}).
     \end{align*}
     which satisfy
     $$
-      \ga_{A\otimes B} =(\ga_A\otimes 1_B)\circ (1_A\otimes \ga_B).
+      \ga_{A\otimes B} =(\ga_A\otimes 1_B)\circ (1_A\otimes \ga_B),
     $$
     and similarly for $\ga'$.
 \end{lemma}
 \begin{proof}
   We define the isomorphism $\ga$ by the following picture:
   \begin{equation}\label{e:gamma}\includegraphics{figures/c18-eqfig05.svg}\end{equation}
-  We refer the reader to \cite{balsam-kirillov} for the proof that so defined
-  $\ga$ satisfies $\ga_{A\otimes B}=\ga_A\circ \ga_B$;
-  another proof of centrality of $E$ is given in
+  We refer the reader to \cite{balsam-kirillov} for the proof that the
+  so-defined $\ga$ satisfies $\ga_{A\otimes B}=(\ga_A\otimes 1_B)\circ
+  (1_A\otimes \ga_B)$; another proof of centrality of $E$ is given in
   \cite[Proposition 7.18.5]{etingof-fusion}.
 
   Construction of isomorphism $\ga'$ is similar and is left to the reader.
 \end{proof}
 
 Note that both the symmetry of $E$ and bicentrality use pivotal structure;
- without the pivotal structure, these result need some changes.
+ without the pivotal structure, these results need some changes.
 \begin{exercise}\label{ec:E-nonpivotal}
-  Let  $\calC$ be a fusion category (not necessary pivotal), and let $E$ be
+  Let $\calC$ be a fusion category (not necessarily pivotal), and let $E$ be
   defined by \eqref{e:spherical-E}.
   \begin{enumerate}
     \item Show that $P(E)\simeq (D \otimes 1)E \simeq (1\otimes D^{-1})E$,
@@ -846,9 +848,9 @@ follows \cite[Section 7.13]{etingof-fusion}.
 
 
 \begin{example}\label{x:center-vectg}
-  Let $\vect_G$ be the category of $G$-graded vector spaces. Then an object
-  of $\calZ(\vect_G)$ is a $G$-graded vector space together with a collection
-  of isomorphisms $V_{gh}\simeq V_{hg}$ for any $g$. Equivalently, it is a
+  Let $\vect_G$ be the category of $G$-graded vector spaces. Then an object of
+  $\calZ(\vect_G)$ is a $G$-graded vector space together with a collection of
+  isomorphisms $V_{gh}\simeq V_{hg}$ for any $g,h\in G$. Equivalently, it is a
   $G$-graded vector space together with an action of $G$ such that
   $$
    gV_h\subset V_{ghg^{-1}}.
@@ -879,7 +881,7 @@ details.
       $\calZ(\calC)$ is also pivotal \textup{(}respectively, spherical\textup{)}.
   \end{enumerate}
 \end{lemma}
-The proof is mostly straightforward; details can be fond in
+The proof is mostly straightforward; details can be found in
 \cite[Section 7.13]{etingof-fusion}.
 
 \begin{lemma}\label{l:dr-center-2}
@@ -900,10 +902,10 @@ in  \cite[Proposition 7.13.8]{etingof-fusion}.
 \end{theorem}
 \begin{proof}
   Indeed, by \leref{l:drinfeld-monoidal}, $\calZ(\calC)$ is a rigid monoidal
-  $\kk$-linear  category, and the  unit object of $\calZ(\calC)=\one$ is
-  simple. Thus, it only remains to show that $\calZ(\calC)$ is finite and
-  semisimple. This  immediately follows from \leref{l:dr-center-2} together
-  with \thref{t:module-functors}
+  $\kk$-linear category, and the unit object of $\calZ(\calC)=\one$ is simple.
+  Thus, it only remains to show that $\calZ(\calC)$ is finite and semisimple.
+  This immediately follows from \leref{l:dr-center-2} together with
+  \thref{t:module-functors}.
 \end{proof}
 
 \begin{theorem}\label{t:drinfeld-dim}
@@ -951,7 +953,7 @@ crossing as in \firef{f:crossing}.
   $P\colon \Hom_\calC(Z,Z')\to \Hom_\calC(Z,Z')$ (note that at the moment we
   are not requiring any compatibility with half-braidings $\ga, \ga'$) by the
   graph below:
-  \begin{equation}\includegraphics{figures/c18-eqfig06.svg}\end{equation}
+  \begin{equation}\label{e:drinfeld-projector}\includegraphics{figures/c18-eqfig06.svg}\end{equation}
   Use \leref{l:colored-graphs} to
   prove that then $P$ is a projector onto
   $\Hom_{\calZ(\calC)}(Z,Z')\subset \Hom_\calC(Z,Z')$.
@@ -967,7 +969,7 @@ $w=\sum x_ix^i$.
 
 Similar constructions exist for categories.
 Namely, we have the obvious forgetful functor
-\begin{equation}
+\begin{equation}\label{e:forgetful}
   \begin{aligned}
     F\colon \calZ(\calC)&\to \calC\\
     (Z,\ga)&\mapsto Z.
@@ -997,7 +999,7 @@ of an object of the form $I(A)$, $A\in \calC$: we can take $A=F(Z)$.
 \section{Center and universal trace}\label{s:cat-trace}
 Recall from \seref{s:invariants} that for a bimodule $M$ over an associative
 algebra $A$, we defined the spaces of invariants and coinvariants by
-\begin{equation}
+\begin{equation}\label{e:inv-coinv}
   \begin{aligned}
     M^{A}&=\Hom(A,M)=\{m\in M\st am=ma \text{ for any } a\in A\}\\
     M_{A}&=A\otimes_{A^e} M = M/\<am-ma\>
@@ -1125,15 +1127,15 @@ existence is not obvious.
   \cite[Theorem 3.3]{fuchs-schaumann-schweigert-trace}.
 
 
-Finally, recall that for a module over a separable symmetric Frobenius algebra,
-one has isomorphism $M_{(A)}\simeq M^{(A)}$ given by $m\mapsto \sum x_imx^i$,
-see \seref{l:coinv-separable}. The following theorem is a categorical analog of
-this statement.
+Finally, recall that for a bimodule $M$ over a separable symmetric Frobenius
+algebra $A$, one has an isomorphism $M_{A}\simeq M^{A}$ given by
+$m\mapsto \sum x_imx^i$, see \leref{l:coinv-separable}. The following theorem is
+a categorical analog of this statement.
 
 \begin{theorem}\label{t:category-inv-coinv}
   Let $\calM$ be a finite bimodule category over a pivotal fusion
   category  $\calC$. Let functor $I\colon \calM\to \calZ(\calM)$ be defined by
-  \begin{equation}
+  \begin{equation}\label{e:induction-bimodule}
     I(M)= \bigoplus X_i\otimes M\otimes X_i^*
   \end{equation}
   with the half-braiding on $I(M)$ defined in the same way as in

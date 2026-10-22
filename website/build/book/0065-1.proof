@@ -1,7 +1,7 @@
 <article class="env-proof">
     <p>
       <strong>Proof.</strong>
-      Equivalence (1)$\iff $ (2) is obvious from the definition; the form $(\,  , \, )$ plays the role of evaluation morphism, and $e=\eta (1)$, where $\eta \colon A\to N\otimes M$ is the coevaluation. 
+      Equivalence (1)$\iff $ (2) is obvious from the definition; the form $(\,  , \, )$ plays the role of evaluation morphism, and $e=\eta (1)$, where $\eta \colon A\to N\otimes _ B M$ is the coevaluation. 
     <p>
       To prove (2)$\implies $ (3), assume that we are given such an $e=\sum _{i=1}^ k n_ i\otimes m_ i$. Consider the free $B$-module $F$ of rank $k$: $F=\bigoplus B x_ i$. Define morphisms of $B$-modules $s\colon M\to F$, $p\colon F\to M$ by 
     <p>
@@ -19,7 +19,7 @@
   \begin{align*}  N& \to M^\vee \colon n\mapsto (-, n)\\  M^\vee & \to N\colon f\mapsto \sum n_ i f(m_ i) \end{align*}
 </div>
     <p>
-       We leave it to the reader to verify that the so-defined maps are indeed morphisms of right $A$-modules, and that they are mutually inverse. 
+       We leave it to the reader to verify that the so-defined maps are indeed morphisms of $A$-$B$-bimodules, and that they are mutually inverse. 
       <span class="qed">$\square$</span>
     </p>
 </article>

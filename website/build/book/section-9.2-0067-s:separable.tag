@@ -1,14 +1,14 @@
 <h2 id="s:separable" class="tex-section"><span data-tag="0067">9.2</span> Separable algebras</h2>
 
 <p>
-Theorem&#160;<a href="/tag/0065" data-tag="0065">9.1.2</a> shows that in order for the coevaluation morphism $\mathbf{k}\to A^{\mathrm{op}}\otimes A$ (which is given by $A$ considered as a left $A^{\mathrm{op}}\otimes A$ module) to have a right adjoint in $\mathbf{Alg}$, it is necessary that $A$ is a projective $A^{\mathrm{op}}\otimes A$ module. This naturally leads us to the notion of a <em>separable</em> algebra. We give a brief review of this notion here, referring the reader to <span class="cite">[<a href="/bibliography/pierce">Pie1982</a>, <span class="postnote">Chapter 10</span>]</span> for details. 
+Theorem&#160;<a href="/tag/0065" data-tag="0065">9.1.2</a> shows that in order for the coevaluation morphism $\mathbf{k}\to A^{\mathrm{op}}\otimes A$ (which is given by $A$ considered as a left $A^{\mathrm{op}}\otimes A$-module) to have a right adjoint in $\mathbf{Alg}$, it is necessary that $A$ is a projective $A^{\mathrm{op}}\otimes A$-module. This naturally leads us to the notion of a <em>separable</em> algebra. We give a brief review of this notion here, referring the reader to <span class="cite">[<a href="/bibliography/pierce">Pie1982</a>, <span class="postnote">Chapter 10</span>]</span> for details. 
 </p>
 <p>
 <article class="env-lemma" id="0068">
   <p><a class="environment-identifier" href="/tag/0068">Lemma <span data-tag="0068">9.2.1</span>.</a> Let $A$ be an associative algebra over a field $\mathbf{k}$. Then the following are equivalent: </p>
   <p><ol>
   <li><p>
-$A$ is projective as a left module over $A^ e=A\otimes A^{\mathrm{op}}$. 
+$A$ is projective as a left module over $A^ e=A^{\mathrm{op}}\otimes A$. 
 </p>
 </li><li><p>
 The multiplication map $m\colon A\otimes A\to A$, considered as a morphism of $A$-bimodules ${}_ AA\otimes A_ A \to {}_ A A_ A$, has a one-sided inverse: there exists a morphism of $A$-bimodules $\Delta \colon A\to A\otimes A$ such that $m\circ \Delta =\operatorname{id}_ A$. 
@@ -27,7 +27,7 @@ There exists an element $E=\sum x_ i\otimes y_ i\in A\otimes A$ which is central
     <p>
       Similarly, (2)$\implies $(1) is immediate from the definition: if such a morphism $\Delta $ exists, then $A$ is a direct summand in the free $A^ e$-module $A\otimes A\simeq A^ e$. 
     <p>
-      Finally, (3) is just a rewriting of (2). 
+      Finally, (3) is just a rewriting of (2); the relation between these two statements is given by $E=\Delta (1)$. 
       <span class="qed">$\square$</span>
     </p>
 </article>
@@ -35,7 +35,7 @@ There exists an element $E=\sum x_ i\otimes y_ i\in A\otimes A$ which is central
  <article class="env-definition" id="0069">
   <p><a class="environment-identifier" href="/tag/0069">Definition <span data-tag="0069">9.2.1</span>.</a> An algebra satisfying one of the equivalent conditions of Lemma&#160;<a href="/tag/0068" data-tag="0068">9.2.1</a> is called <em>separable</em>. </p>
 </article> An element $E\in A\otimes A$ as in part (3) of the lemma above is called a <em>separability idempotent</em>. This terminology is justified by the following exercise. <article class="env-exercise" id="006A">
-  <p><a class="environment-identifier" href="/tag/006A">Exercise <span data-tag="006A">9.2.1</span>.</a> Let $A$ be a separable algebra with separability idempotent $E$. Then $E$, considered as an element in the algebra $A\otimes A^{\mathrm{op}}$, satisfies $E^2=E$. </p>
+  <p><a class="environment-identifier" href="/tag/006A">Exercise <span data-tag="006A">9.2.1</span>.</a> Let $A$ be a separable algebra with separability idempotent $E$. Show that $E$, considered as an element of the algebra $A\otimes A^{\mathrm{op}}$, satisfies $E^2=E$. </p>
 </article> 
 </p>
 <p>

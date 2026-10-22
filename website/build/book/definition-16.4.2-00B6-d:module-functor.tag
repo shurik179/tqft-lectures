@@ -3,7 +3,7 @@
   <div class="equation">
   \[  J\colon F(c\otimes m)\xrightarrow {\sim }c\otimes F(m)  \]
 </div>
-  <p> satisfying the obvious pentagon and triangle relations. Unless explicitly stated otherwise, we will always assume that $F$ is right exact; we will denote the set of all right exact module functors $\mathcal{M}\to \mathcal{N}$ by </p>
+  <p> satisfying the obvious pentagon relations. Unless explicitly stated otherwise, we will always assume that $F$ is right exact; we will denote the set of all right exact module functors $\mathcal{M}\to \mathcal{N}$ by </p>
   <div class="equation">
   \[  \operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{N})=\text{right exact module functors }\mathcal{M}\to \mathcal{N}.  \]
 </div>

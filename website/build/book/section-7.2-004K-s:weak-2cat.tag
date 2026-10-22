@@ -1,10 +1,10 @@
 <h2 id="s:weak-2cat" class="tex-section"><span data-tag="004K">7.2</span> Weak 2-categories</h2>
 <p>
- There is one problem with the notion of strict 2-category: this definition is too strict. For example, in the proposed 2-category of algebras and bimodules, the identity 1-morphism $1_ A\in \operatorname{Hom}(A,A)$ is $A$ considered as an $A$-bimodule. But if $M$ is an $A$-$B$-bimodule, $A\otimes _ A M$ is not equal to $M$: it is only isomorphic. Thus, we need to relax the associativity condition for composition of 1-morphisms, similarly to what we did with the associativity condition for monoidal categories. 
+ There is one problem with the notion of strict 2-category: this definition is too restrictive. For example, in the proposed 2-category of algebras and bimodules, the identity 1-morphism $1_ A\in \operatorname{Hom}(A,A)$ is $A$ considered as an $A$-bimodule. But if $M$ is an $A$-$B$-bimodule, $A\otimes _ A M$ is not equal to $M$: it is only isomorphic. Thus, we need to relax the associativity and unit conditions for composition of 1-morphisms, similarly to what we did for monoidal categories. 
 </p>
 <p>
 <article class="env-definition" id="004L">
-  <p><a class="environment-identifier" href="/tag/004L">Definition <span data-tag="004L">7.2.1</span>.</a> A <em>weak 2-category</em> (also called a bicategory) $\mathcal{C}$ is the following collection of data: </p>
+  <p><a class="environment-identifier" href="/tag/004L">Definition <span data-tag="004L">7.2.1</span>.</a> A <em>weak 2-category</em> (also called a bicategory)  $\mathcal{C}$ is the following collection of data: </p>
   <p><ul>
   <li><p>
 A class of objects $\mathcal{C}_0$ 
@@ -18,21 +18,24 @@ A (horizontal) composition functor
 <div class="equation">
   \[  H\colon \operatorname{Hom}(X,Y)\times \operatorname{Hom}(Y,Z)\to \operatorname{Hom}(X,Z)  \]
 </div>
-</li><li><p>
-For every $X\in \mathcal{C}_0$, an identity 1-morphism $1_ X\in \operatorname{Hom}(X,X)$ 
+<p>
+ As usual, for 1-morphisms $f,g$, we will write just $fg$ instead of $H(g,f)$; similarly, for 2-morphisms $\alpha ,\beta $, we will write $\alpha $
 </p>
-</li><li><p>
-For any quadruple of objects $X,Y,Z,W\in \mathcal{C}$, an isomorphism $\alpha $ of functors $H\circ (H\times \operatorname{id})$ and $H\circ (\operatorname{id}\times H)$, both considered as functors 
+</li>
+</ul></p>
+</article>$$○$$β$$ for $H(\beta ,\alpha )$. <li></li>For every $X\in \mathcal{C}_0$, an identity 1-morphism $1_ X\in \operatorname{Hom}(X,X)$ <li></li>For any quadruple of objects $X,Y,Z,W\in \mathcal{C}$, an isomorphism $\alpha $ of functors $H\circ (H\times \operatorname{id})$ and $H\circ (\operatorname{id}\times H)$, both considered as functors 
 </p>
 <div class="equation">
   \[  \operatorname{Hom}(X,Y)\times \operatorname{Hom}(Y,Z)\times \operatorname{Hom}(Z,W)\to \operatorname{Hom}(X,W).  \]
 </div>
-</li><li><p>
-Left and right unit isomorphisms 
+<p>
+ <li></li>Left and right unit isomorphisms 
 </p>
-</li>
-</ul></p>
-  <p> which satisfy the pentagon and triangle axioms. </p>
+<ul>
+  
+</ul>
+<p>
+ which satisfy the pentagon and triangle axioms. <article class="env-definition" id="">
 </article> The pentagon and triangle axioms are similar to those for a monoidal category; details can be found, e.g., in <span class="cite">[<a href="/bibliography/leinster">Lei2004</a>, <span class="postnote">Section 1.5</span>]</span>. 
 </p>
 <p>
@@ -55,20 +58,20 @@ As a variation of the above, we can define a weak 2-category $\mathbf{Ab}_\mathb
 </li>
 </ol></p>
 </article> <article class="env-example" id="004N">
-  <p><a class="environment-identifier" href="/tag/004N">Example <span data-tag="004N">7.2.2</span>.</a> Let $\mathcal{C}$ be a monoidal category. Define the 2-category $\mathcal{B}\mathcal{C}$ as the 2-category with one object $*$ and morphisms given by $\operatorname{Hom}_{\mathcal{B}\mathcal{C}}(*,*) =\mathcal{C}$, with horizontal composition given by tensor product. It is easy to see that this is indeed a 2-category; conversely, every 2-category with only one object is obtained in this way. This category is called the <em>delooping</em> of $\mathcal{C}$. Moreover, given monoidal categories $\mathcal{C}$, $\mathcal{D}$, a monoidal functor $F\colon \mathcal{C}\to \mathcal{D}$ is the same as a weak functor between weak 2-categories $F\colon \mathcal{B}\mathcal{C}\to \mathcal{B}\mathcal{D}$, see <span class="cite">[<a href="/bibliography/leinster">Lei2004</a>, <span class="postnote">Example 1.5.9</span>]</span>. </p>
+  <p><a class="environment-identifier" href="/tag/004N">Example <span data-tag="004N">7.2.2</span>.</a> Let $\mathcal{C}$ be a monoidal category. Define the 2-category $\mathcal{B}\mathcal{C}$ as the 2-category with one object $*$ and morphisms given by $\operatorname{Hom}_{\mathcal{B}\mathcal{C}}(*,*) =\mathcal{C}$, with horizontal composition given by tensor product. It is easy to see that this is indeed a 2-category; conversely, every 2-category with only one object is obtained in this way. This 2-category is called the <em>delooping</em> of $\mathcal{C}$. Moreover, given monoidal categories $\mathcal{C}$, $\mathcal{D}$, a monoidal functor $F\colon \mathcal{C}\to \mathcal{D}$ is the same as a weak functor between weak 2-categories $F\colon \mathcal{B}\mathcal{C}\to \mathcal{B}\mathcal{D}$, see <span class="cite">[<a href="/bibliography/leinster">Lei2004</a>, <span class="postnote">Example 1.5.9</span>]</span>. </p>
 </article> 
 </p>
 <p>
 <article class="env-remark" id="004P">
   <p><a class="environment-identifier" href="/tag/004P">Remark <span data-tag="004P">7.2.1</span>.</a> The notation $\mathcal{B}\mathcal{C}$ is motivated by the following. Let $M$ be a monoid (for example, a group). Define the category $\mathcal{B}M$ as the category with a single object $*$ and $\operatorname{Hom}(*,*)=M$. Then it is immediate from the definition that for a group $G$, the so-defined category is equivalent to the fundamental groupoid of the classifying space $BG$: $\mathcal{B}G\simeq \Pi _1(BG)$; therefore, $\mathcal{B}$ is the categorical analog of the classifying space construction. </p>
   <p>The word “delooping” is justified by the following observation: for a path-connected topological space $X$, let $\Omega X$ be the space of based loops in $X$. Then we have a homotopy equivalence $\Omega BG \simeq G$; thus, in some sense $B$ is the inverse operation to $\Omega $, hence the name “delooping”. </p>
-  <p>The relation $\mathcal{B}G\simeq \Pi _1(BG)$ above is just the beginning of a chain of relations. For example, let $G$ be a topological group (which we assume to be nice enough, e.g. having the topology of a CW complex); by Example&#160;<a href="/tag/00FX" data-tag="00FX">2.3.2</a>, its fundamental groupoid $\Pi _1(G)$ is a monoidal category, so we can define its delooping $\mathcal{B}(\Pi _1(G))$ which is a weak 2-category. Then we have an equivalence of weak 2-categories </p>
+  <p>The relation $\mathcal{B}G\simeq \Pi _1(BG)$ above is just the beginning of a chain of relations. For example, let $G$ be a topological group (which we assume to be nice enough, e.g., having the topology of a CW complex); by Example&#160;<a href="/tag/00FX" data-tag="00FX">2.3.2</a>, its fundamental groupoid $\Pi _1(G)$ is a monoidal category, so we can define its delooping $\mathcal{B}(\Pi _1(G))$ which is a weak 2-category. Then we have an equivalence of weak 2-categories </p>
   <div class="equation" >
     <span class="equation-label">7.2.1</span>
     <div>\begin{equation}  \mathcal{B}(\Pi _1(G))\cong \Pi _{\le 2}(BG) \end{equation}</div>
 </div>
   <p> where $BG$ is the classifying space, and $\Pi _{\le 2}$ is the fundamental 2-groupoid (see Example&#160;<a href="/tag/004E" data-tag="004E">7.1.3</a>). </p>
-  <p>This statement has a natural generalization for any $k$, which we will discuss in FIXME. </p>
+  <p>This statement has a natural generalization for any $k$, which we will discuss in Section&#160;<a href="/tag/00GS" data-tag="00GS">14.4</a>. </p>
 </article> 
 </p>
 <p>

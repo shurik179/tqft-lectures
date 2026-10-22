@@ -1,0 +1,3 @@
+<article class="env-remark" id="00J8">
+  <p><a class="environment-identifier" href="/tag/00J8">Remark <span data-tag="00J8">8.3.2</span>.</a> This is slightly more restrictive than <span class="cite">[<a href="/bibliography/lurie-cobordism">Lur2009a</a>, <span class="postnote">Definition 4.2.6</span>]</span>: Lurie only requires $A$ to be dualizable, and not necessarily fully dualizable. </p>
+</article>

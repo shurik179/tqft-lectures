@@ -1,0 +1,3 @@
+<article class="env-remark" id="00J5">
+  <p><a class="environment-identifier" href="/tag/00J5">Remark <span data-tag="00J5">8.1.1</span>.</a> As in the case of duals in a monoidal category (compare with Remark&#160;<a href="/tag/00HY" data-tag="00HY">2.5.1</a>), even if a 1-morphism $f$ in a 2-category $\mathcal{C}$ has both left and right adjoints, there is no reason to expect them to be equal or even isomorphic. 2-categories where each 1-morphism has both left and right adjoints, and we have an isomorphism between left and right adjoints (satisfying suitable compatibility conditions), are called <em>pivotal</em>; see Remark&#160;<a href="/tag/00JN" data-tag="00JN">17.3.3</a> for some references. </p>
+</article>

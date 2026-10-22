@@ -1,0 +1,3 @@
+<article class="env-remark" id="00HY">
+  <p><a class="environment-identifier" href="/tag/00HY">Remark <span data-tag="00HY">2.5.1</span>.</a> Note that in general, even if an object $A$ has both left and right duals, there is no reason to expect that they are equal (or even isomorphic). A notable exception is the case of symmetric monoidal categories, where one has a canonical isomorphism between left and right duals. More generally, categories with an isomorphism between left and right duals are called <em>pivotal</em>; we will study them in detail later (see Definition&#160;<a href="/tag/00BW" data-tag="00BW">17.3.1</a>, Chapter&#160;<a href="/tag/00C4" data-tag="00C4">18</a>). </p>
+</article>

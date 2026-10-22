@@ -1,18 +1,20 @@
 \documentclass[border=3pt]{standalone}
 \input{figpre.tex}
 \begin{document}
-\begin{tikzcd}[column sep=huge, row sep=large]
-      (A\otimes B)\otimes C
-      \arrow[r,"\alpha_{A,B,C}"]
-      \arrow[d,"c_{A,B}\otimes \mathrm{id}_C"']
-      & A\otimes(B\otimes C)
-      \arrow[r,"c_{A,B\otimes C}"]
-      & (B\otimes C)\otimes A
-      \arrow[d,"\alpha_{B,C,A}"] \\
-      (B\otimes A)\otimes C
-      \arrow[r,"\alpha_{B,A,C}"']
-      & B\otimes(A\otimes C)
-      \arrow[r,"\mathrm{id}_B\otimes c_{A,C}"']
-      & B\otimes(C\otimes A)
-    \end{tikzcd}
+\begin{tikzpicture}[vcenter]
+      \node (a1) at (-4,0) {$(A\otimes B)\otimes C$};
+      \node (a2) at (0,0) {$A\otimes(B\otimes C)$};
+      \node (a3) at (4,0) {$(B\otimes C)\otimes A$};
+      \node (b1) at (-4,-1.6) {$(B\otimes A)\otimes C$};
+      \node (b2) at (0,-1.6) {$B\otimes(A\otimes C)$};
+      \node (b3) at (4,-1.6) {$B\otimes(C\otimes A)$};
+      \draw[->] (a1) -- node[above, scale=0.7] {$\alpha_{A,B,C}$} (a2);
+      \draw[->] (a2) -- node[above, scale=0.7] {$c_{A,B\otimes C}$} (a3);
+      \draw[->] (a1) -- node[left, scale=0.7]
+            {$c_{A,B}\otimes \mathrm{id}_C$} (b1);
+      \draw[->] (a3) -- node[right, scale=0.7] {$\alpha_{B,C,A}$} (b3);
+      \draw[->] (b1) -- node[below, scale=0.7] {$\alpha_{B,A,C}$} (b2);
+      \draw[->] (b2) -- node[below, scale=0.7]
+            {$\mathrm{id}_B\otimes c_{A,C}$} (b3);
+    \end{tikzpicture}
 \end{document}

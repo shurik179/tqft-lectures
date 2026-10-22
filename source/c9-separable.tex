@@ -6,13 +6,13 @@ In this chapter, we study duality in the 2-category $\Alg$ of algebras and
 bimodules, which was introduced in \exref{x:alg}. It turns out that the maximal
 subcategory with duals in $\Alg$ is the category of separable algebras (which in
 characteristic zero is the same as finite-dimensional semisimple algebras); if
-we also want to trivialize the Serre functor (in other words, if we want to have
-adjunction between evaluation and coevaluation 1-morphisms), we arrive at the
-notion of a separable symmetric Frobenius algebra. These results will be heavily
-used later, when we classify extended 2-dimensional TQFTs.
+we also want to trivialize the Serre automorphism (in other words, if we want to
+have adjunction between evaluation and coevaluation 1-morphisms), we arrive at
+the notion of a separable symmetric Frobenius algebra. These results will be
+heavily used later, when we classify extended 2-dimensional TQFTs.
 
 To simplify the exposition, throughout this chapter we assume that $\kk$ is a
-field of characteristic zero.
+field of characteristic zero unless explicitly stated otherwise.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Duality in $\Alg$}\label{s:alg-duals}
@@ -21,24 +21,28 @@ both for objects and for 1-morphisms. Recall that objects of this category are
 associative algebras, and 1-morphisms $A\to B$ are $B$-$A$-bimodules.
 
 
-Let us begin by looking at duality for objects. It turns out that each $A\in
-\Alg$ has a dual. Namely,\index{opposite!algebra} for an algebra $A$, denote by
-$A^\op$ the \emph{opposite algebra}, which coincides with $A$ as a vector space
-but has the opposite multiplication. Then any $A$-bimodule can also be considered
-as a left module over the algebra $A\otimes A^\op$, or as a right module over
-$A\otimes A^\op$. In particular, $A$ itself is a left module over $A\otimes
-A^\op$, and also a right module over $A\otimes
-A^\op$.
+Let us begin by looking at duality for objects. It turns out that each
+$A\in \Alg$ has a dual. Namely,\index{opposite!algebra} for an algebra $A$,
+denote by $A^\op$ the \emph{opposite algebra}, which coincides with $A$ as a
+vector space but has the opposite multiplication. Then any $A$-bimodule can also
+be considered as a left module over the algebra $A\otimes A^\op$, or as a right
+module over $A\otimes A^\op$. In particular, $A$ itself is a left module over
+$A\otimes A^\op$, and also a right module over $A\otimes A^\op$.
 
+\begin{remark}
+  Since $\Alg$ is a symmetric monoidal 2-category, we will frequently use the
+  isomorphism $A\otimes A^\op\simeq A^\op \otimes A$, suppressing it in all
+  notation.
+\end{remark}
 
 \begin{theorem}\label{t:alg-duals1}
   Let $A\in \Alg$. Define the evaluation and coevaluation morphisms
-  $A^\op \otimes A\to \kk$, $\kk \to A\otimes A^\op$
-  to be $A$, considered either as a left or a right $A\otimes A^\op$ module:
+  $A\otimes A^\op\to \kk$, $\kk \to A^\op\otimes A$ to be $A$, considered as a
+  right $A\otimes A^\op$-module or a left $A^\op\otimes A$-module, respectively:
   \begin{equation}\label{e:alg-duals1}
     \begin{aligned}
       \ev &= A_{A\otimes A^\op} \colon A\otimes A^\op\to \kk\\
-      \coev &= {}_{A\otimes A^\op} A \colon \kk \to A\otimes A^\op.
+      \coev &= {}_{A^\op\otimes A} A \colon \kk \to A^\op\otimes A.
     \end{aligned}
   \end{equation}
   Then $(A, A^\op, \ev, \coev, \al,\be)$ is a coherent dual pair in $\Alg$,
@@ -61,9 +65,9 @@ if it is a direct summand of a free module.
   \begin{enumerate}
     \item $M$ has a right adjoint.
     \item There exists an $A$-$B$-bimodule $N$, an element
-      $e=\sum_{i=1}^k n_i\otimes m_i\in N\otimes M$,
-      and a morphism of $B$-bimodules $(\, ,\,)\colon M\otimes_A N\to B$
-      such that $e$ is central: for any $x\in A$,
+      $e=\sum_{i=1}^k n_i\otimes m_i\in N\otimes_B M$, and a morphism of
+      $B$-bimodules $(\, ,\,)\colon M\otimes_A N\to B$ such that $e$ is central:
+      for any $x\in A$,
       $$
         \sum (xn_i)\otimes m_i=\sum n_i\otimes (m_i x)
       $$
@@ -81,9 +85,9 @@ if it is a direct summand of a free module.
   canonical $A$-$B$-bimodule structure\textup{)}.
 \end{theorem}
 \begin{proof}
-  Equivalence (1)$\iff$ (2) is obvious from the definition; the form
-  $(\, , \,)$ plays the role of evaluation morphism, and $e=\eta (1)$,
-  where $\eta\colon A\to N\otimes M$ is the coevaluation.
+  Equivalence (1)$\iff$ (2) is obvious from the definition; the form $(\, , \,)$
+  plays the role of evaluation morphism, and $e=\eta (1)$, where
+  $\eta\colon A\to N\otimes_B M$ is the coevaluation.
 
   To prove (2)$\implies$ (3), assume that we are given such an
   $e=\sum_{i=1}^k n_i\otimes m_i$. Consider the free
@@ -105,29 +109,47 @@ if it is a direct summand of a free module.
     N&\to M^\vee\colon n\mapsto (-, n)\\
     M^\vee&\to N\colon f\mapsto \sum n_i f(m_i)
   \end{align*}
-  We leave it to the reader to verify that the so-defined maps are indeed morphisms
-  of right $A$-modules, and that they are mutually inverse.
+  We leave it to the reader to verify that the so-defined maps are indeed
+  morphisms of $A$-$B$-bimodules, and that they are mutually inverse.
 \end{proof}
 
 Similarly, $M$ has a left adjoint iff it is finitely generated and projective
 as a right $A$-module.
 
+\begin{exercise}\label{ec:vee-vs-dual}
+  Let ${}_BM_A$ be a $B$-$A$-bimodule which is finite-dimensional over $\kk$; as
+  in \thref{t:alg-adjoint}, let $M^\vee =\Hom_B(M, B)$, and let $M^*$ be the
+  dual vector space of $M$. Both $M^\vee$ and $M^*$ have the structure of an
+  $A$-$B$-bimodule (for $M^*$, see \ecref{ec:dual-module-frob}). Assume that $B$
+  is a symmetric Frobenius algebra with counit $\eps\colon B\to\kk$. Show that
+  then the map below is an isomorphism of $A$-$B$-bimodules:
+  \begin{align*}
+    M^\vee &\to M^*\\
+    f&\mapsto \eps(f(-)),
+  \end{align*}
+  and the inverse is given by
+  \begin{align*}
+    M^* &\to M^\vee\\
+    \la&\mapsto \Bigl(m\mapsto \sum_i \la(x_im)x^i\Bigr),
+  \end{align*}
+  where $x_i, x^i$ are as in \eqref{e:e1}. (Hint: use \leref{l:bicentral}.)
+\end{exercise}
 %%%%%%%%%%%%%%%
 \section{Separable algebras}\label{s:separable}
 
-\thref{t:alg-adjoint} shows that in order for the coevaluation morphism $\kk
-\to A^\op\otimes A$ (which is given by $A$ considered as a left $A^\op \otimes
-A$ module) to have a right adjoint in $\Alg$, it is necessary that $A$ is a
-projective $A^\op\otimes A$ module. This naturally leads us to the notion of a
-\emph{separable} algebra. We give a brief review of this notion here, referring
-the reader to \ocite{pierce}*{Chapter 10} for details.
+\thref{t:alg-adjoint} shows that in order for the coevaluation morphism
+$\kk \to A^\op\otimes A$ (which is given by $A$ considered as a left
+$A^\op\otimes A$-module) to have a right adjoint in $\Alg$, it is necessary that
+$A$ is a projective $A^\op\otimes A$-module. This naturally leads us to the
+notion of a \emph{separable} algebra. We give a brief review of this notion
+here, referring the reader to \ocite{pierce}*{Chapter 10} for details.
 
 
 \begin{lemma}\label{l:separable}\index{algebra!separable}
   Let $A$ be an associative algebra over a field $\kk$.
   Then the following are equivalent:
   \begin{enumerate}
-    \item $A$ is projective as a left module over $A^e=A\otimes A^\op$.
+    \item $A$ is projective as a left module over $A^e=A^\op\otimes A$.
     \item The multiplication map $m\colon A\otimes A\to A$,
       considered as a morphism of $A$-bimodules
       ${}_AA\otimes A_A \to {}_A A_A$,
@@ -146,7 +168,8 @@ the reader to \ocite{pierce}*{Chapter 10} for details.
   morphism $\De$ exists, then $A$ is a direct summand in
   the free $A^e$-module $A\otimes A\simeq A^e$.
 
-  Finally, (3) is just a rewriting of (2).
+  Finally, (3) is just a rewriting of (2); the relation between these two
+  statements is given by $E=\De(1)$.
 \end{proof}
 \begin{definition}\label{d:separable}
   An algebra satisfying one of the equivalent conditions of \leref{l:separable}
@@ -156,9 +179,9 @@ An element $E\in A\otimes A$ as in part (3) of the lemma above is called a
 \emph{separability idempotent}\index{separability idempotent}. This terminology
 is justified by the following exercise.
 \begin{exercise}\label{ec:separability-idempotent}
-  Let $A$ be a separable algebra with separability idempotent $E$.
-  Then $E$, considered as an element in the algebra $A\otimes A^\op$,
-  satisfies $E^2=E$.
+  Let $A$ be a separable algebra with separability idempotent $E$. Show that
+  $E$, considered as an element of the algebra $A\otimes A^\op$, satisfies
+  $E^2=E$.
 \end{exercise}
 
 
@@ -176,8 +199,8 @@ to be symmetric, as is illustrated by the following example.
   which has the added benefit of being symmetric.
 \end{example}
 \begin{remark}
-  It can be shown that a \emph{symmetric} separability idempotent, if it exists, is
-  unique, see \ocite{aguiar}*{Theorem 3.1}.
+  It can be shown that a \emph{symmetric} separability idempotent, if it exists,
+  is unique, see \ocite{aguiar}*{Theorem 3.1}.
 \end{remark}
 
 
@@ -221,17 +244,19 @@ the results of the previous section immediately imply the following theorem.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Separable symmetric Frobenius algebras}\label{s:ssfrob}
-The results of the previous section show that fully dualizable objects in $\Alg$ are
-separable algebras. However, for future use, let us also consider this question:
-what are fully dualizable algebras for which the evaluation $\ev_A$ and
-coevaluation $\coev_A$ are adjoints of each other?
+The results of the previous section show that fully dualizable objects in $\Alg$
+are separable algebras. However, for future use, let us also consider this
+question: what are fully dualizable algebras for which the evaluation $\ev_A$
+and coevaluation $\coev_A$ (or, more precisely, $\ev$ and
+$\tcoev = c \circ \coev$, where $c$ is the commutativity isomorphism) are
+adjoints of each other?
 
 
-One way to answer that is to use the notion of Serre functor, introduced in
+One way to answer that is to use the notion of Serre automorphism, introduced in
 \seref{s:serre}. By the results of that section, if $\ev$ has left and right
-duals $\ev^L$, $\ev^R$, then they coincide with the coevaluation $\coev$ twisted
-by the Serre automorphism or its inverse. Thus, to construct adjunctions
-$\ev\dashv\coev$, $\coev\dashv\ev$ we need to construct an isomorphism
+adjoints $\ev^L$, $\ev^R$, then they coincide with the coevaluation $\tcoev$
+twisted by the Serre automorphism or its inverse. Thus, to construct adjunctions
+$\ev\dashv\tcoev$, $\tcoev\dashv\ev$ we need to construct an isomorphism
 $S_A\simeq 1_A$. Since by \ecref{ec:serre-separable} the Serre automorphism for
 an algebra $A$ is given by $A^*$ considered as an $A$-bimodule, we see that
 trivialization of the Serre automorphism is the same as a choice of an
@@ -258,40 +283,40 @@ is a symmetric non-degenerate bilinear form, see \deref{d:frobenius2},
 
 
 However, it is useful to also give a more direct construction, relating
-adjunctions $\ev\dashv\coev$, $\coev\dashv\ev$ defined by \eqref{e:alg-duals1}
+adjunctions $\ev\dashv\tcoev$, $\tcoev\dashv\ev$ defined by \eqref{e:alg-duals1}
 with the Frobenius algebra structure.
 
 \begin{theorem}\label{t:adjunction-frob}
   Let $A$ be an algebra considered as an object in $\Alg$. Then defining
-  adjunction data for $\ev_A\dashv\coev_A$ is equivalent to defining on $A$ a
+  adjunction data for $\ev_A\dashv\tcoev_A$ is equivalent to defining on $A$ a
   structure of a symmetric Frobenius algebra.
 \end{theorem}
 In particular, this theorem shows that such an adjunction is only possible if
 $A$ is finite-dimensional.
 \begin{proof}
 
-  By definition, adjunction data consists of the unit and the counit of adjunction, i.e.,
-  2-morphisms $\eps \colon \ev_A\circ \coev_A \to 1_\kk$, $\eta \colon
-  1_{A\otimes A^\op}\to \coev_A\circ \ev_A$, where $\ev_A\colon A\otimes
-  A^\op\to\kk$, $\coev_A \colon \kk \to A\otimes A^\op$ are evaluation and
-  coevaluation 1-morphisms.
+  By definition, adjunction data consists of the unit and the counit of
+  adjunction, i.e., 2-morphisms $\eps \colon \ev_A\circ \tcoev_A \to 1_\kk$,
+  $\eta \colon 1_{A\otimes A^\op}\to \tcoev_A\circ \ev_A$, where $\ev_A\colon
+  A\otimes A^\op\to\kk$, $\tcoev_A \colon \kk \to A\otimes A^\op$ are evaluation
+  and coevaluation 1-morphisms.
 
-  Recalling that $\ev_A$ is given by $A$ considered as a right $A^e$ module, and
-  $\coev_A$ is given by $A$ considered as a left $A^e$ module, we see that
-  composition of 1-morphisms $\ev_A \circ \coev_A$,
-  considered as a $\kk$-bimodule, in other words a vector space, is given by
+  Recalling that $\ev_A$ is given by $A$ considered as a right $A^e$-module, and
+  $\tcoev_A$ is given by $A$ considered as a left $A^e$-module (recall that
+  $A^e=A\otimes A^\op$), we see that composition of 1-morphisms
+  $\ev_A \circ \tcoev_A$, considered as a $\kk$-bimodule, in other words a
+  vector space, is given by
   $$
-  \ev_A \circ \coev_A \simeq A\otimes_{A^e} A\simeq A/[A,A]
+  \ev_A \circ \tcoev_A \simeq A\otimes_{A^e} A\simeq A/[A,A]
   $$
-  where $[A,A]$ is the subspace in $A$ generated by $xy-yx, x,y\in A$.
-  Note that $A/[A,A]$ is just a vector space; it has no natural algebra
-  structure (unlike the situation with Lie algebras, where $L/[L,L]$ is
-  a Lie algebra), since $[A,A]$ is not an ideal in $A$.
+  where $[A,A]$ is the subspace in $A$ generated by $xy-yx, x,y\in A$. Note that
+  $A/[A,A]$ is just a vector space; it has no natural algebra structure, since
+  $[A,A]$ is not an ideal in $A$ (unlike the situation with Lie algebras, where
+  $L/[L,L]$ is a Lie algebra).
 
 
   Thus, we see that the counit of adjunction
-  $\eps\colon \ev_A \circ \coev_A\to 1_\kk$
-  is a linear map
+  $\eps\colon \ev_A \circ \tcoev_A\to 1_\kk$ is a linear map
   $$
     \eps\colon A/[A,A]\to \kk
   $$
@@ -318,15 +343,14 @@ $A$ is finite-dimensional.
    $$
      x= \sum (x, x_i)x^i = \sum (x, x^i) x_i,
    $$
-   where $(a,b)=\eps(ab)$ (compare with the proof of \thref{t:frobenius1}).
-   This means that $(\, ,\,)$ is a non-degenerate pairing and $x_i, x^i$
-   are dual bases with respect to this pairing, so $A$ is a symmetric Frobenius
-   algebra.
+   where $(a,b)=\eps(ab)$ (compare with the proof of \thref{t:frobenius1}). This
+   means that $(\, ,\,)$ is a non-degenerate pairing and $x_i, x^i$ are dual
+   bases with respect to this pairing, so $A$ is a symmetric Frobenius algebra.
    Conversely, if $A$ is a symmetric Frobenius algebra, we can define
    $e=\sum x_i \otimes x^i$ where $x_i$, $x^i$ are dual bases with respect to
-   the Frobenius pairing. By \thref{t:frobenius2}, the so-defined $e$ is central;
-   since it is symmetric, it is also bicentral and thus defines a morphism
-   $\eta$ as in \eqref{e:eta-ssfrob}.
+   the Frobenius pairing. By \thref{t:frobenius2}, the so-defined $e$ is
+   central; since it is symmetric, it is also bicentral and thus defines a
+   morphism $\eta$ as in \eqref{e:eta-ssfrob}.
 
 \end{proof}
 
@@ -337,29 +361,29 @@ $A$ is finite-dimensional.
 \end{remark}
 
 
-So far we have discussed adjunction $\ev\dashv \coev$. What about the other
-adjunction, $\coev\dashv \ev$?
+So far we have discussed adjunction $\ev\dashv \tcoev$. What about the other
+adjunction, $\tcoev\dashv \ev$?
 
-First, by \thref{t:alg-adjoint}, in order for $\coev={}_{A^e}A$ to have a right
+First, by \thref{t:alg-adjoint}, in order for $\tcoev={}_{A^e}A$ to have a right
 adjoint it is necessary that $A$ is projective over $A^e$, that is, that $A$ is
-separable. It turns out that this is also sufficient --- if we assume we
-already have adjunction $\ev\dashv\coev$.
+separable. It turns out that this is also sufficient --- if we assume we already
+have adjunction $\ev\dashv\tcoev$.
 
 
 \begin{theorem}\label{t:adjunction-frob2}
-  Let $A$ be an algebra together with adjunction data $\ev_A\dashv\coev_A$,
-  $\coev_A\dashv\ev_A$. Then $A$ is separable and has a canonical structure of a
-  symmetric Frobenius algebra, with the counit $\eps\colon A/[A,A]\to \kk$ given
-  by the counit of adjunction $\ev\dashv\coev$.
+  Let $A$ be an algebra together with adjunction data $\ev_A\dashv\tcoev_A$,
+  $\tcoev_A\dashv\ev_A$. Then $A$ is separable and has a canonical structure of
+  a symmetric Frobenius algebra, with the counit $\eps\colon A/[A,A]\to \kk$
+  given by the counit of adjunction $\ev\dashv\tcoev$.
 
   Conversely, let $A$ be a separable symmetric Frobenius algebra. Then we can
-  define adjunction data $\ev_A\dashv\coev_A$, $\coev_A\dashv\ev_A$.
+  define adjunction data $\ev_A\dashv\tcoev_A$, $\tcoev_A\dashv\ev_A$.
 \end{theorem}
 
 To prove this theorem, we will need two preliminary results.
 
 \begin{theorem}\label{t:adjunction-frob3}
-  For an algebra $A$, adjunction data for adjunction $\coev_A\dashv\ev_A$ is
+  For an algebra $A$, adjunction data for adjunction $\tcoev_A\dashv\ev_A$ is
   equivalent to an element $C\in A/[A,A]$ and a bicentral element
   $$
     \tilde e=\sum\tilde x_i\otimes \tilde x^i\in A\otimes A
@@ -370,9 +394,9 @@ Note that bicentrality of $\tilde e$ implies that $\sum \tilde x_i C \tilde
 x^i$ only depends on the class of $C$ in $A/[A,A]$.
 
 The proof of this theorem is similar to the proof of \thref{t:adjunction-frob};
-the element $C$ corresponds to the unit $\kk \to \ev_A \circ \coev_A$, and $\tilde
-e$ corresponds to the counit $\coev_A\circ \ev_A \to 1_{A^e}$. We leave the
-details to the reader.
+the element $C$ corresponds to the unit $\kk \to \ev_A \circ \tcoev_A$, and
+$\tilde e$ corresponds to the counit $\tcoev_A\circ \ev_A \to 1_{A^e}$. We leave
+the details to the reader.
 
 
 
@@ -440,32 +464,32 @@ consider $f$ as a map
 Now we can return to \thref{t:adjunction-frob2}.
 
 \begin{proof}[Proof of \thref{t:adjunction-frob2}]
-  One direction is easy. Assume that we have adjunctions $\ev_A\dashv\coev_A$,
-  $\coev_A\dashv\ev_A$. By \thref{t:adjunction-frob}, the first of these
+  One direction is easy. Assume that we have adjunctions $\ev_A\dashv\tcoev_A$,
+  $\tcoev_A\dashv\ev_A$. By \thref{t:adjunction-frob}, the first of these
   adjunctions defines on $A$ a structure of a symmetric Frobenius algebra. By
-  \thref{t:adjunction-frob3}, the second adjunction gives an element $\sum
-  \tilde x_i \otimes C\tilde x^i$ which is a separability idempotent (see
+  \thref{t:adjunction-frob3}, the second adjunction gives an element
+  $\sum \tilde x_i \otimes C\tilde x^i$ which is a separability idempotent (see
   \leref{l:separable}); thus, $A$ is separable.
 
   Conversely, let $A$ be a separable symmetric Frobenius algebra. By
-  \thref{t:adjunction-frob}, this gives rise to adjunction $\ev_A\dashv\coev_A$,
-  so we only need to construct the second adjunction $\coev_A\dashv\ev_A$. To do
-  it, let $C=[w^{-1}]\in A/[A,A]$, where $w$ is the Euler element (see
-  \thref{t:separable-frobenius}) and $\tilde e=e =\sum x_i \otimes x^i$; by
-  \thref{t:adjunction-frob3} they define an adjunction $\coev_A\dashv
-  \ev_A$.
+  \thref{t:adjunction-frob}, this gives rise to adjunction
+  $\ev_A\dashv\tcoev_A$, so we only need to construct the second adjunction
+  $\tcoev_A\dashv\ev_A$. To do it, let $C=[w^{-1}]\in A/[A,A]$, where $w$ is the
+  Euler element (see \thref{t:separable-frobenius}) and
+  $\tilde e=e =\sum x_i \otimes x^i$; by \thref{t:adjunction-frob3} they define
+  an adjunction $\tcoev_A\dashv \ev_A$.
 \end{proof}
 \begin{remark}
   The careful reader can note that the construction of bi-adjunction
-  $\ev\dashv\coev$, $\coev\dashv\ev$ from a symmetric Frobenius algebra has an
+  $\ev\dashv\tcoev$, $\tcoev\dashv\ev$ from a symmetric Frobenius algebra has an
   extra feature: the elements $e$, $\tilde e$, which are parts of these
   adjunctions, actually coincide. It is natural to ask whether it is always so:
   does having two adjunctions as above automatically imply that $\tilde e=e$?
 
   The answer is ``no'': in general, $\tilde e\ne e$; however, if both
-  adjunctions exist, then we can modify data for one of them so that the equality
-  $\tilde e=e$ is satisfied. See the discussion of ``cusp flip relation'' at the end
-  of \seref{s:2d-xtqft-classification}.
+  adjunctions exist, then we can modify data for one of them so that the
+  equality $\tilde e=e$ is satisfied. See the discussion of ``cusp flip
+  relation'' at the end of \seref{s:2d-xtqft-classification}.
 \end{remark}
 
 
@@ -561,8 +585,8 @@ this projector can be represented by \firef{f:frob-center}.
     \draw (om4)--+(0,0.5);
     \node[euler] at (3, -0.25){};
   \end{tikzpicture}
-  \caption{Projector onto $z(A)$, see \eqref{e:center-projector}. Red dot stands
-  for operator of multiplication by $w^{-1}$.}
+  \caption{Projector onto $z(A)$, see \eqref{e:center-projector}. The red dot
+  stands for the operator of multiplication by $w^{-1}$.}
   \label{f:frob-center}
 \end{figure}
 
@@ -642,6 +666,13 @@ restrictions yet). Define the spaces of invariants and coinvariants by
 where $\Hom$ is computed in the category of $A$-bimodules, or
 equivalently, modules over $A^e=A\otimes A^\op$.
 
+We will sometimes use an alternative (non-standard) notation for the
+functor of coinvariants:
+\begin{equation}\label{e:circtensor}
+\circtensor_A M = M_A = M/\<am-ma\>,
+\end{equation}
+expressing the idea that this is ``cyclic tensor product over $A$''.
+
 Standard results of algebra show that the functor of invariants is left
 exact, and the functor of coinvariants is right exact. The corresponding
 derived functors are called \emph{Hochschild (co)homology}\index{Hochschild
@@ -659,7 +690,7 @@ For example, for $M=A$, we get
 \end{align*}
 
 For a general associative algebra, there is no relation between the functors of
-invariants and coinvariants. However, if $A$ is a symmetric separable Frobenius
+invariants and coinvariants. However, if $A$ is a separable symmetric Frobenius
 algebra, things are simplified. Namely, consider the map $p\colon M\to M$ given
 by
 $$
@@ -682,22 +713,26 @@ case.
 
 Note that since the functor of invariants is left exact and the functor of
 coinvariants is right exact, this shows that for a separable symmetric Frobenius
-algebra, both functors are exact so that higher Hochschild (co)homology vanishes.
+algebra, both functors are exact so that higher Hochschild (co)homology
+vanishes.
 
 
 As an application, given a right $A$-module $M_A$ and a left $A$-module
-${}_A N$, there are two versions of tensor product over $A$:
+${}_A N$, their tensor product over $\kk$ is an $A$-bimodule. Applying to this
+bimodule the functors of (co)invariants, we get two versions of tensor product
+over $A$:
 \begin{equation}\label{e:tensor-types}
   \begin{aligned}
-    M\otimes_A N &= \Coinv (M\otimes N) =
+    M\otimes_A N &= \circtensor_A (M\otimes N) =
     M \otimes N/\<ma\otimes n- m\otimes an\>,\\
-    M\otimes^A N &=\Inv(M\otimes N) \\
+    M\otimes^A N &=(M\otimes N)^A \\
     &=\bigl\{x=\sum m_i\otimes n_i\in M\otimes N
     \st \sum m_ia\otimes n_i=\sum m_i\otimes an_i\bigr\}.
   \end{aligned}
 \end{equation}
 The first of these spaces (which is by far the more common) is a quotient of
-$M\otimes N$; the second is a subspace. As an immediate corollary of
+$M\otimes N$; the second, commonly called \emph{balanced product},
+is a subspace. As an immediate corollary of
 \leref{l:coinv-separable}, we see that for a separable symmetric Frobenius
 algebra, we have a canonical isomorphism $M \otimes_A N \simeq M\otimes^A
 N$.
@@ -706,10 +741,10 @@ N$.
 \begin{exercise}\label{ec:invariants-dual}
   Let $A$ be an algebra, and let $M$ be a finite-dimensional $A$-bimodule.
   Recall that in this case, the dual vector space $M^*$ also has a canonical
-  structure of $A$-bimodule, see \ecref{ec:dual-module-frob}.
+  structure of an $A$-bimodule, see \ecref{ec:dual-module-frob}.
   \begin{enumerate}
-    \item Show that we have canonical isomorphisms
-      $(M^*)_A\simeq (M^A)^*$, $(M^*)^A\simeq (M^A)_*$.
+    \item Show that we have canonical isomorphisms $(M^*)_A\simeq (M^A)^*$,
+      $(M^*)^A\simeq (M_A)^*$.
     \item Assume in addition that $A$ is a symmetric Frobenius algebra.
       Show that the following formula defines a non-degenerate bilinear
       pairing
@@ -717,15 +752,17 @@ N$.
           z(A)\otimes A/[A,A]&\to \kk\\
            z\otimes [a]&\mapsto \eps(za).
         \end{align*}
-        Deduce from this that the following formula defines a non-degenerate
-        symmetric bilinear form on $A/[A,A]$:
+        Deduce from this that if $A$ is a separable symmetric Frobenius algebra,
+        then the following formula defines a non-degenerate symmetric bilinear
+        form on $A/[A,A]$:
         $$
         ([a],[b])=\eps(\sum ax_ibx^i)
         $$
         where $x_i, x^i$ are dual bases in $A$ with respect to Frobenius
         pairing.
-    \item Show that if $A$ is a  symmetric Frobenius algebra, then $z(A)$ is
-      automatically  a commutative Frobenius algebra with the same counit.
+    \item Show that if $A$ is a separable symmetric Frobenius algebra, then
+    $z(A)$ is automatically a commutative Frobenius algebra with the same
+    counit.
   \end{enumerate}
 \end{exercise}
 

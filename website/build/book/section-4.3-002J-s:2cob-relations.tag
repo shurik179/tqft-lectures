@@ -30,7 +30,7 @@ Thus, a choice of an excellent Morse function $f$ on $M$, together with a choice
 Next, observe that the choice of isomorphisms $\varphi _ i$ is in fact irrelevant. Indeed, since any orientation-preserving diffeomorphism $\varphi $ of $S^1$ is isotopic to the identity, by Lemma&#160;<a href="/tag/001V" data-tag="001V">3.3.3</a> its action on $A$ is trivial: $\varphi _*=\operatorname{id}_ A$. From this it immediately follows that if $M$ is topologically a disk, considered as a cobordism $\varnothing \Rightarrow  S^1$ (i.e., a cap), then the operator $Z(M)\colon \mathbf{k}\to A$ does not depend on the choice of the isomorphism of $M$ with the standard cap; a similar result holds for the cup. 
 </p>
 <p>
-If $M$ is a cobordism $S^1\sqcup S^1\to S^1$ which is isomorphic to the standard copants, there are just two isomorphisms up to isotopy; one is obtained from the other by composing with the diffeomorphism that interchanges the two circles that form the in-boundary. But since $m$ is symmetric as discussed above, both choices of isomorphism give us the same operator $Z(M)=m\colon A\otimes A\to A$. A similar statement holds for the cobordism $S^1\Rightarrow  S^1\sqcup S^1$. 
+If $M$ is a cobordism $S^1\sqcup S^1\Rightarrow  S^1$ which is isomorphic to the standard copants, there are just two isomorphisms up to isotopy; one is obtained from the other by composing with the diffeomorphism that interchanges the two circles that form the in-boundary. But since $m$ is symmetric as discussed above, both choices of isomorphism give us the same operator $Z(M)=m\colon A\otimes A\to A$. A similar statement holds for the cobordism $S^1\Rightarrow  S^1\sqcup S^1$. 
 </p>
 <p>
 Summarizing, we see that for any cobordism $M$, the presentation of $Z(M)$ as a composition of tensor products of $m, i, \Delta , \varepsilon $ only depends on the choice of an excellent Morse function and does not depend on any additional data. 
@@ -46,7 +46,7 @@ The birth–death moves (type $\alpha $) are easily seen to be of one of the fol
 Now let us consider the crossing move. Assume that we have a family of Morse functions $f_ s$ and two critical points $p_1, p_2$ such that for $s&lt;0$, $c_1&lt;c_2$, for $s&gt;0$, $c_1&gt;c_2$, and for $s=0$, $c_1=c_2=c$. Choose some $a_0&lt;c&lt;a_1$ such that $[a_0,a_1]$ contains no other critical values, and consider the (non-elementary) cobordism $M=f_{0}^{-1}([a_0, a_1])$. 
 </p>
 <p>
-Since operators of the form $X\otimes 1$ and $1\otimes Y$ commute anyway, if the points $p_1, p_2$ are in different connected components of the cobordism $M$, then the crossing move does not give any new conditions on $m, i, \Delta , \varepsilon $. Therefore, we only need to consider the case when the two critical points $p_1, p_2$ are in the same connected component of the critical level set $S=f_0^{-1}(c)$. This immediately implies that each of the critical points is of index 1. 
+Since operators of the form $X\otimes 1$ and $1\otimes Y$ commute automatically, if the points $p_1, p_2$ are in different connected components of the cobordism $M$, then the crossing move does not give any new conditions on $m, i, \Delta , \varepsilon $. Therefore, we only need to consider the case when the two critical points $p_1, p_2$ are in the same connected component of the critical level set $S=f_0^{-1}(c)$. This immediately implies that each of the critical points is of index 1. 
 </p>
 <p>
 The set $S$ is a smooth curve except at critical points, where $S$ looks like a coordinate cross; thus, $S$ is a graph with two 4-valent vertices $p_1$, $p_2$. Moreover, since $M$ is oriented, we can define an orientation on $S$ (for example, defining the tangent vector $v$ to $S$ by the condition that $(v, \operatorname{grad}f)$ is a positively oriented frame). The orientation also gives a cyclic order of edges at each vertex $p_ i$. Using the Morse lemma, it is easy to see that near each critical point, $S$ looks as shown below: 
@@ -315,7 +315,7 @@ The Frobenius condition
 </p>
 <p>
 A standard way to restate the above theorem is using the notion of a Frobenius algebra. <article class="env-definition" id="002R">
-  <p><a class="environment-identifier" href="/tag/002R">Definition <span data-tag="002R">4.3.1</span>.</a> A Frobenius algebra is a vector space $A$ over a field $\mathbf{k}$ with two structures: </p>
+  <p><a class="environment-identifier" href="/tag/002R">Definition <span data-tag="002R">4.3.1</span>.</a> A <em>Frobenius algebra</em> is a vector space $A$ over a field $\mathbf{k}$ with two structures: </p>
   <p><ul>
   <li><p>
 A structure of an associative algebra, with multiplication $m$ and unit $i\colon \mathbf{k}\to A$. 

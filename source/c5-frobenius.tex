@@ -75,52 +75,52 @@ the graphs used to represent common algebraic operations.
   \begin{tikzpicture}
     % multiplication
     \node[dotnode] (A) at (0,0){};
-    \draw (-0.3,0.7)--(A);
-    \draw (0.3,0.7)--(A);
-    \draw (A) -- (0,-0.7);
+    \draw[object] (-0.3,0.7)--(A);
+    \draw[object] (0.3,0.7)--(A);
+    \draw[object] (A) -- (0,-0.7);
     \node[scale=0.8] at (0,-1) {$m\colon A\otimes A\to A$};
     % comultiplication
     \node[dotnode] (B) at (2.2,0){};
-    \draw (2.2,0.7)--(B);
-    \draw (B)--(1.9,-0.7);
-    \draw (B)--(2.5,-0.7);
+    \draw[object] (2.2,0.7)--(B);
+    \draw[object] (B)--(1.9,-0.7);
+    \draw[object] (B)--(2.5,-0.7);
     \node[scale=0.8] at (2.2,-1) {$\Delta\colon A\to A\otimes A$};
     % unit
     \node[dotnode] (C) at (3.9,0.4){};
-    \draw (C)--+(0,-1);
+    \draw[object] (C)--+(0,-1);
     \node[scale=0.8] at (3.9,-1) {$i\colon \kk \to A$};
     % counit
     \node[dotnode] (D) at (5.5,-0.4){};
-    \draw (D)--+(0,1);
+    \draw[object] (D)--+(0,1);
     \node[scale=0.8] at (5.5,-1) {$\eps\colon A\to \kk$};
     % permutation
-    \draw (7.5,0.7)--(8.3,-0.7);
-    \draw (8.3,0.7)--(7.5,-0.7);
+    \draw[object] (7.5,0.7)--(8.3,-0.7);
+    \draw[object] (8.3,0.7)--(7.5,-0.7);
     \node[scale=0.8] at (7.9, -1) {$P\colon A\otimes A\to A\otimes A$};
   \end{tikzpicture}
 %  \begin{tikzpicture}
 %    % bilinear form
 %    \node (E1) at (-0.5, 0.5) {};
-%    \draw (E1) -- +(0,-0.5)  arc (180:360:0.5cm) --+(0,0.5);
+%    \draw[object] (E1) -- +(0,-0.5)  arc (180:360:0.5cm) --+(0,0.5);
 %    \node at (1,0) {$=$};
 %    \node[dotnode] (E2) at (1.5,0){};
-%    \draw (E2)--+(-0.3,0.7);
-%    \draw (E2)--+(0.3,0.7);
-%    \draw (E2)--+(0,-0.5) node[dotnode]{};
+%    \draw[object] (E2)--+(-0.3,0.7);
+%    \draw[object] (E2)--+(0.3,0.7);
+%    \draw[object] (E2)--+(0,-0.5) node[dotnode]{};
 %    \node[scale=0.8] at (0.5,-1) {$(\, , \,)\colon A\otimes A\to \kk$};
 %    % e
 %    \node (F1) at (3,-0.5) {};
-%    \draw (F1) -- +(0,0.5)  arc (180:0:0.5cm) --+(0,-0.5);
+%    \draw[object] (F1) -- +(0,0.5)  arc (180:0:0.5cm) --+(0,-0.5);
 %    \node at (4.5,0) {$=$};
 %    \node[dotnode] (F2) at (5,0){};
-%    \draw (F2)--+(0,0.5) node[dotnode]{};
-%    \draw (F2)--+(-0.3,-0.7);
-%    \draw (F2)--+(0.3,-0.7);
+%    \draw[object] (F2)--+(0,0.5) node[dotnode]{};
+%    \draw[object] (F2)--+(-0.3,-0.7);
+%    \draw[object] (F2)--+(0.3,-0.7);
 %    \node[scale=0.8] at (4, -1) {$e=\De(1)\in A\otimes A$};
 %    % casimir
 %    \node[dotnode] (om) at (7,0) {};
-%    \draw (om) arc(-90:270:0.4cm);
-%    \draw (om)--+(0,-0.7);
+%    \draw[object] (om) arc(-90:270:0.4cm);
+%    \draw[object] (om)--+(0,-0.7);
 %    \node[scale=0.8] at (7, -1) {$E=m(e)\in A$};
 %  \end{tikzpicture}
 
@@ -141,8 +141,8 @@ Thus, the Frobenius relation \eqref{e:frobenius} is graphically represented by
   \begin{tikzpicture}[vcenter]
     \pic{comult};
     \pic at (0.25,-0.5) {mult};
-    \draw (0.5,0)-- +(0,0.5);
-    \draw (-0.25,-0.5)-- +(0,-0.5);
+    \draw[object] (0.5,0)-- +(0,0.5);
+    \draw[object] (-0.25,-0.5)-- +(0,-0.5);
   \end{tikzpicture}
   \quad
   =
@@ -150,8 +150,8 @@ Thus, the Frobenius relation \eqref{e:frobenius} is graphically represented by
   \begin{tikzpicture}[vcenter]
     \pic{comult};
     \pic at (-0.25,-0.5) {mult};
-    \draw (-0.5,0)-- +(0,0.5);
-    \draw (0.25,-0.5)-- +(0,-0.5);
+    \draw[object] (-0.5,0)-- +(0,0.5);
+    \draw[object] (0.25,-0.5)-- +(0,-0.5);
   \end{tikzpicture}
 \end{equation}
 
@@ -196,7 +196,7 @@ and the coevaluation $\De \circ i$:
       &\begin{tikzpicture}[vcenter]
         \pic{rigidity};
         \node at (1.5, -1) {$=$};
-        \draw (2,0)--(2,-2);
+        \draw[object] (2,0)--(2,-2);
         \node at (2.5, -1) {$=$};
         \begin{scope}[xshift=4cm, x=-1cm]
         \pic{rigidity};
@@ -233,18 +233,18 @@ relation that
       \node at (-0.7,0) {$\De =$};
       \begin{scope}
         \node[dotnode] (a) at (0,0){};
-        \draw (a)-- +(0,0.5);
-        \draw (a)-- +(0,-0.5) coordinate (b);
-        \draw (a) arc (160:0:0.35) coordinate (c);
-        \draw (c) -- (c|-b);
+        \draw[object] (a)-- +(0,0.5);
+        \draw[object] (a)-- +(0,-0.5) coordinate (b);
+        \draw[object] (a) arc (160:0:0.35) coordinate (c);
+        \draw[object] (c) -- (c|-b);
       \end{scope}
       \node at (1,0) {$=$};
       \begin{scope}[xshift=2cm]
         \node[dotnode] (a) at (0,0){};
-        \draw (a)-- +(0,0.5);
-        \draw (a)-- +(0,-0.5) coordinate (b);
-        \draw (a) arc (20:180:0.35) coordinate (c);
-        \draw (c) -- (c|-b);
+        \draw[object] (a)-- +(0,0.5);
+        \draw[object] (a)-- +(0,-0.5) coordinate (b);
+        \draw[object] (a) arc (20:180:0.35) coordinate (c);
+        \draw[object] (c) -- (c|-b);
       \end{scope}
     \end{tikzpicture}
   \end{aligned}
@@ -263,8 +263,8 @@ relation that
             \node[dotnode] (a1) at (0,-0.7){};
             \coordinate (b) at (0.5,0);
             \coordinate (c) at (1,0);
-            \draw (a)--(a1) arc (-180:0:0.5cm) -- (c);
-            \draw (a1) to [out = 45, in =-90] (b);
+            \draw[object] (a)--(a1) arc (-180:0:0.5cm) -- (c);
+            \draw[object] (a1) to [out = 45, in =-90] (b);
           \end{scope}
           \node at (1.6,-0.6) {$=$};
           \begin{scope}[xshift=1.8cm]
@@ -272,8 +272,8 @@ relation that
             \coordinate (b) at (0.5,0);
             \coordinate (c) at (1,0);
             \node[dotnode] (c1) at (1,-0.7){};
-            \draw (a)-- (0,-0.7) arc (-180:0:0.5cm) -- (c);
-            \draw (c1) to [out = 135, in =-90] (b);
+            \draw[object] (a)-- (0,-0.7) arc (-180:0:0.5cm) -- (c);
+            \draw[object] (c1) to [out = 135, in =-90] (b);
           \end{scope}
         \end{tikzpicture}
       \end{equation}
@@ -296,9 +296,9 @@ relation that
           \pic[scale=3] at (-1.25, 0.5) {coev};
           \pic[scale=1] at (-0.75, 0.5) {coev};
           \pic[scale=1] at (0, -0.5) {ev};
-          \draw (-1.25,0.5)--+(0,-2);
-          \draw (-0.75,0.5)--+(0,-2);
-          \draw (0.5,-0.5)--+(0,2);
+          \draw[object] (-1.25,0.5)--+(0,-2);
+          \draw[object] (-0.75,0.5)--+(0,-2);
+          \draw[object] (0.5,-0.5)--+(0,2);
         \end{tikzpicture}
       \end{equation}
     or, equivalently, by
@@ -337,36 +337,36 @@ leave it to the reader to rewrite it algebraically:
   \begin{tikzpicture}[vcenter]
     \begin{scope}
       \node[dotnode] (a) at (0,0){};
-      \draw (a)-- +(0,-0.7) coordinate (b);
-      \draw (a) arc (180:0:0.25) coordinate (c);
-      \draw (c) -- (c|-b);
-      \draw (a) to [out = 135, in =-90, looseness = 1.5] (-0.25, 0.7);
+      \draw[object] (a)-- +(0,-0.7) coordinate (b);
+      \draw[object] (a) arc (180:0:0.25) coordinate (c);
+      \draw[object] (c) -- (c|-b);
+      \draw[object] (a) to [out = 135, in =-90, looseness = 1.5] (-0.25, 0.7);
     \end{scope}
     \node at (1,0) {$=$};
     \begin{scope}[xshift=2.5cm]
       \node[dotnode] (a) at (0,0){};
-      \draw (a) arc(0:-180:0.25) arc (0:180:0.25) -- +(0,-0.7) coordinate
+      \draw[object] (a) arc(0:-180:0.25) arc (0:180:0.25) -- +(0,-0.7) coordinate
       (b);
-      \draw (a) arc (180:0:0.25) coordinate (c);
-      \draw (c) -- (c|-b);
-      \draw (a) to [out = 135, in =-90, looseness = 1.5] (-0.25, 0.7);
+      \draw[object] (a) arc (180:0:0.25) coordinate (c);
+      \draw[object] (c) -- (c|-b);
+      \draw[object] (a) to [out = 135, in =-90, looseness = 1.5] (-0.25, 0.7);
     \end{scope}
     \node at (3.5,0) {$=$};
     \begin{scope}[xshift=4.5cm]
       \node[dotnode] (a) at (0,0){};
-      \draw (a)  arc (0:180:0.25) -- +(0,-0.7) coordinate
+      \draw[object] (a)  arc (0:180:0.25) -- +(0,-0.7) coordinate
       (b);
-      \draw (a)arc(-180:0:0.25) arc (180:0:0.25) coordinate (c);
-      \draw (c) -- (c|-b);
-      \draw (a) to [out = 45, in =-90, looseness = 1.5] (0.25, 0.7);
+      \draw[object] (a)arc(-180:0:0.25) arc (180:0:0.25) coordinate (c);
+      \draw[object] (c) -- (c|-b);
+      \draw[object] (a) to [out = 45, in =-90, looseness = 1.5] (0.25, 0.7);
     \end{scope}
     \node at (5.85,0) {$=$};
     \begin{scope}[xshift=6.8cm]
       \node[dotnode] (a) at (0,0){};
-      \draw (a)  arc (0:180:0.25) -- +(0,-0.7) coordinate
+      \draw[object] (a)  arc (0:180:0.25) -- +(0,-0.7) coordinate
       (b);
-      \draw (a) -- (a|-b);
-      \draw (a) to [out = 45, in =-90, looseness = 1.5] (0.25, 0.7);
+      \draw[object] (a) -- (a|-b);
+      \draw[object] (a) to [out = 45, in =-90, looseness = 1.5] (0.25, 0.7);
     \end{scope}
   \end{tikzpicture}
 \end{equation}
@@ -542,25 +542,23 @@ where $T=\Si_1$ is the two-dimensional torus.
   In particular, the dual of an $A$-bimodule is again an $A$-bimodule.
 
   Let $A$ be a symmetric Frobenius algebra.
-  \begin{enumerate}
-    \item
-      Show that the map $A\to A^*\colon a\mapsto (a, -)$ is a morphism of
-      $A$-bimodules.
-    \item
-      More generally, let $M$ be a finite-dimensional left $A$-module. Let
-      $M^\vee =\Hom_A(M, A)$; it has a natural structure of a right
-      $A$-module. Show that then the map below is an isomorphism of right
-      $A$-modules: %FIXME
-      \begin{align*}
-        M^\vee &\to M^*\\
-        f&\mapsto \eps(f(-)),
-      \end{align*}
-      and the inverse is given by
-      \begin{align*}
-        M^* &\to M^\vee\\
-        \la&\mapsto \sum \la(x_im)x^i,
-      \end{align*}
-      where $x_i, x^i$ are as in \eqref{e:e1}.
-  \end{enumerate}
+      Show that $a\mapsto (a, -)$ defines an isomorphism of $A$-bimodules
+      $A\to A^*$.
+
 \end{exercise}
+\begin{exercise}\label{ec:bimodule-central}
+  Let $A$, $B$ be associative algebras over $\kk$. Let $M$ be a
+  finite-dimensional $A$-$B$-bimodule, and let $M^*$ be the dual vector space;
+  by the previous exercise, $M^*$ is then a $B$-$A$-bimodule.
+  Let $m_i$, $m^i$ be dual bases in $M$, $M^*$. Prove that the element
+  $$
+    C=\sum m_i\otimes m^i \in M\otimes M^*
+  $$
+  is bicentral: for any $a\in A$, $b\in B$, we have
+  \begin{align*}
+    &\sum (am_i)\otimes m^i= \sum m_i \otimes (m^ia),\\
+    &\sum m_ib\otimes m^i = \sum m_i\otimes bm^i.
+  \end{align*}
+\end{exercise}
+
 \clearpage

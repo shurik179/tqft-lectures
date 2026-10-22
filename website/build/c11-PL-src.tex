@@ -29,7 +29,8 @@ of simplices. We will be mostly working with triangulations.
   and
   \begin{enumerate}
     \item Any face of a simplex $\si\in S$ is again a simplex in $S$.
-    \item The intersection of any two simplices from $S$ is a face of each of them.
+    \item The intersection of any two simplices from $S$ is either empty or a
+      face of each of them.
   \end{enumerate}
 \end{definition}
 (Note that by ``face'', we mean a face of any codimension, not necessarily
@@ -52,8 +53,8 @@ the proof.
 \begin{definition}\index{piecewise linear!map}
   Let $P$ be a polyhedron. A function $f\colon P\to \R^m$ is called \emph{%
   piecewise linear} (PL) if it is continuous and there exists a triangulation of
-  $P$ such that the restriction of $f$ to each simplex of the triangulation
-  is linear.
+  $P$ such that the restriction of $f$ to each simplex of the triangulation is
+  affine.
 
   For polyhedra $P\subset \R^N$, $L\subset \R^m$, a map $f\colon P\to L$
   is piecewise linear if it is piecewise linear as a map $P\to \R^m$.
@@ -75,10 +76,14 @@ category of PL polyhedra.
 
 \begin{definition}\label{d:PLmanifold}
   Let $M$ be a polyhedron. We will say that $M$ is a \emph{PL manifold}\index{PL
-  manifold} of dimension $n$ if, for every point $x \in M$, there exists an open
-  neighborhood $U \subset M$ containing $x$ and a piecewise linear homeomorphism
-  $f\colon U \to U'$ where $U'$ is a neighborhood of 0 in $\R^n$.
+  manifold} of dimension $n$ if every point $x \in M$ has a neighborhood
+  $N\subset M$ which is itself a polyhedron, together with a piecewise linear
+  homeomorphism $f\colon N \to \si$ onto an $n$-simplex $\si$ such that $f(x)$
+  lies in the interior of $\si$.
 \end{definition}
+(Equivalently, as in \cite[1.8]{rourke}, one can require that $x$ have an open
+neighborhood which is PL homeomorphic to an open subset of $\R^n$; this,
+however, requires defining PL maps on open subsets of polyhedra, which we skip.)
 \begin{remark}
   If $M$ is a PL manifold, then its underlying topological space is
   automatically a topological manifold. The converse, however, is not true: it
@@ -147,16 +152,17 @@ manifold is essentially equivalent to defining a smooth structure
 Let $M$ be a PL manifold. As mentioned before, it admits many different
 triangulations. It is natural to ask whether one can get from one triangulation
 to another by some operations (``moves''). The first result of this kind was
-established by Alexander in 1930, who proved that any two triangulations can be
-obtained from each other by a sequence of so-called ``stellar moves'' and their
-inverses. Unfortunately, there are infinitely many different stellar moves.
+established by Alexander \cite{alexander} in 1930, who proved that any two
+triangulations can be obtained from each other by a sequence of so-called
+``stellar moves'' and their inverses. Unfortunately, there are infinitely many
+different stellar moves.
 
 An improved version of this result was obtained by Pachner in the 1980s. For
 $n=2$, Pachner's theorem can be stated as follows.
 
 \begin{theorem}\label{t:2pachner}
-  Let $M$ be a 2-dimensional PL manifold. Then any two triangulations of $M$
-  can be obtained from each other by a finite sequence of the operations in
+  Let $M$ be a closed 2-dimensional PL manifold. Then any two triangulations of
+  $M$ can be obtained from each other by a finite sequence of the operations in
   \firef{f:2pachner} and their inverses.
 \end{theorem}
 \begin{figure}[ht]
@@ -198,15 +204,21 @@ $n=2$, Pachner's theorem can be stated as follows.
       \end{scope}
       \node[above] at (6.3, -1.4) {1-3 move};
     \end{tikzpicture}
-  \caption{Pachner moves in dimension 2}
+  \caption{Pachner moves in dimension 2.}
   \label{f:2pachner}
 \end{figure}
 These operations are called \emph{bistellar moves}\index{bistellar moves}, or
 \emph{Pachner moves}\index{Pachner moves}. They were introduced by Pachner in
 \cite{pachner}; an exposition can be found in \cite{lickorish}. They can be
-easily constructed in any dimension; we show these moves in dimension 3 in
+easily constructed in any dimension; we show these moves in dimension~3 in
 \firef{f:3pachner}, and refer the reader to the papers cited above for the
 construction in arbitrary dimension.
+
+Note that bistellar moves do not change the triangulation of the boundary; this
+is why \thref{t:2pachner} requires $M$ to be closed. For manifolds with
+non-empty boundary, there is a similar result, with bistellar moves replaced by
+the so-called elementary shellings and their inverses; see
+\cite[Theorem 5.10]{lickorish}.
 
 
 \begin{figure}[ht]
@@ -267,9 +279,9 @@ construction in arbitrary dimension.
   \end{tikzpicture}
   \caption{Pachner moves in dimension 3. In the second picture of the 2-3 move,
   the polyhedron is cut into 3 tetrahedra, all sharing the red edge; thus, any
-  horizontal cross-section looks like the RHS of the 1-3 move in dimension 2. In
-  the 1-4 move, the figure on the right is a tetrahedron cut into 4 tetrahedra,
-  all sharing the center (red) vertex.}
+  horizontal cross-section looks like the right-hand side of the 1-3 move in
+  dimension 2. In the 1-4 move, the figure on the right is a tetrahedron cut
+  into 4 tetrahedra, all sharing the center (red) vertex.}
   \label{f:3pachner}
 \end{figure}
 
@@ -300,9 +312,10 @@ B^k)$, $\mdot{C}=\ph(\del B^k)$ (and thus $C=\ph(B^k)$) for some PL map
 $\ph\colon B^k\to \R^N$ which is injective on the interior of $B^k$.
 
 In such a situation, the map $\ph$ is called a \emph{characteristic map}.
-\end{definition} It is easy to show that in fact $\ph$ is determined by $C$
-together with the decomposition $C=\odot{C}\sqcup \mdot{C}$, uniquely up to an
-automorphism of $B^k$.
+\end{definition}
+It is easy to show that in fact $\ph$ is determined by $C$ together with the
+decomposition $C=\odot{C}\sqcup \mdot{C}$, uniquely up to an automorphism of
+$B^k$ (see \cite[Theorem 3.4]{PLCW}).
 
 \begin{definition}\label{d:gen-complex}\index{generalized cell complex}
   A generalized cell complex (g.c.c.) is a finite collection $K$ of
@@ -407,23 +420,22 @@ For PLCW decompositions, we have an analog of Pachner moves. Informally,
 these operations consist of erasing a $(k-1)$-disk separating two different
 $k$-cells. More formally, they are defined as follows.
 
-Let $M$ be an $n$-dimensional PL manifold together with a PLCW
-decomposition $K$, and let $A=\ph(B^k)$ be a $k$-cell in $K$. Let
-$L=\ph^*(K)$ be the induced PLCW decomposition of the boundary $\del
-B^k=S^{k-1}$. Let $H=\{x_k=0\}$ be a hyperplane in $\R^k$; it cuts $B^k$
-into two half-balls, $B_{\pm}^k$, separated by the disk $B_0^k\simeq
-B^{k-1}$. Let $E=S^{k-1}\cap H$ be the equator of $S^{k-1}$. Assume that
-$E$ is a union of cells of $L$. Then we can construct a subdivision of $K$
-by replacing cell $A=\ph(B^k)$ by two $k$-cells $A_\pm =\ph(B_\pm^k)$ and
-a $(k-1)$-cell $A_0=\ph(B_0^k)$; in other words, we ``cut'' the $k$-ball
-$B^k$ into two parts by a $(k-1)$-dimensional disk. We will call such
-subdivisions \emph{elementary}.
+Let $M$ be an $n$-dimensional PL manifold together with a PLCW decomposition
+$K$, and let $A=\ph(B^k)$ be a $k$-cell in $K$. Let $L=\ph^*(K)$ be the induced
+PLCW decomposition of the boundary $\del B^k=S^{k-1}$. Let $H=\{x_k=1/2\}$ be a
+hyperplane in $\R^k$; it cuts $B^k$ into two half-balls, $B_{\pm}^k$, separated
+by the disk $B_0^k\simeq B^{k-1}$. Let $E=S^{k-1}\cap H$ be the equator of
+$S^{k-1}$. Assume that $E$ is a union of cells of $L$. Then we can construct a
+subdivision of $K$ by replacing cell $A=\ph(B^k)$ by two $k$-cells
+$A_\pm =\ph(B_\pm^k)$ and a $(k-1)$-cell $A_0=\ph(B_0^k)$; in other words, we
+``cut'' the $k$-ball $B^k$ into two parts by a $(k-1)$-dimensional disk. We will
+call such subdivisions \emph{elementary}.
 
 \begin{theorem}\label{t:plcw-moves}
 Any two PLCW decompositions of a PL $n$-manifold $M$ can be obtained from each
 other by a sequence of elementary subdivisions and their inverses.
 \end{theorem}
-A proof of this fact can be found in \cite{PLCW}.
+A proof of this fact can be found in \cite[Theorem 8.1]{PLCW}.
 
 For $n=2$, there are two kinds of such subdivisions:
 \begin{enumerate}
@@ -495,7 +507,7 @@ shown in \firef{f:plcw-moves-2}.
       \draw (a0)--(a2);
     \end{scope}
   \end{tikzpicture}
-  \caption{Elementary moves for $n=2$}\label{f:plcw-moves-2}
+  \caption{Elementary moves for $n=2$.}\label{f:plcw-moves-2}
 \end{figure}
 
 
@@ -546,7 +558,7 @@ is shown in \firef{f:disk-subdivisions}.
       \node[dotnode] (t) at (0,0.6) {};
     \end{scope}
   \end{tikzpicture}
-  \caption{A sequence of elementary subdivisions of a disk}
+  \caption{A sequence of elementary subdivisions of a disk.}
   \label{f:disk-subdivisions}
 \end{figure}
 

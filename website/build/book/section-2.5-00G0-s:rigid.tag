@@ -3,12 +3,12 @@
  In many monoidal categories, such as the category of finite-dimensional vector spaces or the category of finite-dimensional representations of a group $G$, in addition to the tensor product we also have the operation of taking duals: for every representation $V$, we also have the dual representation $V^*$. The following definition allows one to talk about duals in any monoidal category. <article class="env-definition" id="001F">
   <p><a class="environment-identifier" href="/tag/001F">Definition <span data-tag="001F">2.5.1</span>.</a> Let $\mathcal{C}$ be a monoidal category. A <em>dual pair</em> is a pair of objects $A,B\in \mathcal{C}$ together with morphisms </p>
   <div class="equation">
-  \begin{align*}  \operatorname{ev}& \colon A\otimes B\to \mathbf{1}\qquad \text{(evaluation morphism),}\\  \operatorname{coev}& \colon \mathbf{1}\to B\otimes A \qquad \text{(coevaluation morphism)}, \end{align*}
+  \begin{align*}  \mathrm{ev}& \colon A\otimes B\to \mathbf{1}\qquad \text{(evaluation morphism),}\\  \mathrm{coev}& \colon \mathbf{1}\to B\otimes A \qquad \text{(coevaluation morphism)}, \end{align*}
 </div>
   <p> satisfying the <em>rigidity</em> condition below. </p>
   <div class="equation" id="001G">
     <span class="equation-label"><a href="/tag/001G" data-tag="001G">2.5.1</a></span>
-    <div>\begin{equation} \label{e:rigidity} \begin{aligned} & \Bigl (B\to \mathbf{1}\otimes B \xrightarrow {\operatorname{coev}\otimes 1_ B} (B\otimes A)\otimes B \xrightarrow {\alpha _{B,A,B}} B\otimes (A\otimes B) \xrightarrow {1_ B\otimes \operatorname{ev}} B\otimes \mathbf{1}\to B\Bigr ) = 1_ B\\ & \Bigl (A\to A\otimes \mathbf{1}\xrightarrow {1_ A\otimes \operatorname{coev}} A\otimes (B\otimes A) \xrightarrow {\alpha ^{-1}_{A,B,A}} (A\otimes B)\otimes A \xrightarrow {\operatorname{ev}\otimes 1_ A} \mathbf{1}\otimes A \to A\Bigr ) = 1_ A \end{aligned} \end{equation}</div>
+    <div>\begin{equation} \label{e:rigidity} \begin{aligned} & \Bigl (B\to \mathbf{1}\otimes B \xrightarrow {\mathrm{coev}\otimes 1_ B} (B\otimes A)\otimes B \xrightarrow {\alpha _{B,A,B}} B\otimes (A\otimes B) \xrightarrow {1_ B\otimes \mathrm{ev}} B\otimes \mathbf{1}\to B\Bigr ) = 1_ B\\ & \Bigl (A\to A\otimes \mathbf{1}\xrightarrow {1_ A\otimes \mathrm{coev}} A\otimes (B\otimes A) \xrightarrow {\alpha ^{-1}_{A,B,A}} (A\otimes B)\otimes A \xrightarrow {\mathrm{ev}\otimes 1_ A} \mathbf{1}\otimes A \to A\Bigr ) = 1_ A \end{aligned} \end{equation}</div>
 </div>
   <p> In this situation we say that $A$ is a <em>left dual</em> of $B$, and $B$ is a <em>right dual</em> of $A$. </p>
 </article> Note that in this definition we do not assume that $\mathcal{C}$ is symmetric. 
@@ -32,34 +32,34 @@ The following example provides the motivation for this definition.
 </p>
 <p>
 <article class="env-example" id="00G1">
-  <p><a class="environment-identifier" href="/tag/00G1">Example <span data-tag="00G1">2.5.1</span>.</a> Let $V$ be a finite-dimensional vector space and let $V^*$ be the dual vector space. Let $\operatorname{ev}\colon V^*\otimes V\to \mathbf{k}$ be the natural pairing. Define the coevaluation </p>
+  <p><a class="environment-identifier" href="/tag/00G1">Example <span data-tag="00G1">2.5.1</span>.</a> Let $V$ be a finite-dimensional vector space and let $V^*$ be the dual vector space. Let $\mathrm{ev}\colon V^*\otimes V\to \mathbf{k}$ be the natural pairing. Define the coevaluation </p>
   <div class="equation" id="00G2">
     <span class="equation-label"><a href="/tag/00G2" data-tag="00G2">2.5.6</a></span>
-    <div>\begin{equation} \label{e:dual-vector} \begin{aligned}  \operatorname{coev}\colon \mathbf{k}& \to V\otimes V^*\\  1& \mapsto \sum v_ i\otimes v^ i \end{aligned} \end{equation}</div>
+    <div>\begin{equation} \label{e:dual-vector} \begin{aligned}  \mathrm{coev}\colon \mathbf{k}& \to V\otimes V^*\\  1& \mapsto \sum v_ i\otimes v^ i \end{aligned} \end{equation}</div>
 </div>
-  <p> where $v_ i, v^ i$ are dual bases in $V, V^*$ respectively. Then the maps $\operatorname{ev}$ and $\operatorname{coev}$ so defined satisfy the rigidity equations (<a href="/tag/001G" data-tag="001G">2.5.1</a>); thus, $(V^*, V, \operatorname{ev}, \operatorname{coev})$ form a dual pair. </p>
+  <p> where $v_ i, v^ i$ are dual bases in $V, V^*$ respectively. Then the maps $\mathrm{ev}$ and $\mathrm{coev}$ so defined satisfy the rigidity equations (<a href="/tag/001G" data-tag="001G">2.5.1</a>); thus, $(V^*, V, \mathrm{ev}, \mathrm{coev})$ form a dual pair. </p>
   <p>Indeed, one easily sees that the rigidity equations are equivalent to requiring that for any $v\in V, f\in V^*$, we have </p>
   <div class="equation" >
     <span class="equation-label">2.5.9</span>
-    <div>\begin{equation}  \begin{aligned}  \sum \langle v^ i, v\rangle v_ i & = v\\  \sum \langle f, v_ i\rangle v^ i & = f \end{aligned} \end{equation}</div>
+    <div>\begin{equation}  \begin{aligned}  \sum \langle v^ i, v\rangle v_ i & = v,\\  \sum \langle f, v_ i\rangle v^ i & = f. \end{aligned} \end{equation}</div>
 </div>
 </article> 
 </p>
 <p>
 <article class="env-lemma" id="001D">
-  <p><a class="environment-identifier" href="/tag/001D">Lemma <span data-tag="001D">2.5.1</span>.</a> A vector space $V$, considered as an object in the monoidal category $\mathbf{Vec}$, has a left dual if and only if it is finite-dimensional. In this case, the left dual is given by $V^*$, with evaluation and coevaluation defined as in Example&#160;<a href="/tag/00G1" data-tag="00G1">2.5.1</a>. </p>
-</article> 
+  <p><a class="environment-identifier" href="/tag/001D">Lemma <span data-tag="001D">2.5.1</span>.</a> A vector space $V$, considered as an object in the monoidal category $\mathbf{Vec}$, has a left dual if and only if it is finite-dimensional. In this case, the left dual is given by the dual vector space $V^*$, with evaluation and coevaluation defined as in Example&#160;<a href="/tag/00G1" data-tag="00G1">2.5.1</a>. </p>
+</article> Indeed, if $V$ has a left dual $W$, introduce $v_ i\in V$, $w_ i \in W$ by $\mathrm{coev}(1)=\sum v_ i \otimes w_ i \in V\otimes W$. Note that it must be a finite sum, by the definition of tensor product. Thus, the rigidity equation $\sum \langle w_ i, v\rangle v_ i = v$, where $\langle \,  , \, \rangle $ is the evaluation map $\mathrm{ev}\colon W\otimes V\to \mathbf{k}$, implies that $V$ is finite-dimensional. Conversely, if $V$ is finite-dimensional, then Example&#160;<a href="/tag/00G1" data-tag="00G1">2.5.1</a> shows that it has a dual. 
 </p>
 <p>
 We now return to dual objects in arbitrary monoidal categories. 
 </p>
 <p>
 It turns out that the right dual, if it exists, is unique up to a unique isomorphism. <article class="env-theorem" id="001J">
-  <p><a class="environment-identifier" href="/tag/001J">Theorem <span data-tag="001J">2.5.2</span>.</a> Let $(A, B, \operatorname{ev}, \operatorname{coev})$ and $(A,B', \operatorname{ev}', \operatorname{coev}')$ be two dual pairs with the same $A$. Then there exists a unique morphism $\varphi \colon B\to B'$ such that $\operatorname{ev}= \operatorname{ev}' \circ (1_ A\otimes \varphi )$, $\operatorname{coev}' =(\varphi \otimes 1_ A) \operatorname{coev}$. Moreover, $\varphi $ is invertible. </p>
+  <p><a class="environment-identifier" href="/tag/001J">Theorem <span data-tag="001J">2.5.2</span>.</a> Let $(A, B, \mathrm{ev}, \mathrm{coev})$ and $(A,B', \mathrm{ev}', \mathrm{coev}')$ be two dual pairs with the same $A$. Then there exists a unique morphism $\varphi \colon B\to B'$ such that $\mathrm{ev}= \mathrm{ev}' \circ (1_ A\otimes \varphi )$, $\mathrm{coev}' =(\varphi \otimes 1_ A) \mathrm{coev}$. Moreover, $\varphi $ is invertible. </p>
 </article> The proof is a standard snake-diagram argument: the required $\varphi $ is given by the composition 
 </p>
 <div class="equation">
-  \[  B \xrightarrow {\operatorname{coev}'\otimes 1_ B} B'\otimes A\otimes B \xrightarrow {1_{B'}\otimes \operatorname{ev}} B',  \]
+  \[  B \xrightarrow {\mathrm{coev}'\otimes 1_ B} B'\otimes A\otimes B \xrightarrow {1_{B'}\otimes \mathrm{ev}} B',  \]
 </div>
 <p>
  and uniqueness follows by chasing the rigidity equations. A similar statement holds for left duals. 
@@ -69,15 +69,17 @@ This allows us to talk about the right dual of $A$ as a well-defined object in $
 </p>
 <div class="equation" >
     <span class="equation-label">2.5.12</span>
-    <div>\begin{equation}  \begin{aligned}  \operatorname{ev}_ B& \colon B^*\otimes B\to \mathbf{1}\\  \operatorname{coev}_ B& \colon \mathbf{1}\to B\otimes B^*. \end{aligned} \end{equation}</div>
+    <div>\begin{equation}  \begin{aligned}  \mathrm{ev}_ B& \colon B^*\otimes B\to \mathbf{1}\\  \mathrm{coev}_ B& \colon \mathbf{1}\to B\otimes B^*. \end{aligned} \end{equation}</div>
 </div>
-<p>
-Clearly, in a symmetric monoidal category, the left dual is also a right dual. 
-</p>
 <p>
 <article class="env-definition" id="001K">
   <p><a class="environment-identifier" href="/tag/001K">Definition <span data-tag="001K">2.5.2</span>.</a> An object $A$ in a monoidal category $\mathcal{C}$ is <em>rigid</em> if it has both left and right duals. </p>
   <p>A monoidal category is <em>rigid</em> if every object is rigid. </p>
+</article> 
+</p>
+<p>
+<article class="env-remark" id="00HY">
+  <p><a class="environment-identifier" href="/tag/00HY">Remark <span data-tag="00HY">2.5.1</span>.</a> Note that in general, even if an object $A$ has both left and right duals, there is no reason to expect that they are equal (or even isomorphic). A notable exception is the case of symmetric monoidal categories, where one has a canonical isomorphism between left and right duals. More generally, categories with an isomorphism between left and right duals are called <em>pivotal</em>; we will study them in detail later (see Definition&#160;<a href="/tag/00BW" data-tag="00BW">17.3.1</a>, Chapter&#160;<a href="/tag/00C4" data-tag="00C4">18</a>). </p>
 </article> 
 </p>
 <p>
@@ -87,8 +89,8 @@ Clearly, in a symmetric monoidal category, the left dual is also a right dual.
 </p>
 <p>
 <article class="env-exercise" id="001M">
-  <p><a class="environment-identifier" href="/tag/001M">Exercise <span data-tag="001M">2.5.1</span>.</a> Show that in a dual pair, the coevaluation is uniquely determined by the remaining data: if $(A, B, \operatorname{ev}, \operatorname{coev})$ and $(A,B, \operatorname{ev}, \operatorname{coev}')$ are dual pairs, then $\operatorname{coev}= \operatorname{coev}'$. </p>
-  <p>Similarly, $\operatorname{ev}$ is uniquely determined by $(A,B, \operatorname{coev})$. </p>
+  <p><a class="environment-identifier" href="/tag/001M">Exercise <span data-tag="001M">2.5.1</span>.</a> Show that in a dual pair, the coevaluation is uniquely determined by the remaining data: if $(A, B, \mathrm{ev}, \mathrm{coev})$ and $(A,B, \mathrm{ev}, \mathrm{coev}')$ are dual pairs, then $\mathrm{coev}= \mathrm{coev}'$. </p>
+  <p>Similarly, $\mathrm{ev}$ is uniquely determined by $(A,B, \mathrm{coev})$. </p>
 </article> 
 </p>
 <p>

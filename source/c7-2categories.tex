@@ -9,17 +9,18 @@ higher dimensions, this approach becomes hard; even for $n=3$, it is impossible
 to produce a finite set of generating cobordisms.
 
 A possible way out is rethinking the very idea of a cobordism. After all, the
-initial physical motivation for TQFT was coming from path integral formulation,
+initial physical motivation for TQFT came from the path integral formulation,
 which shows that the invariant of a closed $n$-manifold can be computed by
 cutting the manifold into small local pieces, computing the path integral over
 each of them (with appropriate boundary conditions) and summing up. Thus, we
-just need to  formalize the idea of ``gluing the manifold from local pieces''.
+just need to formalize the idea of ``gluing the manifold from local pieces''.
 For this, the notion of a cobordism is not enough.
 
 One possible way of defining ``local pieces'' is using the notion of a manifold
 with corners. For $n=2$, such a manifold could look like the one shown below:
 
 %% definition of 2-category of bordisms
+\begin{center}
 \begin{tikzpicture}[thick, scale = 2]
 %  % top
 %  \draw (1, 3.5) arc (90: 270: 0.3cm and 0.1cm) -- (1.1, 3.3) ;
@@ -61,20 +62,21 @@ with corners. For $n=2$, such a manifold could look like the one shown below:
 %  \draw [->] (2.05, 2.75) to [out=90, in=0] (1.5,3.4);
 %  \draw [->] (2.05, 2.25) to [out=270, in=0] (1.5,1.35);
 \end{tikzpicture}
+\end{center}
 
 This is a manifold with corners; you can think of it as a cobordism from the
 union of two arcs at the top to the union of two intervals at the bottom. Each
 of them is not a closed manifold but a 1d cobordism. Thus, for 2-dimensional
-TQFT,  we have a structure where we have
+TQFTs, we have a structure consisting of
 \begin{itemize}
   \item 0-dimensional manifolds (corners)
   \item 1-dimensional cobordisms between them
   \item 2-dimensional cobordisms between 1d cobordisms
 \end{itemize}
 
-The appropriate language for describing this kind of structures is the
-language of 2-categories. In this chapter, we give an overview of the theory
-of 2-categories; we refer the reader to \ocite{leinster} for details.
+The appropriate language for describing this kind of structure is the language
+of 2-categories. In this chapter, we give an overview of the theory of
+2-categories; we refer the reader to \ocite{leinster} for details.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Strict 2-categories}\label{s:2cat-strict}
@@ -96,16 +98,16 @@ whatever definition we give, it must cover these examples (possibly with minor
 technical modifications).
 
 \begin{example}\label{x:cat}
-  The 2-category $\cat$ of all (small) categories. Objects of this category are
-  categories, 1-morphisms are functors, and 2-morphisms are functorial
+  The 2-category $\cat$ of all (small) categories. Objects of this 2-category
+  are categories, 1-morphisms are functors, and 2-morphisms are functorial
   morphisms.
 \end{example}
 \begin{example} \label{x:alg}
-  The 2-category $\Alg$ of algebras and bimodules. Objects of this category are
-  unital associative algebras (not necessarily finite-dimensional) over a fixed
-  ground field $\kk$, 1-morphisms $M\colon A\to B$ are $B$-$A$-bimodules,
-  and 2-morphisms are morphisms of bimodules. Composition of 1-morphisms
-  is given by tensor product over the algebra:
+  The 2-category $\Alg$ of algebras and bimodules. Objects of this 2-category
+  are unital associative algebras (not necessarily finite-dimensional) over a
+  fixed ground field $\kk$, 1-morphisms $M\colon A\to B$ are $B$-$A$-bimodules,
+  and 2-morphisms are morphisms of bimodules. Composition of 1-morphisms is
+  given by tensor product over the algebra:
   $$
   ({}_CM_B, {}_BN_A)\mapsto {}_C M\otimes_B N_A
   $$
@@ -142,20 +144,24 @@ There are two approaches to it:
 
 Following \ocite{schommer-pries}*{Appendix A.4}, we will call diagrams of the
 first kind \emph{pasting diagrams} and diagrams of the second kind \emph{string
-diagrams}. In both cases, we will accept the convention that 1-morphisms go
-``from left to right'', and 2-morphisms go ``from top to bottom''. The figure
-below (borrowed with modifications from \ocite{schommer-pries}) shows a
-comparison of these two types of graphical presentation.
+diagrams}. In both cases, we adopt the convention that 1-morphisms go ``from
+right to left'', and 2-morphisms go ``from top to bottom''. It may seem strange
+--- normally when one writes maps, the arrows go from left to right --- but it
+does make many constructions (most importantly, composition of 1-morphisms) look
+more natural.
+
+The figure below (borrowed with modifications from \ocite{schommer-pries}) shows
+a comparison of these two types of graphical presentation.
 
 \begin{figure}[ht]
   \begin{tikzpicture}[thick,every node/.style={font=\small},>=stealth]
     %% pasting diagram
     % objects
-    \node (x) at (0,0) {$X$};
-    \node (y) at (2,0) {$Y$};
+    \node (x) at (2,0) {$X$};
+    \node (y) at (0,0) {$Y$};
     % 1-morphisms
-    \draw[->, thick, bend left=35] (x) to node[above] {$f$} (y);
-    \draw[->, thick, bend right=35] (x) to node[below] {$g$} (y);
+    \draw[->, thick, bend left=35] (x) to node[below] {$g$} (y);
+    \draw[->, thick, bend right=35] (x) to node[above] {$f$} (y);
     % 2-morphism as a double arrow between the 1-morphisms
     \draw[line width=0.6pt, double distance=1.5pt,->] (1,0.25) -- (1,-0.25)
     node[midway, right] {$\al$};
@@ -169,8 +175,8 @@ comparison of these two types of graphical presentation.
       \node (RT) at (2,2)   {};
       \node (RB) at (2,0)    {};
       %%%% objects
-      \node (x) [label=left:$X$] at (0,1) {};
-      \node (y) [label=right:$Y$] at (2,1) {};
+      \node (y) [label=left:$Y$] at (0,1) {};
+      \node (x) [label=right:$X$] at (2,1) {};
       %%%%% 1-morphisms
       \node (f) [label=above:$f$] at (1,2) {};
       \node (g) [label=below:$g$] at (1,0) {};
@@ -190,24 +196,23 @@ comparison of these two types of graphical presentation.
       \draw (g.center) -- (g |- al.south);
     \end{scope}
   \end{tikzpicture}
-  \caption{Pasting Diagrams vs String Diagrams}
+  \caption{Pasting diagrams vs.\ string diagrams.}
 \end{figure}
 
-To turn \deref{d:2-cat-prelim} into a rigorous definition, we need to
-define compositions for 1-morphisms and 2-morphisms and state appropriate
-associativity and unit laws. There are a couple of subtle points; for
-example, for 2-morphisms we need not only composition of 2-morphisms
-shown below (vertical composition)
+To turn \deref{d:2-cat-prelim} into a rigorous definition, we need to define
+compositions for 1-morphisms and 2-morphisms and state appropriate associativity
+and unit laws. There are a couple of subtle points; for example, for 2-morphisms
+we need not only the obvious composition of 2-morphisms (vertical composition)
 \begin{figure}[h]
   \begin{tikzpicture}[thick,every node/.style={font=\small},>=stealth]
     %% pasting diagram
     % objects
-    \node (x) at (0,0) {$X$};
-    \node (y) at (2,0) {$Y$};
+    \node (x) at (2,0) {$X$};
+    \node (y) at (0,0) {$Y$};
     % 1-morphisms
-    \draw[->,  bend left=45] (x) to node[above] {$f_1$} (y);
+    \draw[->,  bend right=45] (x) to node[above] {$f_1$} (y);
     \draw[->](x)--(y); %node[pos=0.2, above]{$f_2$};
-    \draw[->,  bend right=45] (x) to node[below] {$f_3$} (y);
+    \draw[->,  bend left=45] (x) to node[below] {$f_3$} (y);
     % 2-morphism as a double arrow between the 1-morphisms
     \draw[2morphism,->] (1,0.5) -- (1,0.05)
     node[midway, right] {$\al$};
@@ -217,16 +222,17 @@ shown below (vertical composition)
     (2.5,0)--(3.5,0);
     \begin{scope}[xshift=4cm]
       % objects
-      \node (x) at (0,0) {$X$};
-      \node (y) at (2,0) {$Y$};
+      \node (x) at (2,0) {$X$};
+      \node (y) at (0,0) {$Y$};
       % 1-morphisms
-      \draw[->,  bend left=45] (x) to node[above] {$f_1$} (y);
-      \draw[->,  bend right=45] (x) to node[below] {$f_3$} (y);
+      \draw[->,  bend right=45] (x) to node[above] {$f_1$} (y);
+      \draw[->,  bend left=45] (x) to node[below] {$f_3$} (y);
       % 2-morphism as a double arrow between the 1-morphisms
       \draw[2morphism,->] (1,0.5) -- (1,-0.5)
       node[midway, right] {$\be\al$};
     \end{scope}
   \end{tikzpicture}
+  \caption{Vertical composition of 2-morphisms.}
 \end{figure}
 
 \noindent
@@ -236,37 +242,38 @@ to distinguish it from the vertical composition:
   \begin{tikzpicture}[thick,every node/.style={font=\small},>=stealth]
     %% pasting diagram
     % objects
-    \node (x) at (0,0) {$X$};
+    \node (x) at (4,0) {$X$};
     \node (y) at (2,0) {$Y$};
-    \node (z) at (4,0) {$Z$};
+    \node (z) at (0,0) {$Z$};
     % 1-morphisms
-    \draw[->,  bend left=35] (x) to node[above] {$f_1$} (y);
-    \draw[->,  bend right=35] (x) to node[below] {$g_1$} (y);
-    \draw[->,  bend left=35] (y) to node[above] {$f_2$} (z);
-    \draw[->,  bend right=35] (y) to node[below] {$g_2$} (z);
+    \draw[->,  bend right=35] (x) to node[above] {$f_1$} (y);
+    \draw[->,  bend left=35] (x) to node[below] {$g_1$} (y);
+    \draw[->,  bend right=35] (y) to node[above] {$f_2$} (z);
+    \draw[->,  bend left=35] (y) to node[below] {$g_2$} (z);
     % 2-morphism as a double arrow between the 1-morphisms
-    \draw[2morphism,->] (1,0.3) -- (1,-0.3) node[midway, right] {$\al$};
-    \draw[2morphism,->] (3,0.3) -- (3,-0.3) node[midway, right] {$\be$};
+    \draw[2morphism,->] (1,0.3) -- (1,-0.3) node[midway, right] {$\be$};
+    \draw[2morphism,->] (3,0.3) -- (3,-0.3) node[midway, right] {$\al$};
     \draw[->,squiggly]
     (4.5,0)--(5.5,0);
     \begin{scope}[xshift=6cm]
       % objects
-      \node (x) at (0,0) {$X$};
-      \node (z) at (2,0) {$Z$};
+      \node (x) at (2,0) {$X$};
+      \node (z) at (0,0) {$Z$};
       % 1-morphisms
-      \draw[->,  bend left=35] (x) to node[above] {$f_2f_1$} (z);
-      \draw[->,  bend right=35] (x) to node[below] {$g_2g_1$} (z);
+      \draw[->,  bend right=35] (x) to node[above] {$f_2f_1$} (z);
+      \draw[->,  bend left=35] (x) to node[below] {$g_2g_1$} (z);
       % 2-morphism as a double arrow between the 1-morphisms
       \draw[2morphism,->] (1,0.3) -- (1,-0.3)
       node[midway, right, scale =0.7] {$\be\ccirc \al$};
     \end{scope}
   \end{tikzpicture}
+  \caption{Horizontal composition of 2-morphisms.}
 \end{figure}
 
-We can save some effort if we start by saying that for given objects
-$X,Y$, all 1-morphisms between them, together with 2-morphisms between those,
-form a category. That takes care of (vertical) composition of 2-morphisms,
-identity 2-morphism, etc.
+We can save some effort if we start by saying that for given objects $X,Y$, all
+1-morphisms between them, together with 2-morphisms between those, form a
+category. That takes care of (vertical) composition of 2-morphisms, identity
+2-morphisms, etc.
 
 \begin{definition}\label{d:2-cat-strict}\index{2-category!strict}
   A strict 2-category $\calC$ is the following collection of data:
@@ -311,15 +318,15 @@ meaning of ``$1_X$ is a unit for horizontal composition''.
     \begin{tikzpicture}[thick,every node/.style={font=\small},>=stealth]
       %% pasting diagram
       % objects
-      \node (x) at (0,0) {$X$};
+      \node (x) at (4,0) {$X$};
       \node (y) at (2,0) {$Y$};
-      \node (z) at (4,0) {$Z$};
+      \node (z) at (0,0) {$Z$};
       % 1-morphisms
-      \draw[->,  bend left=45] (x) to node[above] {$f_1$} (y);
-      \draw[->,  bend right=45] (x) to node[below] {$g_1$} (y);
+      \draw[->,  bend right=45] (x) to node[above] {$f_1$} (y);
+      \draw[->,  bend left=45] (x) to node[below] {$g_1$} (y);
       \draw[->] (x)--(y);
-      \draw[->,  bend left=45] (y) to node[above] {$f_2$} (z);
-      \draw[->,  bend right=45] (y) to node[below] {$g_2$} (z);
+      \draw[->,  bend right=45] (y) to node[above] {$f_2$} (z);
+      \draw[->,  bend left=45] (y) to node[below] {$g_2$} (z);
       \draw[->] (y)--(z);
       % 2-morphism as a double arrow between the 1-morphisms
       \draw[2morphism,->] (1,0.4) -- (1,0.1);
@@ -330,30 +337,30 @@ meaning of ``$1_X$ is a unit for horizontal composition''.
       \draw[->,squiggly] (4.75,0)--(5.75,0);
       \begin{scope}[xshift=6.25cm]
         % objects
-        \node (x) at (0,0) {$X$};
-        \node (z) at (2,0) {$Z$};
+        \node (x) at (2,0) {$X$};
+        \node (z) at (0,0) {$Z$};
         % 1-morphisms
-        \draw[->,  bend left=35] (x) to node[above] {$f_2f_1$} (z);
-        \draw[->,  bend right=35] (x) to node[below] {$g_2g_1$} (z);
+        \draw[->,  bend right=35] (x) to node[above] {$f_2f_1$} (z);
+        \draw[->,  bend left=35] (x) to node[below] {$g_2g_1$} (z);
         % 2-morphism as a double arrow between the 1-morphisms
         \draw[2morphism,->] (1,0.3) -- (1,-0.3);
       \end{scope}
     \end{tikzpicture}
   \end{figure}
   This is known as the ``exchange condition''; it is a special case of the
-  so-called \emph{pasting theorem}; broadly speaking, this theorem claims that given a
-  composable pasting diagram, the result of composition does not depend on the order
-  in which we are doing the compositions. Formulating it precisely is somewhat
-  technical; see \ocite{power-pasting}.
+  so-called \emph{pasting theorem}; broadly speaking, this theorem claims that
+  given a composable pasting diagram, the result of composition does not depend
+  on the order in which we do the compositions. Formulating it precisely is
+  somewhat technical; see \ocite{power-pasting}.
 \end{exercise}
 \begin{lemma}\label{l:eckmann-hilton}
   Let $X$ be an object in a strict 2-category $\calC$. Consider the monoid of
   2-morphisms $\Hom(1_X, 1_X)$. Then horizontal and vertical compositions
   coincide, and the resulting composition is commutative.
 \end{lemma}
-This is known as the \emph{Eckmann--Hilton argument}\index{Eckmann--Hilton argument}; see
-\ocite{leinster}*{Lemma 1.2.4}. It can be viewed as a categorical analog of
-the well-known topological fact: for $k>1$, homotopy groups $\pi_k(X)$
+This is known as the \emph{Eckmann--Hilton argument}\index{Eckmann--Hilton
+argument}; see \ocite{leinster}*{Lemma 1.2.4}. It can be viewed as a categorical
+analog of the well-known topological fact: for $k>1$, homotopy groups $\pi_k(X)$
 are commutative.
 
 \begin{exercise}\label{ec:algebra-in-2cat}
@@ -363,16 +370,16 @@ are commutative.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Weak 2-categories}\label{s:weak-2cat}
 There is one problem with the notion of strict 2-category: this definition is
-too strict. For example, in the proposed 2-category of algebras and bimodules,
-the identity 1-morphism $1_A\in \Hom(A,A)$ is $A$ considered as an $A$-bimodule.
-But if $M$ is an $A$-$B$-bimodule, $A\otimes_A M$ is not equal to $M$: it is only
-isomorphic. Thus, we need to relax the associativity condition for composition
-of 1-morphisms, similarly to what we did with the associativity condition for
-monoidal categories.
+too restrictive. For example, in the proposed 2-category of algebras and
+bimodules, the identity 1-morphism $1_A\in \Hom(A,A)$ is $A$ considered as an
+$A$-bimodule. But if $M$ is an $A$-$B$-bimodule, $A\otimes_A M$ is not equal to
+$M$: it is only isomorphic. Thus, we need to relax the associativity and unit
+conditions for composition of 1-morphisms, similarly to what we did for monoidal
+categories.
 
 \begin{definition}\label{d:2-cat-weak}
-  A \emph{weak 2-category}\index{weak 2-category} (also called a bicategory) $\calC$ is the following
-  collection of data:
+  A \emph{weak 2-category}\index{weak 2-category} (also called a bicategory)
+  \index{bicategory} $\calC$ is the following collection of data:
   \begin{itemize}
     \item A class of objects $\calC_0$
     \item For any $X, Y\in \calC_0$, a category $\Hom_\calC(X,Y)$. Objects of
@@ -382,6 +389,9 @@ monoidal categories.
       $$
         H\colon \Hom(X,Y)\times \Hom(Y,Z)\to \Hom(X,Z)
       $$
+      As usual, for 1-morphisms $f,g$, we will write just $fg$ instead of
+      $H(g,f)$; similarly, for 2-morphisms $\al,\be$, we will write
+      $\al\ccirc \be$ for $H(\be,\al)$.
     \item For every $X\in \calC_0$, an identity 1-morphism $1_X\in \Hom(X,X)$
     \item For any quadruple of objects $X,Y,Z,W\in \calC$, an isomorphism
       $\al$ of functors $H\circ (H\times \id)$ and $H\circ (\id \times H)$,
@@ -420,14 +430,15 @@ of weak 2-categories.
 \end{example}
 \begin{example}\label{x:BC}
   Let $\calC$ be a monoidal category. Define the 2-category $\calB\calC$ as the
-  2-category with one object $*$ and morphisms given by $\Hom_{\calB\calC}(*,*)
-  =\calC$, with horizontal composition given by tensor product. It is easy to
-  see that this is indeed a 2-category; conversely, every 2-category with only
-  one object is obtained in this way. This category is called the
-  \emph{delooping}\index{delooping} of $\calC$. Moreover, given monoidal
-  categories $\calC$, $\calD$, a monoidal functor $F\colon \calC\to\calD$ is the
-  same as a weak functor between weak 2-categories $F\colon \calB\calC\to
-  \calB\calD$, see \ocite{leinster}*{Example 1.5.9}.
+  2-category with one object $*$ and morphisms given by
+  $\Hom_{\calB\calC}(*,*) =\calC$, with horizontal composition given by tensor
+  product. It is easy to see that this is indeed a 2-category; conversely, every
+  2-category with only one object is obtained in this way. This 2-category is
+  called the \emph{delooping}\index{delooping} of $\calC$. Moreover, given
+  monoidal categories $\calC$, $\calD$, a monoidal functor
+  $F\colon \calC\to\calD$ is the same as a weak functor between weak
+  2-categories $F\colon \calB\calC\to \calB\calD$, see \ocite{leinster}*{Example
+  1.5.9}.
 \end{example}
 
 \begin{remark}\label{r:BG}
@@ -446,19 +457,19 @@ of weak 2-categories.
   ``delooping''.
 
   The relation $\calB G\simeq \Pi_1(BG)$ above is just the beginning of a chain
-  of relations. For example, let $G$ be a topological
-  group (which we assume to be nice enough, e.g. having the topology of a CW
-  complex); by \exref{x:fund-group}, its fundamental groupoid $\Pi_1(G)$ is a
-  monoidal category, so we can define its delooping $\calB (\Pi_1(G))$ which is
-  a weak 2-category. Then we have an equivalence of weak 2-categories
+  of relations. For example, let $G$ be a topological group (which we assume to
+  be nice enough, e.g., having the topology of a CW complex); by
+  \exref{x:fund-group}, its fundamental groupoid $\Pi_1(G)$ is a monoidal
+  category, so we can define its delooping $\calB (\Pi_1(G))$ which is a weak
+  2-category. Then we have an equivalence of weak 2-categories
   \begin{equation}
     \calB (\Pi_1(G))\cong \Pi_{\le 2}(BG)
   \end{equation}
   where $BG$ is the classifying space, and $\Pi_{\le 2}$ is the fundamental
   2-groupoid (see \exref{x:2groupoid}).
 
-  This statement has a natural generalization for any $k$, which we will
-  discuss in FIXME.
+  This statement has a natural generalization for any $k$, which we will discuss
+  in \seref{s:monoidal-infty}.
 \end{remark}
 
 \begin{theorem}\label{t:strictify-bicategories}
@@ -467,7 +478,7 @@ of weak 2-categories.
 This theorem is similar to the coherence theorem \thref{t:strictify}; we refer
 the reader to \ocite{leinster}*{Theorem 1.5.15} for the proof.
 
-\begin{remark}\label{r:stictify-3-cat}
+\begin{remark}\label{r:strictify-3-cat}
   Do not let this theorem give you the wrong idea. For $n=3$, the notion of a
   weak $3$-category (which is quite hard to define, see
   \ocite{gordon-power-street}) is not equivalent to that of a strict 3-category
@@ -512,21 +523,20 @@ recall the notion of associativity at previous levels of complexity:
   \item when defining a monoid, we had a map of sets $M\times M \to M$
     and we required $a(bc) = (ab)c$
   \item when defining a monoidal category, we had a functor
-    $\otimes\colon \calC\times \calC \to \calC$;
-    the requirement $A\otimes (B \otimes C) = (A\otimes B) \otimes C$
-    does not make sense (objects in a category are never
-    equal), so instead we introduced the associativity isomorphism
-    $\al \colon (A\otimes B)\otimes C \to A\otimes (B \otimes C)$ and
-    imposed an extra consistency relation, the pentagon axiom (which
-    comes from trying to identify all 5 possible
-    ways of bracketing the tensor product of 4 objects)
-  \item now, in a 2-category, we need to have the tensor product functor and
-    the associativity isomorphism $\al$. But now each side of the pentagon axiom
-    is a composition of 1-morphisms. By the same logic, it is meaningless to
-    require that this diagram is commutative --- 1-morphisms in a 2-category are
-    rarely equal, just isomorphic. Thus, we need to provide a 2-isomorphism
-    $\pi$ between the two sides of the pentagon diagram; we will call it
-    ``pentagrammator''.
+    $\otimes\colon \calC\times \calC \to \calC$; the requirement
+    $A\otimes (B \otimes C) = (A\otimes B) \otimes C$ does not make sense
+    (objects in a category are rarely equal), so instead we introduced the
+    associativity isomorphism $\al \colon (A\otimes B)\otimes C \to A\otimes (B
+    \otimes C)$ and imposed an extra consistency relation, the pentagon axiom
+    (which comes from trying to identify all 5 possible ways of bracketing the
+    tensor product of 4 objects)
+  \item now, in a monoidal 2-category, we need to have the tensor product
+    functor and the associativity isomorphism $\al$. But now each side of the
+    pentagon axiom is a composition of 1-morphisms. By the same logic, it is
+    meaningless to require that this diagram is commutative --- 1-morphisms in a
+    2-category are rarely equal, just isomorphic. Thus, we need to provide a
+    2-isomorphism $\pi$ between the two sides of the pentagon diagram; we will
+    call it ``pentagonator''.
   \end{itemize}
 
   \begin{equation}\label{e:pentagon-2cat}
@@ -552,16 +562,16 @@ recall the notion of associativity at previous levels of complexity:
   \end{equation}
 
 
-The so-defined pentagrammator must itself satisfy some compatibility
-conditions. Not surprisingly, it comes from a cell of dimension 3 in Stasheff's
-associahedron $K_5$ (see \reref{r:stasheff}). Recall that  this polyhedron has
-14 vertices, corresponding to 14 bracketings of the tensor product of 5
-objects; edges of $K_5$  correspond to application of associativity
-isomorphisms, and 2-cells correspond to  pentagon axiom and functoriality
-relation. As discussed before, the MacLane coherence axiom for monoidal
-categoires implies that the 2-skeleton of $K_5$ is simply-connected.  In fact,
-it is homeomorphic to a 2-sphere: $K_5$ is topologically a 3-ball, and the
-2-skeleton is the boundary of that ball.
+The so-defined pentagonator must itself satisfy some compatibility conditions.
+Not surprisingly, it comes from a cell of dimension 3 in Stasheff's
+associahedron $K_5$ (see \reref{r:stasheff}). Recall that this polyhedron has 14
+vertices, corresponding to 14 bracketings of the tensor product of 5 objects;
+edges of $K_5$ correspond to applications of associativity isomorphisms, and
+2-cells correspond to pentagon axioms and functoriality relations. As discussed
+before, Mac Lane's coherence theorem for monoidal categories implies that the
+2-skeleton of $K_5$ is simply connected. In fact, it is homeomorphic to a
+2-sphere: $K_5$ is topologically a 3-ball, and the 2-skeleton is the boundary of
+that ball.
 
 We now add a relation corresponding to the single 3-cell in $K_5$;
 this relation has the form
@@ -572,8 +582,8 @@ this relation has the form
   \text{(composition of 2-morphisms in the 2-cells in the lower hemisphere)}.
 \end{align*}
 
-This gives us a consistency relation for the pentagrammator 2-morphism, called
-the \emph{associahedron} equation. To give you some idea of what it looks like,
+This gives us a consistency relation for the pentagonator 2-morphism, called the
+\emph{associahedron} equation. To give you some idea of what it looks like,
 \firef{f: associahedron} shows the pasting diagram for one side of the
 associahedron equation, which corresponds to the upper hemisphere in the
 14-vertex 3-cell. The lower side is similar. (This diagram is copied from
@@ -657,12 +667,76 @@ We will not be providing any details of this, referring the reader to
 \end{example}
 
 \begin{remark}
-  Recall that a monoidal category $\calC$ is essentially the same as a
-  weak 2-category $\calB\calC$ with one object. Similarly, a monoidal
-  2-category is the same as a weak 3-category with one object; the
+  Recall that a monoidal category $\calC$ is essentially the same as a weak
+  2-category $\calB\calC$ with one object (see \exref{x:BC}). Similarly, a
+  monoidal 2-category is the same as a weak 3-category with one object; the
   associahedron equation is a special case of a consistency equation for
   associativity of composition of 1-morphisms in a 3-category.
 \end{remark}
+
+Recall that in the case of usual monoidal categories, we were frequently using
+graphical language, illustrating morphisms between tensor products of objects
+by diagrams, see Convention~\ref{c:graphical-monoidal}. For monoidal
+2-categories, we will extend this convention.
+
+\begin{convention}\label{c:graphical-2monoidal}
+  We will illustrate 1- and 2-morphisms in a monoidal 2-category by
+  diagrams in 3d as follows, see \firef{f:graphical2-monoidal}:
+\begin{itemize}
+  \item 1-morphisms are depicted horizontally ($x$-adirection),
+    going from right to left
+  \item 2-morphisms are depicted vertically ($z$-direction),
+    going top to bottom
+  \item tensor products are in the direction perpendicular to the
+     plane of the paper  ($y$-direction)
+\end{itemize}
+\end{convention}
+Of course, since the printed version of the book is printed on 2-dimensional
+paper, we will project these diagrams to two dimensions.
+
+\begin{figure}[ht]
+  \begin{tikzpicture}
+      \draw[->] (0,0)-- +(-2cm,0) node[pos=0.5, above] {\small$1$-morphisms};
+      \draw[->] (0,0)-- +(0,-2cm) node[pos=0.5, right] {\small$2$-morphisms};
+      \draw[->] (0,0)-- (230:1.5cm) node[pos=0.7, above left] {\small$\otimes$};
+  \end{tikzpicture} \qquad
+  \begin{tikzpicture}
+   \begin{scope}
+      \node[morphism] (f) at (0,0) {\small$f$};
+      \draw (f)-- +(1,0) node[right] {\small$A$};
+      \draw (f.150)-- +(-1,0) node[left] {\small$B_1$};
+      \draw (f.210)-- +(-1.2,0) node[left] {\small$B_2$};
+   \end{scope}
+   \draw[->,2morphism] (0, -0.5)--(0,-1.5);
+   \begin{scope}[yshift = -2cm]
+      \node[morphism] (g) at (0,0) {\small$g$};
+      \draw (g)-- +(1,0) node[right] {\small$A$};
+      \draw (g.150)-- +(-1,0) node[left] {\small$B_1$};
+      \draw (g.210)-- +(-1.2,0) node[left] {\small$B_2$};
+   \end{scope}
+  \end{tikzpicture}
+  \caption{Convention for diagrams in monoidal
+   2-categories. Diagram on the right shows 2-morphism
+   $f\implies g$ where $f,g$ are 1-morphisms
+   $A\to B_1\otimes B_2$}\label{f:graphical2-monoidal}
+\end{figure}
+
+Note that different references use different conventions, so care should be
+taken when combining results from different sources.
+
+So far we have only discussed the monoidal structure. A braiding on a monoidal
+2-category is an equivalence $c_{A,B}\colon A\otimes B\to B\otimes A$, natural
+up to isomorphism, together with 2-isomorphisms filling the two hexagon
+diagrams; a symmetric structure requires, in addition, a 2-isomorphism
+$c_{B,A}\circ c_{A,B}\simeq 1$ (called the \emph{syllepsis}\index{syllepsis})
+and further coherence relations. Writing all of this out takes several pages;
+the complete definition can be found in \ocite{schommer-pries}*{Appendix C}, and
+\ocite{shulman} gives a practical way of constructing such structures. In the
+language of the remark above, monoidal, braided, and symmetric monoidal
+2-categories correspond to 3-, 4-, and higher categories with only one object,
+one 1-morphism, and so on, as in the ``periodic table'' of
+\ocite{baez-dolan-tqft}; see also \ocite{gordon-power-street} for the theory of
+tricategories.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -690,14 +764,17 @@ $\Bil(\calC\times\calD, \calE)$ the category of $\kk$-bilinear functors $F\colon
 
 \begin{definition}\label{d:deligne-product}
   The Deligne product of $\kk$-linear categories $\calC$, $\calD$ is a
-  $\kk$-linear category $\calC\boxtimes \calD$ together with a bilinear functor
-  $\calC\times\calD\to \calC\boxtimes\calD$ such that for any $\calE$, we have
-  an equivalence
+  $\kk$-linear category $\calC\boxtimes \calD$ together with an equivalence, for
+  every $\kk$-linear category $\calE$
   $$
-    \Bil(\calC\times\calD, \calE)\simeq \Fun(\calC\boxtimes\calD, \calE).
+    \Bil(\calC\times\calD, \calE)\simeq \Fun(\calC\boxtimes\calD, \calE),
   $$
   where $\Fun$ is the category of $\kk$-linear right exact functors.
 \end{definition}
+In particular, applying this to $\calE=\calC\boxtimes\calD$, we see that we have
+a $\kk$-bilinear functor $\calC\times\calD\to \calC\boxtimes \calD$ which is
+right exact in each of the arguments.
+
 This definition mimics the definition of tensor product of vector spaces as a
 universal object. As usual with such definitions, if such a category
 $\calC\boxtimes\calD$ exists, it is unique: any two such categories are
@@ -728,8 +805,9 @@ this theorem as well as results below.
          \Hom_{\calD} (X_2, Y_2 ).
     $$
   \item If $\calC$, $\calD$ are semisimple $\kk$-linear categories with simple
-    objects $X_i, Y_j$ respectively, then $\calC\boxtimes \calD$ is also
-    semisimple, with simple objects $X_i\boxtimes Y_j$.
+    objects $X_i, Y_j$ respectively, and $\kk$ is algebraically closed, then
+    $\calC\boxtimes \calD$ is also semisimple, with simple objects
+    $X_i\boxtimes Y_j$.
    \end{enumerate}
 \end{lemma}
 

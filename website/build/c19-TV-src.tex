@@ -6,7 +6,8 @@
 
 In this chapter, we define an extended 3-dimensional TQFT called
 Turaev--Viro theory. It will be defined as a lattice theory: we will define
-$Z(M)$ by choosing a cell decomposition of $M$, writing $Z(M)$ as a state
+$Z(\ThreeManifold)$ by choosing a cell decomposition of 3d manifold  
+$\ThreeManifold$, writing $Z(\ThreeManifold)$ as a state
 sum, and then proving that it is independent of the choice of cell
 decomposition. In many ways, it is very similar to the definition of
 2-dimensional FHK theory in \chref{c:2d-lattice}, but replacing a separable
@@ -28,9 +29,13 @@ Throughout this chapter, $\calC$ is a spherical fusion category over an
 algebraically closed field $\kk$ of characteristic zero. We keep all
 notation from the previous chapter, in particular denoting by $\OC$ the set
 of isomorphism classes of simple objects in $\calC$ and choosing a
-representative $X_i$ for each $i\in \OC$. We denote by $E$ the set of oriented
- edges (1-cells) of $M$. A manifold with a choice of PLCW decomposition will be 
- called a combinatorial manifold. Our main reference is \cite{balsam-kirillov}.
+representative $X_i$ for each $i\in \OC$. A manifold with a choice of PLCW 
+ decomposition will be called a combinatorial manifold. In particular, 
+ we will choose a PLCW decomposition
+ $K$ of $\ThreeManifold$, with the set of 3-cells $K_3$, the set of 2-cells
+ $K_2$, the set of 1-cells $K_1$, and the set of vertices $K_0$. We will 
+ also denote by $E$ the set of oriented edges of $\ThreeManifold$.
+ Our main reference is \cite{balsam-kirillov}.
 
 
 
@@ -51,16 +56,16 @@ $$
 Z_\calC( \emptyset_0)=\vecf
 $$
 
-To each unoriented edge $r \in E$, assign an object
+To each unoriented edge $r \in K_1$, assign an object
 \[
-E_r = \bigoplus_{i \in \OC}  X_i \boxtimes X_i^* \in \calC_{r'} \boxtimes \calC_{r''}
+e_r = \bigoplus_{i \in \OC}  X_i \boxtimes X_i^* \in \calC_{r'} \boxtimes \calC_{r''}
 \]
-where $r',r''$ are two possible orientations of $r$. Because of symmetry of $E_r$ ( see \leref{l:spherical-E} ),
+where $r',r''$ are two possible orientations of $r$. Because of symmetry of $e_r$ ( see \leref{l:spherical-E} ),
  it doesn't matter which orientation is labelled $r'$ or $r''$.
 
-For an oriented 1-manifold $N$ ( possibly with a boundary ) we choose a cell decompostion of it and define
+For an oriented 1-manifold $\OneManifold$ ( possibly with a boundary ) we choose a cell decompostion of it and define
 \[
-Z_\calC (N) = \dots \boxtimes_\calC \calC \boxtimes_\calC \calC \dots
+Z_\calC (\OneManifold) = \dots \boxtimes_\calC \calC \boxtimes_\calC \calC \dots
 \]
 where a $\calC$ comes from each edge, and a $\boxtimes_\calC$ comes from each internal vertex. ( This is analogous to 
 \eqref{e:ZAN-def}, with quotient being achieved by the balanced tensor product. See figure below for a visualization. )
@@ -98,59 +103,64 @@ positively oriented point, it should be assigned the identity 1-morphism of $\ca
 the bimodule category $_\calC \calC_\calC$.
 
 \begin{exercise}
-	Show that $Z_\calC ( S^1 ) \simeq \calZ(\calC)$. ( Recall from \thref{t:cat-trace} and \thref{t:category-inv-coinv} 
+	Show that $Z_\calC ( S^1 ) \simeq \calZ(\calC)$. ( Recall from \thref{t:cat-trace} and 
+	\thref{t:category-inv-coinv} 
 	that $ \circtensor \calC \simeq  \calC\boxtimes_{\calC^e} \calC \simeq  \calZ(\calC) $. )
 \end{exercise}
 
-Since the one-dimensional empty manifold $\emptyset_1$ is unit under disjoint union of one-manifolds, it should 
+Since the one-dimensional empty manifold $\emptyset_1$ is unit under disjoint union of 
+one-manifolds, it should 
 be assigned $\vecf$ ( as bimodule over $\vecf$ ) by $Z$ functor:
 
 \[
 Z_{\calC}(\emptyset_1)=\vecf
 \]
 
-We used the subscript $\calC$ in this section just to emphasize that the assignment of data by a Turaev--Viro TQFT 
+We used the subscript $\calC$ in this section just to emphasize that the assignment of data 
+by a Turaev--Viro TQFT 
 depends on the choice of $\calC$. We will suppress this subscript in the remaining sections.
 %%%%%%%%%%
 \section{Turaev--Viro theory in dimension $2$}\label{s:tv-dim2}
 
-We will now consider what kind of data is assigned by $Z$ to a two-dimensional surface $N$. When
- $\partial N = \emptyset$, $Z(N)$ should be a functor from $Z(\emptyset_1)$ to $Z(\emptyset_1)$.
+We will now consider what kind of data is assigned by $Z$ to a two-dimensional surface $\TwoManifold$. 
+When $\partial \TwoManifold = \emptyset_1$, $Z(\TwoManifold)$ should be a functor 
+from $Z(\emptyset_1)$ to $Z(\emptyset_1)$.
 
 \[ 
-Z(N): \vecf \rightarrow \vecf
+Z(\TwoManifold): \vecf \rightarrow \vecf
 \]
 
 \begin{exercise}
-	Show that $Z(N): \vecf \rightarrow \vecf$ is naturally isomorphic to tensoring with the vector space 
-	$$ W_N := Z(N)(\kk).$$ Namely for any vector space $V \in \vecf$, we have $Z(N)(V) \simeq W_M \otimes_\kk V$. 
-	Thus we may identify the functor $Z(N)$ with the vector space space $W_N$.
+	Show that $Z(\TwoManifold): \vecf \rightarrow \vecf$ is naturally isomorphic to tensoring with the 
+	vector space 
+	$$ W_\TwoManifold := Z(\TwoManifold)(\kk).$$ 
+	Namely for any vector space $V \in \vecf$, we have 
+	$Z(\TwoManifold)(V) \simeq W_M \otimes_\kk V$. 
+	Thus we may identify the functor $Z(\TwoManifold)$ with the vector space $W_\TwoManifold$.
 \end{exercise}
 
-This exercise agrees with our expectation that a 3d TQFT should assign a vector space to a closed two-dimensional surface.
+This exercise agrees with our expectation that a 3d TQFT should assign a vector space to a closed
+ two-dimensional surface.
 
 
-More generally, if $\partial N \ne \emptyset$, $Z(N)$ is a functor from the finite abelian category $Z(\ov{\partial  N})$ 
-to $\vecf$. Here again we are considering $N$ as a bordism from $\partial N$ to the empty set ( similar to \chref{c:2d-lattice} ).
+More generally, if $\partial \TwoManifold \ne \emptyset$, $Z(\TwoManifold)$ is a functor from the finite
+ abelian category $Z(\ov{\partial  \TwoManifold})$ 
+to $\vecf$. Here again we are considering $\TwoManifold$ as a bordism from 
+$\partial \TwoManifold$ to the empty set, $Z(\TwoManifold): Z(\ov{\partial  \TwoManifold}) \rightarrow \vecf$
+ ( similar to \chref{c:2d-lattice} ).
 
-\[
-Z(N): Z(\ov{\partial  N}) \rightarrow \vecf
-\]
-
-
-For a 2-cell $C$ with $n$ edges along it's boundary, this should be a functor:
-\[
-Z(C):\calC^{\boxtimes n}\to \vecf
-\]
 
 
 Following the general recipe of lattice/state-sum models, 
-we will ( soon ) define an invariant of a 3d manifold $M$ by labelling the edges in its cell decomposition by objects of $\calC$.
-The orientation and edge labels for 2-cells will be induced from that 3d data. For that purpose, it will be useful to have the 
+in next section we will define an invariant of a 3d manifold 
+$\ThreeManifold$ by labelling the edges in its cell decomposition by objects 
+of $\calC$. The orientation and edge labels for 2-cells will be induced 
+from that 3d data. For that purpose, it will be useful to have the 
 following defintion.
 
 \begin{definition}
-	A labeling of $M$ is a map $l:E \rightarrow \OC $ which assigns to every oriented edge $e$ of $M$ an object $l(e) \in \OC$ 
+	A labeling of $\ThreeManifold$ is a map $l:E \rightarrow \OC $ which assigns to every 
+	oriented edge $e$ of $\ThreeManifold$ an object $l(e) \in \OC$ 
 	such that $l(\ov{e})=l(e)^*$. A labeling is called simple if for every edge, $l(e)$ is simple.
 	
 	Two labeling $l_1$ and $l_2$ are called equivalent if $l_1(e) \simeq l_2(e)$ for every $e \in E$.
@@ -161,70 +171,89 @@ following defintion.
 %%%%%%%%%%%%%%   
 \begin{figure}[ht]
 	\begin{tikzpicture}[baseline=0pt]
-		\coordinate (a1) at (0:1.2cm);
-		\coordinate (a0) at (72:1.2cm);
-		\coordinate (a4) at (144:1.2cm);
-		\coordinate (a3) at (216:1.2cm);
-		\coordinate (a2) at (288:1.2cm);
-		\fill[fill=yellow!35,draw, very thin] (a0)--(a1)--(a2)--(a3)--(a4)--(a0);
-		\draw[semithick,>=stealth,->] (a0)--(a1) node [pos=0.5,auto=left] {$X_1$};
-		\draw[semithick,>=stealth,->] (a1)--(a2) node [pos=0.5,auto=left] {$X_2$};
-		\draw[semithick,>=stealth,->] (a2)--(a3) node [pos=0.5,auto=left] {$X_3$};
-		\draw[semithick,>=stealth,->] (a3)--(a4) node [pos=0.5,auto=left] {$X_4$};
-		\draw[semithick,>=stealth,->] (a4)--(a0) node [pos=0.5,auto=left] {$X_5$};
+		\foreach \i in {1,...,5} {
+	\coordinate (a\i) at (162-\i*72:1cm);
+}
+\coordinate (a6) at (a1);
+\path[lightyellow] (a1)--(a2)--(a3)--(a4)--(a5)--(a1);
+\foreach \i [evaluate=\i as \next using \i+1] in {1,...,5} {
+	\draw[->](a\i)--(a\next) node[pos=0.5,auto]{$r_\i$};
+}
+\node at (0,0) {$F$};
 	\end{tikzpicture}
-	\hspace{1.5cm} $H(C,l)=\<X_1,X_2,\dots, X_5\>$
+	\hspace{1.5cm} $Z(\TwoCell,l)=\< l(r_1), l(r_2),\dots, l(r_n)\>$
 	\caption{Defining the state space for a 2-cell}\label{f:state_space1}
 \end{figure}
 %%%%%%%%%%%%%%   
 
-For a given labeling $l$, we define, for every oriented 2-cell $C$, the state space
+To define the data assigned to a 2d manifold, we first define the map
+\begin{equation*}
+	\begin{aligned}
+		\eps_F\colon \calC^{\boxtimes \ov{\del F}}&\to \vecf\\
+		c_1\boxtimes \dots\boxtimes c_k&\mapsto \<c_1, \dots,
+		c_k\>.
+	\end{aligned}
+\end{equation*}
 
-\begin{equation}
-	H(C,l)=\<l(e_1), l(e_2),\dots, l(e_n)\>,\qquad 
-	\del C=e_1\cup e_2\dots\cup e_n
-\end{equation}
+The functor $\<\dots\>$ was defined 
+and studied in \seref{s:cat-pairing}. 
+In particular, the space $\<c_1,c_2,\dots,c_n\>$ only depends on the cyclic order 
+$c_1,c_2,\cdots,c_n$, and not on the starting edge.
 
-where the edges $e_1,\dots, e_n$ are taken in the clockwise order on
-$\del C$ as shown in \firef{f:state_space1}. The functor $\<\dots\>$ was defined and studied in \seref{s:cat-pairing}. 
-In particular, the space $\<c_1,c_2,\dots,c_n\>$ only depends on the cyclic order $c_1,c_2,\cdots,c_n$, and 
-not on the starting edge.
+For a given labeling $l$, we define the vector space assigned to an 
+oriented 2-cell $\TwoCell \in K_2$ as
+\begin{equation*}
+	\begin{aligned}
+		Z(\TwoCell,l)=\eps_F(l(r_1)&, l(r_2),\dots, l(r_n)).
+	\end{aligned}
+\end{equation*}
 
-For an oriented 2-dimensional combinatorial manifold $N$, we define
+where $ \del \TwoCell=r_1\cup r_2\dots\cup r_n$, and the edges $r_1,\dots, r_n$ are
+taken in the clockwise order on
+$\del \TwoCell$ as shown in \firef{f:state_space1}. 
 
-\begin{equation}
-	H(N, l)= \bigotimes_{C} H(C, l)
-\end{equation}
+For an oriented 2-dimensional combinatorial manifold $\TwoManifold$, we define
 
-where the product is over all 2-cells. Orientation on each 2-cell $C$ is induced from the orientation of $N$.
+\begin{equation*}
+	Z(\TwoManifold, l)= \bigotimes_{\TwoCell } Z(\TwoCell, l)
+\end{equation*}
 
-\begin{equation}
-	H(N,l)=\bigoplus_l H(N,l)
-\end{equation}
+where the product is over all 2-cells. Orientation on each 2-cell $\TwoCell$ is induced 
+from the orientation of $N$.
 
-Finally, we define the state space assigned by the Turaev--Viro theory to $N$ as
+Finally, we define the state space assigned by the Turaev--Viro theory to $\TwoManifold$ as
 
 \begin{equation}\label{d:TV-surface}
-	H(N)= \bigoplus_l H(N,l)
+	Z(\TwoManifold)= \bigoplus_l Z(\TwoManifold,l) \in \vecf
 \end{equation}
 
-where the sum is over all simple labelings up to equivalence.
+where the sum is over all simple labelings up to equivalence. 
 
 Note that it follows from \eqref{e:dual} that we have canonical isomorphism
 \begin{equation}\label{e:H-duality}
-	H(\ov{N}) = H(N)^*
+	Z(\ov{\TwoManifold}) = Z(\TwoManifold)^*
 \end{equation}
 
- We have used the notation $H(N)$ for the $Z(N)$ functor in this section to suggest that this data corresponds to 
- the state space associated with the surface $N$. This notation also helps distinguish this assignment from the additional 
- 3d-data introduced in the next section.
+
+The construction of Turaev--Viro functor \eqref{d:TV-surface} is very similar to that of the
+FHK functor \eqref{e:fhk-state-sum}. But note that the FHK functor assigns a scalar to a 
+closed 2d manifold, whereas the Turaev-Viro functor assigns a vector space to a closed 2d manifold.
+In the next sections, for better readability, we denote the Turaev--Viro functor with $H$ 
+whenever it is evaluated on 2d manifolds. This makes it easier to distinguish it from the 3-dimensional data,
+which we turn to next.
+
+
 
 %%%%%%%%%%
 \section{Turaev--Viro theory: full definition}\label{s:tv-full-definition}
-We now define the TV invariant of 3-manifolds. Let $M$ be a combinatorial 3-manifold with boundary. We fix a labeling $l$
- of edges of $M$. Then we can assign a vector $Z(F,l) \in H(\partial F, l)$ to  every 3-cell $F$ as follows. Recall that $F$ is an
-  inclusion $F:(0,1)^3 \rightarrow M$. The pullback of PLCW decomposition of $M$ gives a PLCW decomposition of 
-  $\partial (0,1)^3 \simeq S^2$. Consider the dual graph $\Gamma$ of this decomposition and choose an orientation for every 
+We now define the TV invariant of 3-manifolds. Let $\ThreeManifold$ be a combinatorial 
+3-manifold with boundary. We fix a labeling $l$
+ of edges of $\ThreeManifold$. Then we can assign a vector $Z(\ThreeCell,l) \in Z(\partial \ThreeCell, l)$ to 
+  every 3-cell $\ThreeCell$ as follows. Recall that $\ThreeCell$ is an
+  inclusion $\ThreeCell:(0,1)^3 \rightarrow \ThreeManifold$. The pullback of PLCW decomposition 
+  of $\ThreeManifold$ gives a PLCW decomposition of 
+  $\partial (0,1)^3 \simeq S^2$. Consider the dual graph $\Gamma$ of this decomposition 
+  and choose an orientation for every 
   edge of this dual graph ( arbitrarily ) as shown in \firef{f:dual_graph}.
 
 %%%%%%%%%%%%%%
@@ -327,18 +356,22 @@ We now define the TV invariant of 3-manifolds. Let $M$ be a combinatorial 3-mani
 \end{figure}
 %%%%%%%%%%%%%%
 
-Note that a labeling $l$ of $M$ defines a labeling of edges of this dual graph as shown in figure \firef{f:state_space2}. 
-Moreover, choose, for every face $C \in \partial F$, an element $\ph_C \in H(C,l)^*=\<l(e_n)^*,\dots,l(e_1)\>$. Then this 
-collection of mrohisms defines a coloring of vertices of $\Gamma$.
+Note that a labeling $l$ of $\ThreeManifold$ defines a labeling of edges of this dual graph as shown in 
+figure \firef{f:state_space2}. 
+Moreover, choose, for every face $\TwoCell \in \partial \ThreeCell$, an element 
+$\ph_\TwoCell \in H(\TwoCell,l)^*=\<l(e_n)^*,\dots,l(e_1)\>$. Then this 
+collection of morhisms defines a coloring of vertices of $\Gamma$.
 
-By \leref{l:colored-spherical}, we get an invariant $\<\Ga\>_{S^2\setminus\{p\}} \in \kk$, which depends on the choice of
- labeling of edges $l$ and on the choice of morphisms $\ph_C$. We define $Z(F,l) \in \otimes_C H(C,l)$ by
+By \leref{l:colored-spherical}, we get an invariant $\<\Ga\>_{S^2\setminus\{p\}} \in \kk$, 
+which depends on the choice of
+ labeling of edges $l$ and on the choice of morphisms $\ph_\TwoCell$. 
+ We define $Z(\ThreeCell,l) \in \otimes_\TwoCell H(\TwoCell,l)$ by
 
 \begin{equation}
-	(Z(F,l),\otimes \ph_C)=\<\Ga,l,\{ \ph_C\}\>_{S^2\setminus\{p\}}
+	(Z(\ThreeCell,l),\otimes \ph_\TwoCell)=\<\Ga,l,\{ \ph_\TwoCell\}\>_{S^2\setminus\{p\}}
 \end{equation}
 
-If $F$ is a tetrahedron, then this coincides with the definition in \cite{barrett}; if $\calC$ is the category of representations 
+If $\ThreeCell$ is a tetrahedron, then this coincides with the definition in \cite{barrett}; if $\calC$ is the category of representations 
 of quantum $\sll_2$, these numbers are the $6j$-symbols.
 
 %%%%%%%%%%%%%%
@@ -377,7 +410,7 @@ of quantum $\sll_2$, these numbers are the $6j$-symbols.
 		allow upside down,rotate=180];
 		\tikzstyle midarrow=[fill, dart, dart tail angle=112,
 		dart tip angle=53,inner sep=0.55pt,sloped,allow upside down];
-		\node[morphism] (ph) at (0,0) {$\ph_C$};
+		\node[morphism] (ph) at (0,0) {$\ph_\TwoCell$};
 		\draw[semithick,>=stealth] (ph) -- node[revmidarrow,pos=0.8]{} (36:1.5cm)
 		node [pos=0.8,auto=right] {$X_1^*$};
 		\draw[semithick,>=stealth] (ph) -- node[midarrow,pos=0.8]{} (108:1.5cm)
@@ -389,7 +422,7 @@ of quantum $\sll_2$, these numbers are the $6j$-symbols.
 		\draw[semithick,>=stealth] (ph) -- node[midarrow,pos=0.8]{} (324:1.5cm)
 		node [pos=0.8,auto=right] {$X_2$};
 	\end{tikzpicture}
-	\qquad $\ph_C \in H(C,l)^*=\<X_5^*,X_4^*, \dots, X_1^*\>$
+	\qquad $\ph_\TwoCell \in H(\TwoCell,l)^*=\<X_5^*,X_4^*, \dots, X_1^*\>$
 	\caption{Coloring of the dual graph}\label{f:state_space2}
 \end{figure}
 %%%%%%%%%%%%%%
@@ -398,40 +431,42 @@ of quantum $\sll_2$, these numbers are the $6j$-symbols.
 We can now give a definition of the TV invariants of combinatorial 3-manifolds.
 
 \begin{definition}\label{d:TV_invariant}
-	Let $M$ be a combinatorial 3-manifold with boundary and $\calC$ - a spherical category. Then for any coloring $l$, 
+	Let $\ThreeManifold$ be a combinatorial 3-manifold with boundary and $\calC$ - 
+	a spherical category. Then for any coloring $l$, 
 	define a vector
 	\[
-		Z(M,l) \in H( \partial M,l)
+		Z(\ThreeManifold,l) \in H( \partial \ThreeManifold,l)
 	\]
 	by
 	\[
-	Z(M,l) = \ev\left( \bigotimes_F Z(F,l) \right)
+	Z(\ThreeManifold,l) = \ev\left( \bigotimes_\ThreeCell Z(\ThreeCell,l) \right)
 	\]
 	where
 	\begin{itemize}
-		\item $F$ runs over all 3-cells in $M$, each taken with the induced orientation, so that 
+		\item $\ThreeCell$ runs over all 3-cells in $\ThreeManifold$, each taken with the induced orientation, so that 
 		\[
-		\bigotimes_F Z(F,l) \in \bigotimes_F H(\partial F,l) = H(\partial M,l) \otimes \bigotimes_c H(c',l) \otimes H(c'',l)
+		\bigotimes_\ThreeCell Z(\ThreeCell,l) \in \bigotimes_\ThreeCell H(\partial \ThreeCell,l) = H(\partial \ThreeManifold,l) \otimes \bigotimes_\Twocell H(\Twocell',l) \otimes H(\Twocell'',l)
 		\]
-		\item $c$ runs over all unoriented 2-cells in the interior of $M$; $c'$,$c''$ are the two orientations of such a cell, so 
-		that $c'=\ov{c''}$.
-		\item $\ev$ is the tensor product over all $c$ of evaluation maps 
-		$H(c',l)\otimes H(c'',l)=H(c',l)\otimes H(c',l)^* \rightarrow \kk$
+		\item $\Twocell$ runs over all unoriented 2-cells in the interior of $\ThreeManifold$; 
+		$\Twocell'$,$\Twocell''$ are the two orientations of such a cell, so 
+		that $\Twocell'=\ov{\Twocell''}$.
+		\item $\ev$ is the tensor product over all $\Twocell$ of evaluation maps 
+		$H(\Twocell',l)\otimes H(\Twocell'',l)=H(\Twocell',l)\otimes H(\Twocell',l)^* \rightarrow \kk$
 	\end{itemize}
 	Finally we define
 	\[
-	Z(M)= \DD^{-v (M)} \sum_{l} \left(  Z( M,l) \prod_{e} d^{n_e}_{l(e)} \right)
+	Z(\ThreeManifold)= \DD^{-v (\ThreeManifold)} \sum_{l} \left(  Z( \ThreeManifold,l) \prod_{e} d^{n_e}_{l(e)} \right)
 	\]
 	where
 	\begin{itemize}
-		\item the sum is taken over all equivalence classes of simple labelings of $M$,
-		\item $e$ runs over the set of all ( unoriented ) edges of $M$,
-		\item $\DD$ is the dimension of the category ( defined in \thref{t:drinfeld-dim}), and $v(M)=$number 
-		of internal vertices of $M$ + $\frac{1}{2}$(number of vertices on $\partial M$),
+		\item the sum is taken over all equivalence classes of simple labelings of $\ThreeManifold$,
+		\item $e$ runs over the set of all ( unoriented ) edges of $\ThreeManifold$,
+		\item $\DD$ is the dimension of the category ( defined in \thref{t:drinfeld-dim}), and $v(\ThreeManifold)=$number 
+		of internal vertices of $\ThreeManifold$ + $\frac{1}{2}$(number of vertices on $\partial \ThreeManifold$),
 		\item $d_{l(e)} $ is the categorical dimension of $l(e)$, and
 		$$ n_e = \begin{cases}
 			1,\quad e \text{ is an internal edge}\\
-			\tfrac{1}{2},\quad e\in \partial M
+			\tfrac{1}{2},\quad e\in \partial \ThreeManifold
 		\end{cases}
 		$$
 	\end{itemize}
@@ -440,48 +475,61 @@ We can now give a definition of the TV invariants of combinatorial 3-manifolds.
 In the special case of a triangulated manifold, this coincides with the construction in \cite{barrett}.
 
 \begin{theorem}\label{t:main1}
-	If $M$ is a PL manifold without boundary, then the number $Z(M) \in \kk$ defined in \deref{d:TV_invariant} 
-	does not depend on the choice of PLCW decomposition of $M$: for any two choices of PLCW decomposition, 
+	If $\ThreeManifold$ is a PL manifold without boundary, then the number $Z(\ThreeManifold) \in \kk$ 
+	defined in \deref{d:TV_invariant} 
+	does not depend on the choice of PLCW decomposition of $\ThreeManifold$: for any two choices of 
+	PLCW decomposition, 
 	the resulting invariants are equal.
 \end{theorem}
 
 The proofs for this theorem can be found in \cite{balsam-kirillov}.
 
-Moreover, these invariants can be extended to a TQFT. Namely, let $M$ be a combinatorial 3-cobordism between 
-two 2-dimensional combinatorial manifolds $N_1$,$N_2$, i.e. a combinatorial manifold $M$ with boundary such
- that $\partial M = \ov{N_1} \sqcup N_2$ ( note that the combinatorial structure on $M$ automatically defines a 
- combinatorial strucutre on $\partial M$). Then $H(\partial M)=H(N_1)^* \otimes H(N_2)=\mathrm{Hom}_\kk ( H(N_1),H(N_2))$, 
+Moreover, these invariants can be extended to a TQFT. Namely, let $\ThreeManifold$ be a combinatorial 
+3-cobordism between 
+two 2-dimensional combinatorial manifolds $\TwoManifold_1$,$\TwoManifold_2$, i.e. a combinatorial manifold 
+$\ThreeManifold$ with boundary such
+ that $\partial \ThreeManifold = \ov{\TwoManifold_1} \sqcup \TwoManifold_2$ ( note that the combinatorial structure 
+ on $\ThreeManifold$ automatically defines a 
+ combinatorial strucutre on $\partial \ThreeManifold$). Then 
+ $H(\partial \ThreeManifold)=H(\TwoManifold_1)^* \otimes H(\TwoManifold_2)=\mathrm{Hom}_\kk ( H(\TwoManifold_1),H(\TwoManifold_2))$, 
  so \deref{d:TV_invariant} defines a linear operator
 \[
-Z(M): H(N_1) \rightarrow H(N_2)
+Z(\ThreeManifold): H(\TwoManifold_1) \rightarrow H(\TwoManifold_2)
 \]
 
 \begin{theorem}\label{t:main2}
 \par\noindent
 	\begin{enumerate}
-		\item So defined invariant satisfies gluing axiom: if $M$ is a combinatorial 3-manifold with boundary 
-		$\partial M=N_0 \cup N \cup \ov{N}$, and $M'$ is the manifold obtained by identifying boundary components 
-		$N$,$\ov{N}$ of $\partial M$ with the obvious cell decomposition, then we have
+		\item So defined invariant satisfies gluing axiom: if $\ThreeManifold$ is a combinatorial 3-manifold with boundary 
+		$\partial \ThreeManifold=\TwoManifold_0 \cup \TwoManifold \cup \ov{\TwoManifold}$, and $\ThreeManifold'$ 
+		is the manifold obtained by 
+		identifying boundary components 
+		$\TwoManifold$,$\ov{\TwoManifold}$ of $\partial \ThreeManifold$ with the obvious cell decomposition, then we have
 		\[
-		Z(M')= \ev_{H(N)} Z(M) = \sum_a (Z(M),\ph_\alpha \otimes \ph^\alpha),
+		Z(\ThreeManifold')= \ev_{H(\TwoManifold)}\, Z(\ThreeManifold) = \sum_a (Z(\ThreeManifold),\ph_\alpha \otimes \ph^\alpha),
 		\]
-		where $\ev$ is the evaluation map $H(N)\otimes H(\ov{N}) \rightarrow  \kk $, and $\ph_\alpha \in H(N)$,
-		 $\ph^\alpha \in H(\ov{N})$ are dual bases.
-		\item If $M$ is a 3-manifold with boundary, and $M'$,$M''$ are two PLCW decompositions of $M$ which 
-		agree on the boundary, then $Z(M')=Z(M'') \in H( \partial M')=H(\partial M'')$.
-		\item For a combinatorial 2-manifold $N$, define $A_N:H(N) \rightarrow H(N)$ by
+		where $\ev$ is the evaluation map $H(\TwoManifold)\otimes H(\ov{\TwoManifold}) \rightarrow  \kk $,
+		 and $\ph_\alpha \in H(\TwoManifold)$,
+		 $\ph^\alpha \in H(\ov{\TwoManifold})$ are dual bases.
+		\item If $\ThreeManifold$ is a 3-manifold with boundary, and $\ThreeManifold'$,$\ThreeManifold''$ are 
+		two PLCW decompositions of $\ThreeManifold$ which 
+		agree on the boundary, then $Z(\ThreeManifold')=Z(\ThreeManifold'') \in H( \partial \ThreeManifold')=H(\partial \ThreeManifold'')$.
+		\item For a combinatorial 2-manifold $\TwoManifold$, define $A_\TwoManifold:H(\TwoManifold) \rightarrow H(\TwoManifold)$ by
 		\begin{equation}\label{e:projector}
-			A_N=Z(N \times I)
+			A_\TwoManifold=Z(\TwoManifold \times I)
 		\end{equation}
-		Then $A_N$ is a projector: $A^2_N = A_N$.
-		\item For a combinatorial 2-manifold $N$, define the vector space
+		Then $A_\TwoManifold$ is a projector: $A^2_\TwoManifold = A_\TwoManifold$.
+		\item For a combinatorial 2-manifold $\TwoManifold$, define the vector space
 		\begin{equation}
-			Z(N)= \mathrm{Im}(A_N:H(N) \rightarrow H(N))
+			Z(\TwoManifold)= \mathrm{Im}(A_\TwoManifold:H(\TwoManifold) \rightarrow H(\TwoManifold))
 		\end{equation}
-		where $A$ is the projector \eqref{e:projector}. Then the space $\<N\>_{S^2\setminus\{p\}}$ is an invariant of PL 
-		manifolds: if $N'$, $N''$ are two different PLCW decompositions of the same PL manifold N, then one has a
-		 canonical isomorphism $Z(N') \simeq Z(N'')$.
-		\item The assignments $N \mapsto Z(N), M \mapsto Z(M)$ give a functor from the category of PL 3-cobordisms
+		where $A$ is the projector \eqref{e:projector}. Then the space $\<\TwoManifold\>_{S^2\setminus\{p\}}$ is an invariant of PL 
+		manifolds: if $\TwoManifold'$, $\TwoManifold''$ are two different PLCW decompositions of the same 
+		PL manifold $\TwoManifold$, then one has a
+		 canonical isomorphism $Z(\TwoManifold') \simeq Z(\TwoManifold'')$.
+		\item The assignments $\TwoManifold \mapsto Z(\TwoManifold), \ThreeManifold \mapsto Z(\ThreeManifold)$ 
+		give a functor from the category 
+		of PL 3-cobordisms
 		 to the category of finite-dimensional vector spaces and thus define a 2+1 dimensional TQFT.
 		\end{enumerate}
 \end{theorem}
@@ -546,9 +594,9 @@ to this chapter.
 	
 	\item[M3: removing a 2-cell]
 	Let $c$ be a 2-cell which is regular  and which is 
-	adjacent to exactly two distinct 3-cells $F_1, F_2$ as shown in the
+	adjacent to exactly two distinct 3-cells $\ThreeCell_1, \ThreeCell_2$ as shown in the
 	figure below.  Then the move M2 removes the 2-cell $c$ and replaces the
-	cells $F_1,F_2$ with a single cell $F$.
+	cells $\ThreeCell_1,\ThreeCell_2$ with a single cell $\ThreeCell$.
 %%%%%%%%%%%%%%   
 \begin{figure}[ht]
 	$$\figscale{0.7}{figures/M3a.pdf}
@@ -592,7 +640,7 @@ $$
 \sum_{i\in \OC}d_{i}\tzPairingIII
 $$
 Note the normalizing factor
-$\frac{1}{\mathcal{D}^2}$ which comes from the fact that we are removing a
+$\frac{1}{\DD}$ which comes from the fact that we are removing a
 vertex.
 
 Using semisimplicity of $\C$, it is easy to see that it suffices to show
@@ -624,9 +672,9 @@ which proves that the left-hand side is equal to $\coev_V$.
 \subsection*{Invariance under M2}
 The invariance under M2 is seen as follows. By definition, the edge being
 removed is incident to exactly two faces $c_1, c_2$. Each face bounds the
-same two 3-cells $F_1, F_2$. In  \firef{f:move2}, we draw the dual graphs.
-In each of the summands we have two graphs corresponding to cells $F_1,
-F_2$, separated by a dot.  The equality follows
+same two 3-cells $\ThreeCell_1, \ThreeCell_2$. In  \firef{f:move2}, we draw the dual graphs.
+In each of the summands we have two graphs corresponding to cells $\ThreeCell_1,
+\ThreeCell_2$, separated by a dot.  The equality follows
 immediately from the fact that if $\ph_\al,\ph^\al$ and $\psi_\be,\psi^\be$ 
 are dual bases, then so are $\ph_\al\ccc{X_i}\psi_\be$, $\psi^\be\ccc{X_i^*}\ph^\al$ 
 (cf. \coref{c:composition2}). 
@@ -639,7 +687,7 @@ are dual bases, then so are $\ph_\al\ccc{X_i}\psi_\be$, $\psi^\be\ccc{X_i^*}\ph^
 \end{figure}
 
 \subsection*{Invariance under M3}
-Finally, we consider M3. In this case the invaraince immediately follows
+Finally, we consider M3. In this case the invariance immediately follows
 from \leref{l:pairing2}, whith  two subgraphs corresponding to two 3-cells
 separated by the 2-cell being removed.
 
@@ -651,7 +699,7 @@ separated by the 2-cell being removed.
 In this section we look at a physics model which, in a certain limit, is described 
 by Turaev--Viro TQFT. This model was introduced  by Levin-Wen \cite{levin-wen}, 
 and is known as the string-net model. Roughly speaking, a state in this model
-consists of highly fluctuating ``string-nets'' on a closed surface $N$, which are  
+consists of highly fluctuating ``string-nets'' on a closed 2d surface $\TwoManifold$, which are  
 colored graphs on $N$ modulo some local relations. The allowed graphs
 on these string-nets alongwith the local relations encode the data of a spherical
 fusion category $\calC$.  We will here outline the correspondence between the string-net
@@ -663,18 +711,20 @@ in relation to gapped quantum systems in physics.
 
 Using the \deref{d:colored-graph} of a colored graph, we denote
   $$
-\mathrm{Graph}(N)=\text{set of all $\calC$-colored graphs in $N$ }
+\mathrm{Graph}(\TwoManifold)=\text{set of all $\calC$-colored graphs in $\TwoManifold$ }
 $$
 
 We can also consider formal linear combinations of colored graphs. 
 We denote
  $$
-\mathrm{VGraph}(N)=\text{formal linear combinations of graphs }\Gamma \in \mathrm{Graph}(N) 
+\mathrm{VGraph}(\TwoManifold)=\text{formal linear combinations of graphs }\Gamma \in \mathrm{Graph}(\TwoManifold) 
 $$
 
 \begin{definition}\label{d:null-graph}
-	Let $D \in N$ be an embedded disk. We define a null graph $\boldsymbol{\Gamma} = c_1 \Gamma_1 + \cdots + c_n \Gamma_n 
-	\in \mathrm{VGraph}(N)$ to be a linear combination of clolored graphs in $N$ such that:
+	Let $D \in \TwoManifold$ be an embedded disk. We define a null graph 
+	$\boldsymbol{\Gamma} = c_1 \Gamma_1 + \cdots + c_n \Gamma_n 
+	\in \mathrm{VGraph}(\TwoManifold)$ to be a linear combination of clolored graphs 
+	in $\TwoManifold$ such that:
 	\begin{enumerate}
 		\item $\Gamma$ is transerversal to $\del D$ (i.e., no vertices of $\Gamma_i$ are on the boundary 
 		of $D$ and edges of each $\Gamma_i$ meet $\del D$ transversally).
@@ -688,12 +738,13 @@ The local relations ( adapted to our discussion ) are given in \firef{f:local_re
 oriented illustrations of local relations can be found in the original paper \cite{levin-wen}.
 
 \begin{definition}
-	Let $N$ be an oriented closed surface. The string-net space $H^{string}(N)$ is the quotient space
+	Let $\TwoManifold$ be an oriented closed surface. The string-net space 
+	$H^{string}(\TwoManifold)$ is the quotient space
 	\[
-		H^{string}(N) = \mathrm{VGraph}(N)/\mathrm{VGraph}_0(N)
+		H^{string}(\TwoManifold) = \mathrm{VGraph}(\TwoManifold)/\mathrm{VGraph}_0(\TwoManifold)
 	\]
-	where $\mathrm{VGraph}_0(N)$ is the subspace spanned by null graphs ( for all possible embedded 
-	disks $D \in N$).
+	where $\mathrm{VGraph}_0(\TwoManifold)$ is the subspace spanned by null graphs 
+	( for all possible embedded disks $D \in \TwoManifold$).
 \end{definition}
 
 The correspondence between Turaev--Viro TQFT and string-net models is the 
@@ -702,9 +753,9 @@ following theorem.
 \begin{theorem}\label{t:tv-equals-stringnet}
 	Let $N$ be a closed oriented surface. Then one has a canonical isomorphism
 	\[
-		H^{string}(N) \simeq Z(N),
+		H^{string}(\TwoManifold) \simeq Z(\TwoManifold),
 	\]
-	where the Turaev--Viro functor $Z(N)$ was defined in \deref{d:TV-surface}.
+	where the Turaev--Viro functor $Z(\TwoManifold)$ was defined in \deref{d:TV-surface}.
 \end{theorem}
 
 In fact, the correspondence can also be extended to surfaces with boundaries. 
@@ -769,19 +820,23 @@ To a $n$-side face whose boundary labels are ${g_1},\dots,{g_n}$ ( in cylic orde
 	\end{cases}
 \end{align}
 
-So the state space $H(N)$ for a 2-dimensional manifold $N$ is the space of flat $G$-connections. The categorical 
-dimension of each edge is $1$ for $\calC$ . This gives $\mathrm{dim}(\calC)= |G|$. The projector $A_N$ thus 
-takes the form
+So the state space $H(\TwoManifold)$ for a 2-dimensional manifold 
+$\TwoManifold$ is the space of flat $G$-connections. The categorical 
+dimension of each edge is $1$ for $\calC$ . This gives $\mathrm{dim}(\calC)= |G|$. The projector 
+$A_\TwoManifold$ thus takes the form
 \[
-A_N = \frac{1}{|G|^{v(N \times I)}}   \sum_{l_{\mathrm{flat}} } \left(  Z( N \times I ,l_{\mathrm{flat}}) \right).
+A_\TwoManifold = \frac{1}{|G|^{v(\TwoManifold \times I)}}   \sum_{l_{\mathrm{flat}} } \left(  Z( \TwoManifold \times I ,l_{\mathrm{flat}}) \right).
 \]
 
-For a state $|a \> \in H(N)$, the sum over all flat gauge configurations $l_\mathrm{flat}$ on $N \times I$ gives a sum
- over all states $| h.a \>$, that are connected to $|a\>$ via some some element $h$ of the gauge group $G^{v(N)}$.
-  As shown in \firef{f:flat-guage-configuration}, for each labeling $|a \>$ of $N$, an element $h \in G^{v(N)}$ leads 
+For a state $|a \> \in H(\TwoManifold)$, the sum over all flat gauge configurations 
+$l_\mathrm{flat}$ on $\TwoManifold \times I$ gives a sum
+ over all states $| h.a \>$, that are connected to $|a\>$ via some some element $h$ of the gauge group $G^{v(\TwoManifold)}$.
+  As shown in \firef{f:flat-guage-configuration}, for each labeling $|a \>$ of $\TwoManifold$, 
+  an element $h \in G^{v(\TwoManifold)}$ leads 
   to another labeling $| b \>$ that is related to $| a \>$ by a gauge transformation. So the action of averaging 
-  over $G^{v(N)}$ projects the states in $H(N)$ to $G^{v(N)}$-invariant states.  Thus $Z(N)$ is precisely the vector 
-  space spanned by gauge equivalence classes of $G$-connections on $N$.
+  over $G^{v(\TwoManifold)}$ projects the states in $H(\TwoManifold)$ to 
+  $G^{v(\TwoManifold)}$-invariant states.  Thus $Z(\TwoManifold)$ is precisely the vector 
+  space spanned by gauge equivalence classes of $G$-connections on $\TwoManifold$.
 
 
 \begin{figure}[ht]
@@ -815,24 +870,25 @@ For a state $|a \> \in H(N)$, the sum over all flat gauge configurations $l_\mat
 		\node[below ] at ($(rightBottom.center)+(+0.00,0.00)$) {$s$};
 		\node[above ] at ($(leftTop.center)+(+0.00,0.00)$) {$t'$};
 		\node[above ] at ($(rightTop.center)+(+0.00,0.00)$) {$s'$};
-		\node[right ] at ($(rightBottom.center)+(+3.00,0.00)$) {$|a \rangle \in H(N)$};
-		\node[right ] at ($(rightTop.center)+(+3.00,0.00)$) {$|b \rangle \in H(N)$};
+		\node[right ] at ($(rightBottom.center)+(+3.00,0.00)$) {$|a \rangle \in H(\TwoManifold)$};
+		\node[right ] at ($(rightTop.center)+(+3.00,0.00)$) {$|b \rangle \in H(\TwoManifold)$};
 		\draw[decorate,decoration={brace, amplitude=5pt, mirror}] (7,-2.5) -- (7,2.5) node[midway, right=7pt] {$I$};
 	\end{tikzpicture}
-\caption{A sample configuration appearing in the $\sum_{l_{\mathrm{flat}}} Z(N \times I , l_{\mathrm{flat}} )$. 
-	Bottom of the diagram shows a portion of configuration $| a \>$ assigned to a closed 2-manifold $N$. $|a\>$ 
+\caption{A sample configuration appearing in the $\sum_{l_{\mathrm{flat}}} Z(\TwoManifold \times I , l_{\mathrm{flat}} )$. 
+	Bottom of the diagram shows a portion of configuration $| a \>$ assigned to a closed 2-manifold $\TwoManifold$. $|a\>$ 
 	assigns an $a_e \in G$ to each edge $e$, but we are showing only the edge $e$ between $s$ and $t$ here. 
-	We label the vertical edges by elements $h_v$ of $G^{v(N)}$ for each $v \in v(N)$. 
+	We label the vertical edges by elements $h_v$ of $G^{v(\TwoManifold)}$ for each $v \in v(\TwoManifold)$. 
 	The flatness condition imposes that the configuration $|b\>$ on the other end of interval $I$ is a 
 	gauge transformation of $|a\>$, i.e. $|b\>=|h.a\>$.}
 \label{f:flat-guage-configuration}
 \end{figure}
 
-Similarly, for a 3-dimensional manifold $M$, we have
+Similarly, for a 3-dimensional manifold $\ThreeManifold$, we have
 \begin{equation}\label{e:untwisted-DW}
-	Z(M) = \frac{1}{|G|^{v(M)}} (\text{number of flat colorings})
+	Z(\ThreeManifold) = \frac{1}{|G|^{v(\ThreeManifold)}} (\text{number of flat colorings})
 \end{equation}
-For a closed manifold, this counts isomorphism classes of principal G-bundles on $M$ ( with the appropriate
+For a closed manifold, this counts isomorphism classes of principal G-bundles on 
+$\ThreeManifold$ ( with the appropriate
  weight that was described in \seref{s:DW-definition} ). This is same as the untwisted Dijkgraaf--Witten theory
   in 3 dimensions.
 
@@ -841,12 +897,13 @@ We can generalize this example by considering $\calC = \vect_G^\omega$ as was de
 The choice of the 3-cocycle $\omega$ does not change the flatness condition coming from \eqref{e:flatness}. 
 But the contribution $\<\Ga,l,\{ \ph_C\}\>_{S^2\setminus\{p\}}$ 
  coming from each oriented 3-cell $[0,1,2,3]$ now gets modified by $\omega(g_{01},g_{12},g_{23})$ or 
- $\omega(g_{01},g_{12},g_{23})^{-1}$ depending on its orientation with respect to the manifold $M$. Note that a 3-cell 
+ $\omega(g_{01},g_{12},g_{23})^{-1}$ depending on its orientation with respect to the manifold 
+ $\ThreeManifold$. Note that a 3-cell 
  has only 3 independent edge labels due to flatness condition. The Turaev--Viro partition function then takes the form
 \begin{equation}\label{e:twisted-DW}
-Z(M) = \frac{1}{|G|^{v(M)}} \sum_{l_\mathrm{flat}} \prod_{c \in \mathrm{3-cells}} \omega(g_1(c),g_2(c),g_3(c))^{\sigma(c)}
+Z(\ThreeManifold) = \frac{1}{|G|^{v(\ThreeManifold)}} \sum_{l_\mathrm{flat}} \prod_{c \in \mathrm{3-cells}} \omega(g_1(c),g_2(c),g_3(c))^{\sigma(c)}
 \end{equation}
-where $\sigma(c) = \pm 1 $ depending on the relative orientation of the 3-cell $c$ with respect to $M$, and 
+where $\sigma(c) = \pm 1 $ depending on the relative orientation of the 3-cell $c$ with respect to $\ThreeManifold$, and 
 $g_1(c),g_2(c),g_3(c)$ are group elements labelling the edges of $c$ in a certain order. This turns out to be 
 the state sum defintion of the twisted 3-dimensional Dijkgraaf--Witten theory ( compare \eqref{e:DW-integral} ). The
  untwisted theory \eqref{e:untwisted-DW} can be obtained from \eqref{e:twisted-DW} by settings $\omega=1$.

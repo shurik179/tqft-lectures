@@ -6,7 +6,7 @@
 Namely, we define 
 </p>
 <div class="equation">
-  \[  Z_ A(\bullet ^+)=A, \qquad Z_ A(\bullet ^-)=A^{\mathrm{op}} \]
+  \[  Z_ A(\bullet ^+)=A, \qquad Z_ A(\bullet ^-)=A^{\mathrm{op}}.  \]
 </div>
 <p>
 For an oriented 1-manifold $N$ (possibly with boundary), we choose a cell decomposition of it (which for 1-dimensional manifolds just means choosing some points that divide $N$ into intervals) and define 
@@ -43,10 +43,10 @@ Let us modify (<a href="/tag/008P" data-tag="008P">12.1.10</a>) and define
 </p>
 <div class="equation" id="008W">
     <span class="equation-label"><a href="/tag/008W" data-tag="008W">12.2.5</a></span>
-    <div>\begin{equation} \label{e:fhk-state-sum2} Z_ A(M,K)= \Bigl (\bigotimes _ F \langle  \,  \rangle _ F\Bigr ) \Bigl (\prod _ v(w^{-1}_ v) \Bigr )e_ M\colon A^{\otimes E_ N}\to \mathbf{k}. \end{equation}</div>
+    <div>\begin{equation} \label{e:fhk-state-sum2} Z_ A(M,K)= \Bigl (\bigotimes _ F \varepsilon _ F\Bigr ) \Bigl (\prod _ v(w^{-1}_ v) \Bigr )e_ M\colon A^{\otimes E_ N}\to \mathbf{k}. \end{equation}</div>
 </div>
 <p>
- (note that $e_ M\in A^{\otimes E_{\mathrm{bulk}}}$, and $\bigotimes _ F \langle  \,  \rangle _ F$ is a map $A^{\otimes E_{\mathrm{bulk}}\sqcup E_ N}\to \mathbf{k}$). Note that we only take the product $\prod _ v w^{-1}_ v$ over <em>internal</em> vertices of $K$ and do not include the vertices on the boundary. 
+ (note that $e_ M\in A^{\otimes E_{\mathrm{bulk}}}$, and $\bigotimes _ F \varepsilon _ F$ is a map $A^{\otimes E_{\mathrm{bulk}}\sqcup E_ N}\to \mathbf{k}$). Note that we only take the product $\prod _ v w^{-1}_ v$ over <em>internal</em> vertices of $K$ and do not include the vertices on the boundary. 
 </p>
 <p>
 <article class="env-theorem" id="008X">
@@ -67,7 +67,7 @@ For a closed oriented one-dimensional manifold $N$, let $M=N\times I$ considered
     <div>\begin{equation} \label{e:fhk-pairing} Z_ A(N\times I)\colon Z_ A(N)\otimes Z_ A(\overline{N})\to \mathbf{k}\end{equation}</div>
 </div>
 <p>
- defined by (<a href="/tag/008W" data-tag="008W">12.2.5</a>), is a non-degenerate bilinear pairing. 
+ defined by (<a href="/tag/008W" data-tag="008W">12.2.5</a>) is a non-degenerate bilinear pairing. 
 </p>
 </li>
 </ol></p>
@@ -78,7 +78,7 @@ For a closed oriented one-dimensional manifold $N$, let $M=N\times I$ considered
       <strong>Proof.</strong>
       Proof of the first two parts is an easy modification of the proof of Theorem&#160;<a href="/tag/008Q" data-tag="008Q">12.1.2</a> and is left to the reader. 
     <p>
-      For the last part, it suffices to consider $M=S^1\times I$ considered as a cobordism $S^1\sqcup S^1\to \varnothing $. In this case, taking the cell decomposition of the cylinder obtained by gluing two opposite sides of rectangle together, we see that the corresponding map $Z(M)$ is given by 
+      For the last part, it suffices to consider $M=S^1\times I$ considered as a cobordism $S^1\sqcup S^1\to \varnothing $. In this case, taking the cell decomposition of the cylinder obtained by gluing two opposite sides of a rectangle together, we see that the corresponding map $Z_ A(M)$ is given by 
     <p>
       <div class="equation">
   \begin{align*}  Z_ A(M)\colon V\otimes V & \to \mathbf{k}, \qquad V=A/[A,A]\\  [a_1]\otimes [a_2]& \mapsto \varepsilon (\sum a_1 x_ i a_2x^ i) \end{align*}
@@ -105,11 +105,11 @@ Since the pairing (<a href="/tag/008Y" data-tag="008Y">12.2.6</a>) is non-degene
 </p>
 <p>
 <article class="env-example" id="0091">
-  <p><a class="environment-identifier" href="/tag/0091">Example <span data-tag="0091">12.2.1</span>.</a> Let $D$ be a disk considered as a cobordism $S^1\to \varnothing $. Then $Z_ A\colon A/[A,A]\to \mathbf{k}$ is given by the counit of the Frobenius algebra: $Z_ A(x)=\varepsilon (x)$. </p>
+  <p><a class="environment-identifier" href="/tag/0091">Example <span data-tag="0091">12.2.1</span>.</a> Let $D$ be a disk considered as a cobordism $S^1\to \varnothing $. Then $Z_ A(D)\colon A/[A,A]\to \mathbf{k}$ is given by the counit of the Frobenius algebra: $Z_ A(D)([x])=\varepsilon (x)$. </p>
 </article> <article class="env-exercise" id="0093">
   <p><a class="environment-identifier" href="/tag/0093">Exercise <span data-tag="0093">12.2.1</span>.</a> Show that <img class="includegraphics" src="/static/figures/c12-eqfig02.svg" />, where $V=Z_ A(S^1)=A/[A,A]$, is given by </p>
   <div class="equation">
-  \[  Z_ A([a]\otimes [b])=\sum [a x_ i b x^ i].  \]
+  \[  [a]\otimes [b]\mapsto \sum [a x_ i b x^ i].  \]
 </div>
 </article> 
 </p>
@@ -117,11 +117,11 @@ Since the pairing (<a href="/tag/008Y" data-tag="008Y">12.2.6</a>) is non-degene
 Comparing it with Theorem&#160;<a href="/tag/007Q" data-tag="007Q">10.6.1</a>, which gave an explicit description of the (non-extended) TQFT constructed using Morse decompositions of cobordisms, we see that these two descriptions match. 
 </p>
 <p>
-Finally, let us define an $Z_ A$ as an extended TQFT. We have already defined $Z$ for 0-dimensional manifolds and 1d cobordisms; thus, to complete the story, we need to define $Z_ A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners (see Definition&#160;<a href="/tag/00FE" data-tag="00FE">10.1.2</a>). 
+Finally, let us define $Z_ A$ as an extended TQFT. We have already defined $Z_ A$ for 0-dimensional manifolds and 1d cobordisms; thus, to complete the story, we need to define $Z_ A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners (see Definition&#160;<a href="/tag/00FE" data-tag="00FE">10.1.2</a>). 
 </p>
 <div class="centered"> <img class="includegraphics" src="/static/figures/c12-fig05.svg" /> </div>
 <p>
-To do that, note that in this case, boundary $\partial M$ consists of 3 pieces (possibly disconnected): $W_0$ (top), $W_1$ (bottom), and “vertical” boundary $Y\times I$, where $Y=Y_0\sqcup Y_1$. 
+To do that, note that in this case, the boundary $\partial M$ consists of three pieces (possibly disconnected): $W_0$ (top), $W_1$ (bottom), and the “vertical” boundary $Y\times I$, where $Y=Y_0\sqcup Y_1$. 
 </p>
 <p>
 Choosing a cell decomposition $K$ of $M$ such that each corner is a vertex of that decomposition and using again the formula (<a href="/tag/008W" data-tag="008W">12.2.5</a>), we can define 
@@ -133,12 +133,30 @@ Choosing a cell decomposition $K$ of $M$ such that each corner is a vertex of th
  where $E_{\mathrm{top}}$, $E_{\mathrm{bot}}$, $E_ v$ are oriented edges at top, bottom, and vertical parts of the boundary respectively. 
 </p>
 <p>
-Now, for each vertical edge $e\in E_ v$, take vector $1\in A_ e$. This defines a vector $1_ v\in A^{\otimes E_ v}$. Define 
+Now, for each vertical edge $e\in E_ v$, take the vector $1\in A_ e$. This defines a vector $1_ v\in A^{\otimes E_ v}$. Define 
 </p>
 <div class="equation" id="00GE">
     <span class="equation-label"><a href="/tag/00GE" data-tag="00GE">12.2.8</a></span>
-    <div>\begin{equation} \label{e:fhk-state-sum4} \begin{aligned}  Z_ A(M,K)\colon A^{\otimes E_{\mathrm{top}}}\otimes A^{\otimes E_{\mathrm{bot}}}& \to \mathbf{k}\\  Z_ A(M,K) (a_{\mathrm{top}}\otimes a_{\mathrm{bot}})& = \tilde Z_ A(a_{\mathrm{top}}\otimes a_{\mathrm{bot}}\otimes 1_ v). \end{aligned} \end{equation}</div>
+    <div>\begin{equation} \label{e:fhk-state-sum4} \begin{aligned}  Z_ A(M,K)\colon A^{\otimes E_{\mathrm{top}}}\otimes A^{\otimes E_{\mathrm{bot}}}& \to \mathbf{k}\\  Z_ A(M,K) (a_{\mathrm{top}}\otimes a_{\mathrm{bot}})& = \tilde Z_ A(M,K)(a_{\mathrm{top}}\otimes a_{\mathrm{bot}}\otimes 1_ v). \end{aligned} \end{equation}</div>
 </div>
 <p>
-FIXME 
+<article class="env-theorem" id="0094">
+       
+  <p><a class="environment-identifier" href="/tag/0094">Theorem <span data-tag="0094">12.2.3</span>.</a></p>
+  <p><ol>
+  <li><p>
+The linear map (<a href="/tag/00GE" data-tag="00GE">12.2.8</a>) descends to a map $Z_ A(W_0)\otimes Z_ A(\overline{W_1})\to \mathbf{k}$, which does not depend on the choice of the cell decomposition $K$. 
+</p>
+</li><li><p>
+Identifying $Z_ A(\overline{W_1})\simeq Z_ A(W_1)^*$ by the non-degenerate pairing given by $W_1\times I$ (compare with (<a href="/tag/008Y" data-tag="008Y">12.2.6</a>)), we get, as in (<a href="/tag/008Z" data-tag="008Z">12.2.7</a>), a morphism of bimodules $Z_ A(M)\colon Z_ A(W_0)\to Z_ A(W_1)$. 
+</p>
+</li><li><p>
+Together with the values of $Z_ A$ on 0-dimensional and 1-dimensional manifolds defined above, this gives an extended 2d TQFT $Z_ A\colon \mathbf{Bord}_2\to \mathbf{Alg}$ with $Z_ A(\bullet ^+)=A$. 
+</p>
+</li>
+</ol></p>
+</article> As with Theorem&#160;<a href="/tag/008X" data-tag="008X">12.2.1</a>, the proof is a straightforward modification of the proof of Theorem&#160;<a href="/tag/008Q" data-tag="008Q">12.1.2</a>, and we leave it to the reader. 
+</p>
+<p>
+By Example&#160;<a href="/tag/0091" data-tag="0091">12.2.1</a>, $Z_ A$ assigns to the disk, considered as a cobordism $S^1\to \varnothing $, the counit $\varepsilon $ of $A$. Thus, by Theorem&#160;<a href="/tag/007N" data-tag="007N">10.5.2</a>, $Z_ A$ is the extended TQFT corresponding to the separable symmetric Frobenius algebra $A$; in other words, it is equivalent to the extended TQFT constructed in Chapter&#160;<a href="/tag/0071" data-tag="0071">10</a>. 
 </p>

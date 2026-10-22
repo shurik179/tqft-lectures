@@ -14,7 +14,7 @@ For any objects $X_1, Y_1\in \mathcal{C}$, $X_2, Y_2\in \mathcal{D}$, we have a 
   \[  \operatorname{Hom}_{\mathcal{C}\boxtimes \mathcal{D}} (X_1\boxtimes X_2, Y_1\boxtimes Y_2 )\simeq \operatorname{Hom}_{\mathcal{C}} (X_1, Y_1) \otimes \operatorname{Hom}_{\mathcal{D}} (X_2, Y_2 ).  \]
 </div>
 </li><li><p>
-If $\mathcal{C}$, $\mathcal{D}$ are semisimple $\mathbf{k}$-linear categories with simple objects $X_ i, Y_ j$ respectively, then $\mathcal{C}\boxtimes \mathcal{D}$ is also semisimple, with simple objects $X_ i\boxtimes Y_ j$. 
+If $\mathcal{C}$, $\mathcal{D}$ are semisimple $\mathbf{k}$-linear categories with simple objects $X_ i, Y_ j$ respectively, and $\mathbf{k}$ is algebraically closed, then $\mathcal{C}\boxtimes \mathcal{D}$ is also semisimple, with simple objects $X_ i\boxtimes Y_ j$. 
 </p>
 </li>
 </ol></p>

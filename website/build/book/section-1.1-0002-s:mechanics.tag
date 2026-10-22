@@ -31,7 +31,7 @@ The least action principle (more appropriately called the stationary action prin
  This condition leads to the so-called Euler–Lagrange equations, which are the equations of motion in classical mechanics. 
 </p>
 <p>
-In quantum mechanics, the state of the particle is described by the wave function $\psi $, a vector in some Hilbert space $\mathcal{H}_ N$; for a single particle moving in the configuration space $N$, $\mathcal{H}_ N$ is the space of square-integrable functions on $N$: 
+In quantum mechanics, the state of the particle is described by the wave function $\psi $, a vector in some Hilbert space $\mathcal{H}_ N$; for a single particle moving in the configuration space $N$, $\mathcal{H}_ N$ is the space of complex-valued square-integrable functions on $N$: 
 </p>
 <div class="equation">
   \begin{equation*}  \psi \in \mathcal{H}_ N \cong L^2(N). \end{equation*}
@@ -63,7 +63,7 @@ The Feynman path integral prescription states that this integral kernel can be w
 The physical essence of this formula is that all possible paths taking the particle from $x_0$ at $t_0$ to $x_1$ at $t_1$ contribute to its evolution. This prescription of integration over all trajectories is sometimes called “sum over histories”. 
 </p>
 <p>
-Formula (<a href="/tag/00FN" data-tag="00FN">1.1.3</a>) expresses the evolution operator in terms of an integral over the infinite-dimensional space of paths. Making sense of such integrals is non-trivial; however, heuristically one can argue that in the limit $\hbar \to 0$, the integral in (<a href="/tag/00FN" data-tag="00FN">1.1.3</a>) is dominated by the contributions from neighborhoods of the critical points of the action. For finite-dimensional integrals of this form, the method of stationary phase allows one to write an asymptotic expansion in powers of $\hbar $; using that as inspiration, one can also write similar formulas for the asymptotic expansion of the integral (<a href="/tag/00FN" data-tag="00FN">1.1.3</a>). The lowest-order term in this expansion corresponds to the contribution from the classical path defined in (<a href="/tag/00FM" data-tag="00FM">1.1.1</a>). 
+Formula (<a href="/tag/00FN" data-tag="00FN">1.1.3</a>) expresses the evolution operator in terms of an integral over the infinite-dimensional space of paths. Making sense of such integrals is non-trivial; however, heuristically one can argue that in the limit $\hbar \to 0$, the integral in (<a href="/tag/00FN" data-tag="00FN">1.1.3</a>) is dominated by the contributions from neighborhoods of the critical points of the action. For finite-dimensional integrals of this form, this can be made rigorous: the method of stationary phase allows one to write an asymptotic expansion in powers of $\hbar $; using that as inspiration, one can also write similar formulas for the asymptotic expansion of the integral (<a href="/tag/00FN" data-tag="00FN">1.1.3</a>). The lowest-order term in this expansion corresponds to the contribution from the classical path defined in (<a href="/tag/00FM" data-tag="00FM">1.1.1</a>). 
 </p>
 <p>
 In Table&#160;<a href="/tag/0003" data-tag="0003">1.1.1</a>, we summarize the main structures of classical mechanics and the analogous quantities in quantum mechanics. In the next section, we will use this prescription of sum over histories to define time evolution in a quantum field theory. 

@@ -1,0 +1,29 @@
+\documentclass[border=3pt]{standalone}
+\input{figpre.tex}
+\begin{document}
+$\displaystyle
+\begin{aligned}
+S^{-1}_A=&\Bigl(
+       A\xto{1_A \otimes \ev^L} A\otimes A\otimes B \xto{c_{A,A}\otimes 1_B}
+       A\otimes A\otimes B \xto{1_A\otimes \ev} A
+      \Bigr),\\
+     &\begin{tikzpicture}[thick, baseline=0]
+       %% center cross
+       \coordinate (t1) at (-0.4, 0.2);
+       \coordinate (t2) at (0.4, 0.2);
+       \coordinate (b1) at (-0.4, -0.2);
+       \coordinate (b2) at (0.4, -0.2);
+       \draw (t1) to[out =0, in=180] (b2);
+       \draw (b1) to[out =0, in=180] (t2);
+       %% extend top on both sides
+       \draw (t1)-- +(-1,0) node[left] {$A$};
+       \draw (t2)-- +(1,0) node[right] {$A$};
+       %% draw the curve
+       \draw (b1) arc (90:270:0.3) -- +(0.8,0) arc(-90:90:0.3);
+       \node[fill = white] at (0,-0.8) {$B$};
+       \node[left] at (-0.7, -0.5) {\small$\ev$};
+       \node[right] at (0.7, -0.4) {\small$\ev^L$};
+     \end{tikzpicture}
+\end{aligned}
+$
+\end{document}

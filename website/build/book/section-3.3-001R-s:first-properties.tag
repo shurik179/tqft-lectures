@@ -97,11 +97,11 @@ If $\varphi ,\varphi '$ are isotopic, then $Z(\varphi )=Z(\varphi ')$.
 </article> 
 </p>
 <p>
-As a corollary, this gives the action of the mapping class group on $Z(N)$. Recall that for an oriented closed manifold $N$, the mapping clas group  $\Gamma (N)$ is defined as the group of isotopy classes of orientation-preserving diffeomorphisms $\varphi \colon N\to N$. 
+As a corollary, this gives the action of the mapping class group on $Z(N)$. Recall that for an oriented closed manifold $N$, the mapping class group  $\Gamma (N)$ is defined as the group of isotopy classes of orientation-preserving diffeomorphisms $\varphi \colon N\to N$. 
 </p>
 <p>
 <article class="env-corollary" id="00HR">
-  <p><a class="environment-identifier" href="/tag/00HR">Corollary <span data-tag="00HR">3.3.5</span>.</a> Let $Z$ be an $n$-dimensional TQFT. Then for any closed oriented $(n-1)$-manifold $N$, vector space $Z(N)$ has a natural action of the mapping class group $\Gamma (N)$. </p>
+  <p><a class="environment-identifier" href="/tag/00HR">Corollary <span data-tag="00HR">3.3.5</span>.</a> Let $Z$ be an $n$-dimensional TQFT. Then for any closed oriented $(n-1)$-manifold $N$, the vector space $Z(N)$ has a natural action of the mapping class group $\Gamma (N)$. </p>
 </article> 
 </p>
 <p>

@@ -19,12 +19,15 @@ Our next goal is defining an analog of tensor product in $\mathbf{Lin}$. Let $\m
 </p>
 <p>
 <article class="env-definition" id="004X">
-  <p><a class="environment-identifier" href="/tag/004X">Definition <span data-tag="004X">7.4.1</span>.</a> The Deligne product of $\mathbf{k}$-linear categories $\mathcal{C}$, $\mathcal{D}$ is a $\mathbf{k}$-linear category $\mathcal{C}\boxtimes \mathcal{D}$ together with a bilinear functor $\mathcal{C}\times \mathcal{D}\to \mathcal{C}\boxtimes \mathcal{D}$ such that for any $\mathcal{E}$, we have an equivalence </p>
+  <p><a class="environment-identifier" href="/tag/004X">Definition <span data-tag="004X">7.4.1</span>.</a> The Deligne product of $\mathbf{k}$-linear categories $\mathcal{C}$, $\mathcal{D}$ is a $\mathbf{k}$-linear category $\mathcal{C}\boxtimes \mathcal{D}$ together with an equivalence, for every $\mathbf{k}$-linear category $\mathcal{E}$ </p>
   <div class="equation">
-  \[  \mathbf{Bil}(\mathcal{C}\times \mathcal{D}, \mathcal{E})\simeq \operatorname{Fun}(\mathcal{C}\boxtimes \mathcal{D}, \mathcal{E}).  \]
+  \[  \mathbf{Bil}(\mathcal{C}\times \mathcal{D}, \mathcal{E})\simeq \operatorname{Fun}(\mathcal{C}\boxtimes \mathcal{D}, \mathcal{E}),  \]
 </div>
   <p> where $\operatorname{Fun}$ is the category of $\mathbf{k}$-linear right exact functors. </p>
-</article> This definition mimics the definition of tensor product of vector spaces as a universal object. As usual with such definitions, if such a category $\mathcal{C}\boxtimes \mathcal{D}$ exists, it is unique: any two such categories are canonically equivalent. However, existence is not obvious and in fact may fail without some assumptions on $\mathcal{C}$, $\mathcal{D}$. 
+</article> In particular, applying this to $\mathcal{E}=\mathcal{C}\boxtimes \mathcal{D}$, we see that we have a $\mathbf{k}$-bilinear functor $\mathcal{C}\times \mathcal{D}\to \mathcal{C}\boxtimes \mathcal{D}$ which is right exact in each of the arguments. 
+</p>
+<p>
+This definition mimics the definition of tensor product of vector spaces as a universal object. As usual with such definitions, if such a category $\mathcal{C}\boxtimes \mathcal{D}$ exists, it is unique: any two such categories are canonically equivalent. However, existence is not obvious and in fact may fail without some assumptions on $\mathcal{C}$, $\mathcal{D}$. 
 </p>
 <p>
 <article class="env-theorem" id="004Y">
@@ -45,7 +48,7 @@ For any objects $X_1, Y_1\in \mathcal{C}$, $X_2, Y_2\in \mathcal{D}$, we have a 
   \[  \operatorname{Hom}_{\mathcal{C}\boxtimes \mathcal{D}} (X_1\boxtimes X_2, Y_1\boxtimes Y_2 )\simeq \operatorname{Hom}_{\mathcal{C}} (X_1, Y_1) \otimes \operatorname{Hom}_{\mathcal{D}} (X_2, Y_2 ).  \]
 </div>
 </li><li><p>
-If $\mathcal{C}$, $\mathcal{D}$ are semisimple $\mathbf{k}$-linear categories with simple objects $X_ i, Y_ j$ respectively, then $\mathcal{C}\boxtimes \mathcal{D}$ is also semisimple, with simple objects $X_ i\boxtimes Y_ j$. 
+If $\mathcal{C}$, $\mathcal{D}$ are semisimple $\mathbf{k}$-linear categories with simple objects $X_ i, Y_ j$ respectively, and $\mathbf{k}$ is algebraically closed, then $\mathcal{C}\boxtimes \mathcal{D}$ is also semisimple, with simple objects $X_ i\boxtimes Y_ j$. 
 </p>
 </li>
 </ol></p>

@@ -17,7 +17,7 @@ A 2-morphism $\varepsilon \colon f\circ g\to 1_ Y$ (counit of adjunction)
   <p> satisfying the adjunction equations: </p>
   <div class="equation" id="0054">
     <span class="equation-label"><a href="/tag/0054" data-tag="0054">8.1.1</a></span>
-    <div>\begin{equation} \label{e:adjunction} \begin{aligned} & (f\xrightarrow {} f \circ 1_ X \xrightarrow {1_ f\circ \eta } f\circ g\circ f \xrightarrow {\varepsilon \circ 1} f\circ 1_ Y \xrightarrow {} f)=1_ f\\ & (g\xrightarrow {} 1_ X \circ g \xrightarrow {\eta \circ 1_ g} g\circ f\circ g \xrightarrow {1 \circ \varepsilon } 1_ X\circ g \xrightarrow {} g)=1_ g \end{aligned} \end{equation}</div>
+    <div>\begin{equation} \label{e:adjunction} \begin{aligned} & (f\xrightarrow {} f \circ 1_ X \xrightarrow {1_ f\circ \eta } f\circ g\circ f \xrightarrow {\varepsilon \circ 1} 1_ Y\circ f \xrightarrow {} f)=1_ f\\ & (g\xrightarrow {} 1_ X \circ g \xrightarrow {\eta \circ 1_ g} g\circ f\circ g \xrightarrow {1 \circ \varepsilon } g\circ 1_ Y \xrightarrow {} g)=1_ g \end{aligned} \end{equation}</div>
 </div>
   <p>In this situation, we say that $f$ is the <em>left adjoint</em> of $g$ and $g$ is the <em>right adjoint</em> of $f$; we will write </p>
   <div class="equation">
@@ -27,7 +27,7 @@ A 2-morphism $\varepsilon \colon f\circ g\to 1_ Y$ (counit of adjunction)
 </article> 
 </p>
 <p>
-To understand the adjunction equations, we can use pasting diagrams to describe the 2-morphisms in the left-hand side of these equations: 
+To understand the adjunction equations, we can use pasting diagrams to describe the 2-morphisms in the left-hand side of these equations (as before, in our diagrams the 1-morphisms go from right to left): 
 </p>
 <p>
 <img class="includegraphics" src="/static/figures/c8-fig01.svg" /> &#8195;&#8195;<img class="includegraphics" src="/static/figures/c8-fig02.svg" /> 
@@ -40,7 +40,7 @@ Alternatively — and more intuitively — we can use string diagrams. Namely, w
 
 </figure>
 <figure class="figure">
-  <div class="centered"> <img class="includegraphics" src="/static/figures/c8-fig04.svg" /> <figcaption class="figcaption">Figure 8.1.2. Adjunction equations via string diagrams</figcaption>  </div>
+  <div class="centered"> <img class="includegraphics" src="/static/figures/c8-fig04.svg" /> <figcaption class="figcaption">Figure 8.1.2. Adjunction equations via string diagrams.</figcaption>  </div>
 
 </figure>
 <p>
@@ -48,7 +48,7 @@ The definition of adjunction given above generalizes two well-known examples: du
 </p>
 <p>
 <article class="env-example" id="0057">
-  <p><a class="environment-identifier" href="/tag/0057">Example <span data-tag="0057">8.1.1</span>.</a> Let $\mathcal{C}$ be a monoidal category, and let $B\mathcal{C}$ be the corresponding 2-category with one object as defined in Example&#160;<a href="/tag/004N" data-tag="004N">7.2.2</a>. Then the definition of adjunction for 1-morphisms in $B\mathcal{C}$ coincides with the notion of dual pairs of objects in $\mathcal{C}$: $A\dashv B$ as 1-morphisms in $B\mathcal{C}$ if and only if $B$ is the right dual of $A$ in $\mathcal{C}$. </p>
+  <p><a class="environment-identifier" href="/tag/0057">Example <span data-tag="0057">8.1.1</span>.</a> Let $\mathcal{C}$ be a monoidal category, and let $\mathcal{B}\mathcal{C}$ be the corresponding 2-category with one object as defined in Example&#160;<a href="/tag/004N" data-tag="004N">7.2.2</a>. Then the definition of adjunction for 1-morphisms in $\mathcal{B}\mathcal{C}$ coincides with the notion of dual pairs of objects in $\mathcal{C}$: $A\dashv B$ as 1-morphisms in $\mathcal{B}\mathcal{C}$ if and only if $B$ is the right dual of $A$ in $\mathcal{C}$. </p>
 </article> 
 </p>
 <p>
@@ -62,10 +62,14 @@ The definition of adjunction given above generalizes two well-known examples: du
 </p>
 <article class="env-proof">
     <p>
-      <strong>Proof.</strong>
-      (Sketch of proof) 
+      <strong>Sketch of proof.</strong>
+       Suppose we are given a functorial isomorphism (<a href="/tag/0059" data-tag="0059">8.1.4</a>). Then for any object $c\in \mathcal{C}$, we have an isomorphism 
     <p>
-      Suppose we are given a functorial isomorphism (<a href="/tag/0059" data-tag="0059">8.1.4</a>). Then for any object $c\in \mathcal{C}$, we have isomorphism $\operatorname{Hom}_{\mathcal{D}}(f(c), f(c))\simeq \operatorname{Hom}_{\mathcal{C}}(c, g(f(c)))$. In particular, applying it to the identity morphism $1_{f(c)}$, we get a canonical element $\eta \in \operatorname{Hom}(c, g(f(c)))$, or equivalently, a functorial morphism $\operatorname{id}_{\mathcal{C}}\to g\circ f$, which can be used as the unit of adjunction as in Definition&#160;<a href="/tag/0053" data-tag="0053">8.1.1</a>. Similarly we get a functorial morphism $\varepsilon \colon fg(d)\to d$, which is the counit of adjunction. The adjunction relations shown in Figure&#160;<a href="/tag/0056" data-tag="0056">8.1.2</a> follow from the functoriality of (<a href="/tag/0059" data-tag="0059">8.1.4</a>). 
+      <div class="equation">
+  \[  \operatorname{Hom}_{\mathcal{D}}(f(c), f(c))\simeq \operatorname{Hom}_{\mathcal{C}}(c, g(f(c))).  \]
+</div>
+    <p>
+       In particular, applying it to the identity morphism $1_{f(c)}$, we get a canonical element $\eta \in \operatorname{Hom}(c, g(f(c)))$, or equivalently, a functorial morphism $\operatorname{id}_{\mathcal{C}}\to g\circ f$, which can be used as the unit of adjunction as in Definition&#160;<a href="/tag/0053" data-tag="0053">8.1.1</a>. Similarly we get a functorial morphism $\varepsilon \colon fg(d)\to d$, which is the counit of adjunction. The adjunction relations shown in Figure&#160;<a href="/tag/0056" data-tag="0056">8.1.2</a> follow from the functoriality of (<a href="/tag/0059" data-tag="0059">8.1.4</a>). 
     <p>
       We leave the construction in the opposite direction as an exercise to the reader. 
       <span class="qed">$\square$</span>
@@ -82,7 +86,7 @@ Adjoint functors between categories frequently appear as “restriction–induct
 </p>
 <p>
 <article class="env-example" id="005B">
-  <p><a class="environment-identifier" href="/tag/005B">Example <span data-tag="005B">8.1.3</span>.</a> Let $\mathcal{C}$ be the category of abelian groups. It has an obvious forgetful functor $F\colon \mathcal{C}\to \mathbf{Set}$. This functor has a left adjoint $I\colon \mathbf{Set}\to \mathcal{C}$; namely, $I(S)$ is the abelian group freely generated by elements of $S$. Again, we take it as the definition of “freely generated”; the nontrivial fact is that such a left adjoint exists. </p>
+  <p><a class="environment-identifier" href="/tag/005B">Example <span data-tag="005B">8.1.3</span>.</a> Let $\mathcal{C}$ be the category of abelian groups. It has an obvious forgetful functor $F\colon \mathcal{C}\to \mathbf{Set}$. This functor has a left adjoint $I\colon \mathbf{Set}\to \mathcal{C}$; namely, $I(S)$ is the abelian group freely generated by elements of $S$. Again, we take it as the definition of “freely generated”; the non-trivial fact is that such a left adjoint exists. </p>
 </article> 
 </p>
 <p>
@@ -128,4 +132,27 @@ $$○$$1_g) α^-1$$, $\varepsilon = \beta $ we see that the so-defined $\eta , \
 </article>
 <p>
  In other words, every equivalence can be upgraded to an adjoint equivalence. 
+</p>
+<p>
+<article class="env-remark" id="00J5">
+  <p><a class="environment-identifier" href="/tag/00J5">Remark <span data-tag="00J5">8.1.1</span>.</a> As in the case of duals in a monoidal category (compare with Remark&#160;<a href="/tag/00HY" data-tag="00HY">2.5.1</a>), even if a 1-morphism $f$ in a 2-category $\mathcal{C}$ has both left and right adjoints, there is no reason to expect them to be equal or even isomorphic. 2-categories where each 1-morphism has both left and right adjoints, and we have an isomorphism between left and right adjoints (satisfying suitable compatibility conditions), are called <em>pivotal</em>; see Remark&#160;<a href="/tag/00JN" data-tag="00JN">17.3.3</a> for some references. </p>
+</article> 
+</p>
+<p>
+<article class="env-exercise" id="00J6">
+      
+  <p><a class="environment-identifier" href="/tag/00J6">Exercise <span data-tag="00J6">8.1.1</span>.</a></p>
+  <p><ol>
+  <li><p>
+Let $f_1\colon X \to Y$, $f_2\colon Y\to Z$ be 1-morphisms in a weak 2-category $\mathcal{C}$. Assume that $f_1, f_2$ have right adjoints $g_1$, $g_2$ respectively: $f_ i\dashv g_ i$. Prove that then the composition $g_1g_2$ is a right adjoint of $f_2 f_1$: 
+</p>
+<div class="equation">
+  \[  f_2f_1\dashv g_1g_2.  \]
+</div>
+</li><li><p>
+Let $f\colon X\to Y$, $g\colon Y\to X$ be an adjoint pair of 1-morphisms in a weak 2-category $\mathcal{C}$: $f\dashv g$. Let $\varphi \colon W\to X$ be an invertible 1-morphism. Prove that then $f\varphi \dashv \varphi ^{-1} g$. 
+</p>
+</li>
+</ol></p>
+</article> 
 </p>

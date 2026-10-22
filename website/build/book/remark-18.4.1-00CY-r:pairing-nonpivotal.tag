@@ -6,7 +6,7 @@
 </div>
   <p> by </p>
   <div class="equation">
-  \[  (\mathbf{1}\xrightarrow {\operatorname{coev}_ A}A\otimes A^*\xrightarrow {\varphi \otimes \varphi '}X\otimes X^*) = (\varphi , \psi )_ X \cdot \operatorname{coev}_ X  \]
+  \[  (\mathbf{1}\xrightarrow {\mathrm{coev}_ A}A\otimes A^*\xrightarrow {\varphi \otimes \psi }X\otimes X^*) = (\varphi , \psi )_ X \cdot \mathrm{coev}_ X  \]
 </div>
   <p> (note that since $X$ is simple, Schur's lemma implies that the space $\operatorname{Hom}_\mathcal{C}(\mathbf{1}, X\otimes X^*)$ is one-dimensional). In the pivotal case, this differs from the pairing (<a href="/tag/00CW" data-tag="00CW">18.4.5</a>) by a factor of $\dim X$: for $\varphi \in \operatorname{Hom}(A,X)$, $\psi \in \operatorname{Hom}(A^*,X^*)$, we have $(\varphi ,\psi )_ X=\frac{1}{\dim X} (\varphi ,\psi )$. </p>
 </article>

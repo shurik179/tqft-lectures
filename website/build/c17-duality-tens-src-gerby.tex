@@ -4,15 +4,15 @@
 
 In the previous chapter, we had outlined the construction of the 3-category
 $\Tens$ of finite tensor categories. Our goal now is to try and construct
-extended 3d TQFTs $\Bord_3\to \Tens$. By cobordism hypothesis, framed extended
-TQFTs are classified by fully dualizable objects in $\Tens$, and oriented TQFTs
-are classified by $\SO(3)$ homotopy fixed points of the groupoid $\Tens^\fd$.
-Thus, our next goal is to determine which objects, 1- and 2-morphisms in
-$\Tens$ have duals/adjoint. We had done a similar study for 2-category $\Alg$ in
-\chref{c:separable-frobenius}, where we established that fully dualizable
-objects are separable algebras, and $\SO(2)$ homotopy fixed points are symmetric
-Frobenius algebras; here we will present analog of these results, but one level
-higher in our category ladder.
+extended 3d TQFTs $\Bord_3\to \Tens$. By the cobordism hypothesis, framed
+extended TQFTs are classified by fully dualizable objects in $\Tens$, and
+oriented TQFTs are classified by $\SO(3)$ homotopy fixed points of the groupoid
+$\Tens^\fd$. Thus, our next goal is to determine which objects, 1- and
+2-morphisms in $\Tens$ have duals/adjoints. We had done a similar study for the
+2-category $\Alg$ in \chref{c:separable-frobenius}, where we established that
+fully dualizable objects are separable algebras, and $\SO(2)$ homotopy fixed
+points are separable symmetric Frobenius algebras; here we will present analogs
+of these results, but one level higher in our category ladder.
 
 As before, we will be mostly skipping the proofs, referring the reader to
 original papers. Our main reference for this chapter is \cite{dsps-dualizable}.
@@ -26,7 +26,7 @@ $\kk$-linear and right exact.
 \section{Duality for objects and morphisms}\label{s:duality-obj-mor}
 
 First, we study the question of duality for objects of $\Tens$, i.e., for finite
-tensor categories. Here the answer is simple and very similar to the one for
+tensor categories. Here the answer is simple and very similar to the one for the
 2-category $\Alg$.
 
 Let $\calC$ be a finite tensor category. It is naturally a $\calC$-bimodule
@@ -35,9 +35,9 @@ category over the tensor category $\calC^e=\calC\boxtimes\calC^\mop$.
 
 \begin{theorem}\label{t:tens-rigid}
   Every finite tensor category is rigid as an object in $\Tens$; the dual is
-  given by category $\calC^\mop$. The evaluation and coevaluation 1-morphisms
-  are given by $\calC$, considered as either left or right module over
-  $\calC^e$.
+  given by the category $\calC^\mop$. The evaluation and coevaluation
+  1-morphisms are given by $\calC$, considered as either left or right module
+  over $\calC^e$.
 \end{theorem}
 A proof can be found in \cite[Proposition 3.1.2]{dsps-dualizable}.
 
@@ -47,16 +47,19 @@ Let us now study duality for 1-morphisms in $\Tens$. Recall that given finite
 tensor categories $\calC$, $\calD$, the 2-category of 1-morphisms
 $\calD\to\calC$ is the category of finite $\calC$-$\calD$ bimodule categories.
 
-Warning: in \cite{dsps-dualizable}, they use opposite convention!
+
 
 \begin{theorem}\label{t:bimodule-dualizable}
-  Let ${}_\calC\calM_\calD$ be a finite bimodule category considered as
-  1-morphism between finite tensor categories $\calD\to\calC$. Then it has both
-  left and right adjoints, given by categories $\calM^\vee=\Fun_\calC(\calM,
-  \calC)$, ${}^\vee\calM=\Fun_{\calD^\mop}(\calM, \calD)$.
+  Let $\calC$, $\calD$ be finite tensor categories, and let
+  ${}_\calC\calM_\calD$ be a finite $\calC$-$\calD$ bimodule category,
+  considered as 1-morphism between finite tensor categories $\calD\to\calC$.
+  Then it has both right and left adjoints, given by categories
+  $\calM^\vee=\Fun_\calC(\calM, \calC)$,
+  ${}^\vee\calM=\Fun_{\calD^\mop}(\calM, \calD)$ respectively.
 \end{theorem}
 
-Proof is given in \cite[Proposition 3.2.1]{dsps-dualizable}.
+This theorem is an analog of \thref{t:alg-adjoint}; its proof is given in
+\cite[Proposition 3.2.1]{dsps-dualizable}.
 
 
 The final step in our discussion of dualizability in $\Tens$ is determining
@@ -73,8 +76,8 @@ that we need to impose additional conditions to have adjoints.
   adjoints, where $\Fun$ is the category of $\calC$-$\calD$ bimodule functors;
   moreover, left and right adjoints of $F$ are isomorphic.
 \end{theorem}
-As before, word ``semisimple'' just refers to the structure of abelian category;
-it is not related to bimodule structure.
+Note that the  word ``semisimple'' just refers to the structure of abelian
+category; it is not related to bimodule structure.
 %This statement is an analog of \thref{t:ssalg}, where a similar result is
 %%%proved for bimodules over algebras.
 In the case $\calC=\calD=\vecf$, bimodule categories are just finite
@@ -98,9 +101,9 @@ in $\Tens$.
   \end{itemize}
   Then $\Tens^\sss$ is a category with duals.
 \end{theorem}
-This is \cite[Proposition 3.4.3]{dsps-dualizable}.
+This is \cite[Theorem 3.4.3]{dsps-dualizable}.
 
-Note that the word semisimple just refers to the structure of $\kk$-linear
+As before,  ``semisimple'' just refers to the structure of $\kk$-linear
 category; it is not related to monoidal structure or structure of a bimodule
 category.
 
@@ -109,23 +112,23 @@ $\calC^\mop$ which is obviously also semisimple, and the evaluation and
 coevaluation 1-morphisms are themselves semisimple module categories (since both
 are given by $\calC$ itself) and thus are 1-morphisms in $\Tens^\sss$.
 Similarly, it is easy to show that for a semisimple bimodule category
-${}_\calC\calM_\calD$ considered as a 1-morphism in $\Tens^\sss$, the left and
-right adjoints, which are given by $\Fun_\calC(\calM, \calC)$ and
-$\Fun_\calD(\calM, \calD)$, are again semisimple and thus are 1-morphisms in
-$\Tens^\sss$. Finally, by \thref{t:tens-dual-2-morph}, every 2-morphism in
+${}_\calC\calM_\calD$ considered as a 1-morphism in $\Tens^\sss$, the right and
+left adjoints, which are given by $\Fun_\calC(\calM, \calC)$ and
+$\Fun_{\calD^\mop}(\calM, \calD)$, are again semisimple and thus are 1-morphisms
+in $\Tens^\sss$. Finally, by \thref{t:tens-dual-2-morph}, every 2-morphism in
 $\Tens^\sss$ has left and right adjoints.
 
 
-\begin{remark}
+\begin{remark}\label{r:separable-tensor}
   In \cite{dsps-dualizable} this theorem is formulated slightly differently:
   instead of requiring objects, i.e., tensor categories, to be semisimple, they
   require these categories to be \emph{separable}\index{tensor
   category!separable}, which better matches the definition for algebras.
-  However, in characteristic zero case, these two notions coincide, and defining
-  notion of separable tensor category is more complicated than doing it for
-  algebras (we cannot state it directly; instead we state in terms of an algebra
-  in the category). Therefore, we have chosen to simplify the exposition and
-  avoid introducing the notion of separable tensor category.
+  However, in characteristic zero, these two notions coincide, and defining the
+  notion of a separable tensor category is more complicated than doing it for
+  algebras (we cannot state it directly; instead, it is stated in terms of an
+  algebra in the category). Therefore, we have chosen to simplify the exposition
+  and avoid introducing the notion of separable tensor category.
 \end{remark}
 
 Semisimple finite tensor categories have another name: they are called
@@ -133,7 +136,7 @@ Semisimple finite tensor categories have another name: they are called
 
 
 \begin{definition}\label{d:fusion}
-  A fusion category is a a semisimple finite tensor category, i.e., a semisimple
+  A fusion category is a semisimple finite tensor category, i.e., a semisimple
   finite $\kk$-linear category with a rigid monoidal structure such that
   $\End(\one)=\kk$.
 \end{definition}
@@ -144,12 +147,12 @@ following result.
   Any fusion category is a fully dualizable object in $\Tens$.
 \end{corollary}
 
-In fact, one can prove that it converse is also true: a finite tensor
-category is fully dualizable as an object in $\Tens$ if and only if it is
-semisimple; see \cite[Proposition 3.4.10]{dsps-dualizable}.
+In fact, one can prove that the converse is also true: a finite tensor category
+is fully dualizable as an object in $\Tens$ if and only if it is semisimple; see
+\cite[Theorem 3.4.10]{dsps-dualizable}.
 
-Thus, by Cobordism Hypothesis, framed extended 3d TQFTs with values in $\Tens$
-are classified by fusion categories.
+Thus, by the cobordism hypothesis, framed extended 3d TQFTs with values in
+$\Tens$ are classified by fusion categories.
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -172,7 +175,7 @@ framing.
 
 It takes some time to unravel that definition, but the end result is that the
 Serre automorphism gives a twist: it sends a $\calC$-$\calD$ bimodule category
-$\calM$ to the category ${}_{\<rr>}\calM$, which is again a $\calC$-$\calD$
+$\calM$ to the category ${}_{\<rr\>}\calM$, which is again a $\calC$-$\calD$
 bimodule category. It coincides with $\calM$ as abelian category, but now the
 right action of $\calC$ is given by $c\times m\to c^{**}\otimes m$.
 
@@ -183,9 +186,9 @@ possibly some other structures).
 \begin{remark}\label{r:radford}
   These ideas suggest that in any fusion category there should be a natural
   isomorphism $c\to c^{****}$. This is indeed true, but highly non-trivial; see
-  \cite[Corollary 7.19.3]{etingof-fusion}. It is closely related with
-  classical result of Radford that in a finite-dimensional Hopf algebra, fourth
-  power of antipode is an inner automorphism. We refer the reader to
+  \cite[Corollary 7.19.3]{etingof-fusion}. It is closely related to the
+  classical result of Radford that in a finite-dimensional Hopf algebra, the
+  fourth power of the antipode is an inner automorphism. We refer the reader to
   \cite[Section 7.19]{etingof-fusion} for discussion of this.
 \end{remark}
 
@@ -194,27 +197,29 @@ This naturally leads us to the following definition.
 \begin{definition}\label{d:pivotal}
   A \emph{pivotal}\index{category!pivotal} category is a rigid monoidal category $\calC$ together with a
   functorial isomorphism $\de\colon X\to X^{**}$ such that $\de_{X\otimes Y} =
-  \de_X \otimes \de_Y$, $\de_{\one}=1$.
+  \de_X \otimes \de_Y$.
 \end{definition}
 
 \begin{example}\label{x:vecf-pivotal}
   The category $\vecf$ of finite-dimensional vector spaces has a canonical
-  pivotal structure. Same holds for the category $\Rep G$ of finite-dimensional
-  representations of a group $G$.
+  pivotal structure. The same holds for the category $\Rep G$ of
+  finite-dimensional representations of a group $G$.
 \end{example}
 
 \begin{exercise}\label{ec:pivotal-duals-compatible}
-  Show that $\de$ is automatically compatible with duals:\\
-  $\de_{X^*}=\bigl((\de_X)^*\bigr)^{-1}$.
+  Show that in a pivotal category, $\de$ is automatically compatible with
+  duals:
+  $\de_{X^*}=\bigl((\de_X)^*\bigr)^{-1}$ where $\de^*$ is defined
+  by \ecref{ec:dual-morphism}.
 \end{exercise}
 
-Note that pivotal structure is extra data: the same monoidal category can have
+Note that a pivotal structure is extra data: the same monoidal category can have
 more than one pivotal structure. It is currently unknown whether every fusion
 category admits at least one pivotal structure.
 
 
 \begin{example}\label{x:sl2-pivotal}
-  Let $\calC$ be the category of finite-dimensional representations of Lie
+  Let $\calC$ be the category of finite-dimensional representations of the Lie
   algebra $\sll(2,\C)$. Define the pivotal structure by
   $$
     \de=\de_0\circ z
@@ -222,7 +227,7 @@ category admits at least one pivotal structure.
   where $\de_0$ is the standard vector space isomorphism $V\simeq V^{**}$ and
   $z=\exp(\pi i h)$, $h=\begin{pmatrix} 1 & 0\\ 0 &-1\end{pmatrix}\in \sll(2)$;
   thus, $z=+1$ on irreducible representations with even highest weight (or
-  integer spin)  and $z=-1$ on representations wiht odd highest weight
+  integer spin) and $z=-1$ on representations with odd highest weight
   (half-integer spin).
 
   This example might seem artificial, but in fact it (or rather similar pivotal
@@ -230,10 +235,10 @@ category admits at least one pivotal structure.
   appears in the literature in implicit form. For example, in the standard
   definition of the Kauffman bracket invariant of links (see \cite{kauffman}),
   the invariant of the unknot is equal to $-(A^2+A^{-2})$, so even in the
-  classical limit $A=1$, we get answer $-2$. The reason for that is that in
+  classical limit $A=1$, we get the answer $-2$. The reason for that is that in
   fact that invariant can be described in terms of knot invariants coming from
-  the category of representations of $U_q\sll(2)$ but with the pivotal
-  structure defined as in this example.
+  the category of representations of $U_q\sll(2)$ but with the pivotal structure
+  defined as in this example.
 \end{example}
 
 The pivotal structure allows us to define a trace of an endomorphism. Recall
@@ -269,7 +274,8 @@ $\coev_{X^*}\colon \one\to X^*\otimes X^{**}$ for the dual object $X^*$.
 
 
 \caption{Left and right traces;
-  pivotal isomorphism $\de_X$ and its inverse are not shown.}\label{f:trace}
+  pivotal isomorphism $\de_X$ and its inverse are suppressed
+  in the picture.}\label{f:trace}
 \end{figure}
 Since for a finite tensor category $\End(\one)=\kk$, the traces and dimensions
 are elements of $\kk$.
@@ -311,24 +317,36 @@ dimensions, can be found in \cite[Section 4.7]{etingof-fusion}.
 
 Note that it is immediate from \leref{l:trace-properties} that in a
 spherical category, $\tr(f)=\tr(f^*)$; in particular,
-\begin{equation}
+\begin{equation}\label{e:dim-dual}
  \dim (X)=\dim(X^*).
 \end{equation}
+Moreover, it can be shown (see \cite[Section 4.7]{etingof-fusion}) that the
+converse is also true: if $\de$ is a pivotal structure such that for any object
+$X$, we have $\dim^L(X)=\dim^L(X^*)$, then $\de$ is spherical.
 
-\begin{remark}
-  All known examples of pivotal categories are spherical. It is an open problem
-  if there exist non-spherical pivotal categories.
-\end{remark}
 
-\begin{remark}
+\begin{remark}\label{r:spherical-radford}
   Let $\calC$ be a pivotal fusion category. It can be shown that this
   pivotal structure is spherical if and only if $\de^2\colon V\to V^{****}$
   coincides with the canonical isomorphism $V\isoto V^{****}$ mentioned in
   \reref{r:radford}, see \cite[Proposition 3.5.4]{dsps-dualizable}.
 \end{remark}
 
-\begin{conjecture}
+\begin{conjecture}\label{conj:so3-fixed-points}
   Homotopy fixed points of $\SO(3)$ action on $\Tens^\sss$ are spherical fusion
   categories.
 \end{conjecture}
 Reference: \cite[Conjecture 3.5.10]{dsps-dualizable}.
+
+
+\begin{remark}\label{r:pivotal-2cat}
+  Above, we defined notions of pivotal and spherical structures on a monoidal
+  category. Recalling that a monoidal category is the same as weak 2-category
+  with a single object, it is natural to ask if these definitions can be
+  generalized to more arbitrary weak 2-categories. As is common in this area,
+  the answer is positive, but there are several subtly different versions. The
+  first definition of a spherical 2-category appeared in
+  \cite{mackaay-spherical}; for more recent work, check
+  \cite{douglas-reutter},   \cite{fuchs-galindo-jaklitsch-schweigert}, and
+  \cite{fuchs-schweigert-yang}.
+\end{remark}

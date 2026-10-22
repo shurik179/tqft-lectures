@@ -1,0 +1,3 @@
+<article class="env-remark" id="00JR">
+  <p><a class="environment-identifier" href="/tag/00JR">Remark <span data-tag="00JR">18.2.2</span>.</a> In general, dimensions are not integers; for example, in the so-called Fibonacci category we have an object $X$ satisfying $X\otimes X\simeq X\oplus \mathbf{1}$, which implies that $\dim X= (1\pm \sqrt{5})/2$. It can be shown, however, that in a spherical fusion category dimensions are always algebraic integers (see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Corollary 4.7.13</span>]</span>). </p>
+</article>

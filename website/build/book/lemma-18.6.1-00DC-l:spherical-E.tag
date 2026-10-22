@@ -7,7 +7,7 @@
   <p> Then we have the following properties: </p>
   <p><ol>
   <li><p>
-So defined $E$ is independent of the choice of representatives of isomorphism classes of simple objects: different choices give canonically isomorphic objects $E$. 
+The so-defined $E$ is independent of the choice of representatives of isomorphism classes of simple objects: different choices give canonically isomorphic objects $E$. 
 </p>
 </li><li><p>
 It is symmetric: there is an isomorphism $c\colon E\simeq P(E)$, where $P \colon \mathcal{C}\boxtimes \mathcal{C}\to \mathcal{C}\boxtimes \mathcal{C}$ is given by $P(X\boxtimes Y)= Y\boxtimes X$, and $c^2=1$. 

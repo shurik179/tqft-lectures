@@ -2,7 +2,7 @@
   <p><a class="environment-identifier" href="/tag/00C9">Theorem <span data-tag="00C9">18.1.1</span>.</a> Let $\mathcal{C}$ be a pivotal category. Then there is a unique way to assign to each $\mathcal{C}$-colored diagram $\Gamma $ a morphism $F(\Gamma )\colon F_{\mathrm{top}}(\Gamma )\to F_{\mathrm{bot}}(\Gamma )$ such that </p>
   <p><ol>
   <li><p>
-$F(\Gamma )$ only depends on isotopy class of $\Gamma $ 
+$F(\Gamma )$ only depends on the isotopy class of $\Gamma $ 
 </p>
 </li><li><p>
 $F(\Gamma _2\circ \Gamma _1)=F(\Gamma _2) F(\Gamma _1)$ 

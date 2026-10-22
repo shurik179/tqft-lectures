@@ -22,7 +22,7 @@ We will use “cup” and “cap” graphics to denote the pairing $\varepsilon 
 <article class="env-proof">
     <p>
       <strong>Proof.</strong>
-      Define maps $\operatorname{ev}\colon A\otimes A \to \mathbf{k}$ and $\operatorname{coev}\colon \mathbf{k}\to A\otimes A$ by (<a href="/tag/00EK" data-tag="00EK">5.1.2</a>). Then it immediately follows from the Frobenius relation that these maps satisfy the rigidity condition: 
+      Define maps $\mathrm{ev}\colon A\otimes A \to \mathbf{k}$ and $\mathrm{coev}\colon \mathbf{k}\to A\otimes A$ by (<a href="/tag/00EK" data-tag="00EK">5.1.2</a>). Then it immediately follows from the Frobenius relation that these maps satisfy the rigidity condition: 
     <p>
       <div class="equation" id="0031">
     <span class="equation-label"><a href="/tag/0031" data-tag="0031">5.1.3</a></span>

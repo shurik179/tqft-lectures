@@ -18,9 +18,10 @@ is very closely related to fully extended TQFT (see section FIXME below).
 This idea has a long history in physics. Our exposition follows  \cite{dkr},
 which gives a detailed description of 2D TQFT with defects. See also review
 articles \cite{carqueville} and \cite{cdr}. Very closely related formalism in
-the context of extended TQFTs is also described in \cite[Section 4.3]{lurie}
-under the name \emph{TQFT for manifolds with singularity}. For simplicity, we
-restrict ourselves to the 2-dimensional case.
+the context of extended TQFTs is also described in
+\cite[Section 4.3]{lurie-cobordism} under the name \emph{TQFT for manifolds
+with singularity}. For simplicity, we restrict ourselves to the 2-dimensional
+case.
 
 % Wrapping the Tikz commands in an environment so that they don't interefere with other chapters.
 \begin{defectfiguresetup}
@@ -159,7 +160,7 @@ approach.  As before, we only consider the target category $\calC=\Alg$. For
 simplicity, in this section we only explain how one defines $Z(M,C)$ for a
 colored stratified closed 2-manifold $M$; generalization of this to cobordisms
 will be explained in the next section. Our exposition follows \cite{dkr} with
-minor changes, though their notation differs from ours (in particular, they use
+changes, though their notation differs from ours (in particular, they use
 $T^{\mathrm{cw}}$ for what we denote by $Z\equiv Z^{\mathrm{defect}}$).
 
 The state sum construction below is a generalization of construction in
@@ -167,13 +168,20 @@ The state sum construction below is a generalization of construction in
 $M$, we begin by choosing a PLCW decomposition $K$ of it; we require that this
 PLCW decomposition is transversal to the stratification.
 
+The following theorem is a minor varation of \thref{t:plcw-moves}.
+
+\begin{lemma}\label{l:plcw-stratified}
+  Let $M$ be a closed stratified 2-manifold, and $K$, $K'$ two PLCW
+  decompositions of $M$ which are transversal to the stratification. Then one
+  can connect $K$, $K'$ by  a sequence of elementary subdivisions and their
+  inverses so that all PLCW decomposition appearing in the process are again
+  transversal to the stratification.
+\end{lemma}
 
 As in \seref{s:state-sum}, we denote by $K_2$ the set of 2-cells of $K$, by
-$K_1$ the set of 1-cells (edges), and by  $K_0$, the set of vertices. Further,
-we assume that every edge $r\in K_1$ has at most one intersection with the
-defect lines, i.e. stratum $M_1$, and each 2-cell $F$ of the decopmosition
-contains at most one point from $M_0$. An examples of such PLCW decomposition
-of a stratified manifold is shown in \firef{f:vectors-on-edges}.
+$K_1$ the set of 1-cells (edges), and by  $K_0$, the set of vertices.  An
+examples of such PLCW decomposition of a stratified manifold is shown in
+\firef{f:vectors-on-edges}.
 
 
 
@@ -185,14 +193,17 @@ $Q_r$ s follows:
 \begin{equation}\label{e:q-definition}
 	Q_{r} =
 	\begin{cases}
-		A, & \text{if $r$ does not cross a defect line and lies within component of
-		$M_2$ colored by algebra $A$ },\\
-		X, & \text{if $r$ crosses defect line which is colored by bimodule $X$,
-    with orientation as shown below FIXME}
+		A, & \text{if $r$ does not cross a defect line and lies within}\\
+        &\text{component of $M_2$ colored by algebra $A$ },\\
+		X_1 \otimes_{A_1} X_2 \otimes \dots \otimes_{A_{k-1}} X_k,
+       & \text{where $X_i$ are colors of the defect lines crossing $r$ }\\
+       &\text{and $A_i$ are the colors of lines separating them,  as shown
+       below FIXME}
 	\end{cases}
 	\end{equation}
 
 We define an intermediate vector space $Q(M)$ by tensoring the contribution of
+all oriented edges:
 \begin{equation}\label{e:Qr}
 	Q(M) = \bigotimes_{r\in E} Q_r.
 \end{equation}

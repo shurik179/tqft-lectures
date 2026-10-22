@@ -50,7 +50,7 @@ The invariant will be constructed by combining algebraic data defined by 2-cells
 <p>
  where we denote by $A_ r$ a copy of $A$ corresponding to $r$. 
 </p>
-<h4 id="a0000000034" class="tex-subsubsection"><span data-tag="">None</span> <strong>Algebraic data determined by edges</strong></h4>
+<h4 id="a0000000021" class="tex-subsubsection"><span data-tag="">None</span> <strong>Algebraic data determined by edges</strong></h4>
 <p>
  Define, for each unoriented edge $r\in K_1$, an element 
 </p>
@@ -65,9 +65,9 @@ The invariant will be constructed by combining algebraic data defined by 2-cells
     <span class="equation-label"><a href="/tag/008M" data-tag="008M">12.1.5</a></span>
     <div>\begin{equation} \label{e:eM} e_ M = \bigotimes _{r\in K_1} e_ r\in A^ E. \end{equation}</div>
 </div>
-<h4 id="a0000000033" class="tex-subsubsection"><span data-tag="">None</span> <strong>Algebraic data determined by vertices</strong></h4>
+<h4 id="a0000000020" class="tex-subsubsection"><span data-tag="">None</span> <strong>Algebraic data determined by vertices</strong></h4>
 <p>
- Since $A$ is a separable Frobenius algebra, we have an invertible Euler element $w=\sum x_ ix^ i\in z(A)$ (see Theorem&#160;<a href="/tag/006P" data-tag="006P">9.3.4</a>). Choose now, for every vertex $v\in K_0$ of the PLCW decomposition, an oriented edge $r(v)$ incident to $v$ ($v$ can be either the head or the tail of $r(v)$). Let the operator 
+ Since $A$ is a separable symmetric Frobenius algebra, we have an invertible Euler element $w=\sum x_ ix^ i\in z(A)$ (see Theorem&#160;<a href="/tag/006P" data-tag="006P">9.3.4</a>). Choose now, for every vertex $v\in K_0$ of the PLCW decomposition, an oriented edge $r(v)$ incident to $v$ ($v$ can be either the head or the tail of $r(v)$). Let the operator 
 </p>
 <div class="equation" id="008N">
     <span class="equation-label"><a href="/tag/008N" data-tag="008N">12.1.6</a></span>
@@ -82,7 +82,7 @@ The invariant will be constructed by combining algebraic data defined by 2-cells
 <p>
  Note that this operator depends on the choice we made, namely the choice of oriented edge for each vertex. 
 </p>
-<h4 id="a0000000030" class="tex-subsubsection"><span data-tag="">None</span> <strong>Algebraic data determined by 2-cells</strong></h4>
+<h4 id="a0000000017" class="tex-subsubsection"><span data-tag="">None</span> <strong>Algebraic data determined by 2-cells</strong></h4>
 <p>
 Every 2-cell $F\in K_2$ inherits a natural orientation from $M$. Thus, we can define its boundary $\partial F$. This is a collection of oriented edges, which has a natural counterclockwise cyclic order. 
 </p>
@@ -106,7 +106,7 @@ Define the map
 </article> 
 </p>
 <p>
-Since $M$ is a manifold, every unoriented edge appears twice as a boundary edge of a 2-cell, and every oriented edge appears once as part of $\partial F$. Thus, by taking the tensor product of $\varepsilon _ F$ over all 2-cells $F$, we get a linear map 
+Since $M$ is a manifold, every unoriented edge appears twice as a boundary edge of a 2-cell, and every oriented edge appears once as part of $\overline{\partial F}$. Thus, by taking the tensor product of $\varepsilon _ F$ over all 2-cells $F$, we get a linear map 
 </p>
 <div class="equation">
   \[  \varepsilon _ M = \bigotimes _ F \varepsilon _ F \colon A^ E\to \mathbf{k}.  \]
@@ -126,10 +126,10 @@ Let us now put it all together and define a number $Z_ A(M,K)\in \mathbf{k}$ by
   <p><a class="environment-identifier" href="/tag/008Q">Theorem <span data-tag="008Q">12.1.2</span>.</a> Let $M$ be a closed oriented 2-manifold with PLCW decomposition $K$. Let $Z_ A(M,K)$ be defined by (<a href="/tag/008P" data-tag="008P">12.1.10</a>). </p>
   <p><ol>
   <li><p>
-So defined $Z_ A(M,K)$ does not depend on the choice of an edge $r(v)$ used to define $w^{-1}_ v$. 
+The so-defined $Z_ A(M,K)$ does not depend on the choice of an edge $r(v)$ used to define $w^{-1}_ v$. 
 </p>
 </li><li><p>
-So defined $Z_ A(M,K)$ does not depend on the choice of cell decomposition $K$. 
+The so-defined $Z_ A(M,K)$ does not depend on the choice of cell decomposition $K$. 
 </p>
 </li>
 </ol></p>

@@ -6,5 +6,5 @@
 </p>
 
 </figure></p>
-  <p> This is known as the “exchange condition”; it is a special case of the so-called <em>pasting theorem</em>; broadly speaking, this theorem claims that given a composable pasting diagram, the result of composition does not depend on the order in which we are doing the compositions. Formulating it precisely is somewhat technical; see <span class="cite">[<a href="/bibliography/power-pasting">Pow1990</a>]</span>. </p>
+  <p> This is known as the “exchange condition”; it is a special case of the so-called <em>pasting theorem</em>; broadly speaking, this theorem claims that given a composable pasting diagram, the result of composition does not depend on the order in which we do the compositions. Formulating it precisely is somewhat technical; see <span class="cite">[<a href="/bibliography/power-pasting">Pow1990</a>]</span>. </p>
 </article>

@@ -1,8 +1,8 @@
 <article class="env-theorem" id="00D3">
   <p><a class="environment-identifier" href="/tag/00D3">Theorem <span data-tag="00D3">18.5.1</span>.</a> There is a unique way to assign to every $\mathcal{C}$-colored planar graph $\Gamma $ in a disk $D\subset \mathbb {R}^2$ a vector </p>
-  <div class="equation" >
-    <span class="equation-label">18.5.4</span>
-    <div>\begin{equation}  \langle \Gamma \rangle _ D\in \langle A_1^{\varepsilon _1}\boxtimes \dots \boxtimes A_ k^{\varepsilon _ k}\rangle  \end{equation}</div>
+  <div class="equation" id="00JX">
+    <span class="equation-label"><a href="/tag/00JX" data-tag="00JX">18.5.4</a></span>
+    <div>\begin{equation} \label{e:evaluation-disk} \langle \Gamma \rangle _ D\in \langle A_1^{\varepsilon _1}\boxtimes \dots \boxtimes A_ k^{\varepsilon _ k}\rangle  \end{equation}</div>
 </div>
   <p> where $A_1, \dots , A_ k$ are colors of edges meeting the boundary of $D$ (legs), taken in counterclockwise order, with the same sign conventions as before so that the following conditions are satisfied: </p>
   <p><ol>

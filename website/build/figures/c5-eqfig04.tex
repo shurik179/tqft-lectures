@@ -9,18 +9,18 @@ $\displaystyle
       \node at (-0.7,0) {$\De =$};
       \begin{scope}
         \node[dotnode] (a) at (0,0){};
-        \draw (a)-- +(0,0.5);
-        \draw (a)-- +(0,-0.5) coordinate (b);
-        \draw (a) arc (160:0:0.35) coordinate (c);
-        \draw (c) -- (c|-b);
+        \draw[object] (a)-- +(0,0.5);
+        \draw[object] (a)-- +(0,-0.5) coordinate (b);
+        \draw[object] (a) arc (160:0:0.35) coordinate (c);
+        \draw[object] (c) -- (c|-b);
       \end{scope}
       \node at (1,0) {$=$};
       \begin{scope}[xshift=2cm]
         \node[dotnode] (a) at (0,0){};
-        \draw (a)-- +(0,0.5);
-        \draw (a)-- +(0,-0.5) coordinate (b);
-        \draw (a) arc (20:180:0.35) coordinate (c);
-        \draw (c) -- (c|-b);
+        \draw[object] (a)-- +(0,0.5);
+        \draw[object] (a)-- +(0,-0.5) coordinate (b);
+        \draw[object] (a) arc (20:180:0.35) coordinate (c);
+        \draw[object] (c) -- (c|-b);
       \end{scope}
     \end{tikzpicture}
   \end{aligned}

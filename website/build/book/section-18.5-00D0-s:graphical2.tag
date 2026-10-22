@@ -4,7 +4,7 @@
 Lemma&#160;<a href="/tag/00CQ" data-tag="00CQ">18.4.1</a> shows that in a pivotal fusion category, the vector space $\langle  A_1\boxtimes \dots \boxtimes A_ n\rangle =\operatorname{Hom}(\mathbf{1}, A_1\otimes \dots \otimes A_ n)$, up to a canonical isomorphism, only depends on the cyclic order of $A_1, \dots , A_ n$. Moreover, we have canonical isomorphisms 
 </p>
 <div class="equation">
-  \[  \operatorname{Hom}(A_1\otimes \dots A_ k, B_1\otimes \dots \otimes B_ m)\simeq \langle B_1, \dots , B_ m, A_ k^*,\dots , A_1^*\rangle .  \]
+  \[  \operatorname{Hom}(A_1\otimes \dots \otimes A_ k, B_1\otimes \dots \otimes B_ m)\simeq \langle B_1, \dots , B_ m, A_ k^*,\dots , A_1^*\rangle .  \]
 </div>
 <p>
  This makes it possible to modify our graphical calculus discussed in Section&#160;<a href="/tag/00C5" data-tag="00C5">18.1</a>, replacing all rectangular boxes by small disks, or even easier, just by vertices; orientation of the plane gives a counterclockwise cyclic order on the set of edges meeting at this vertex. Thus, we make the following definition, which is a minor modification of the notion of $\mathcal{C}$-colored diagram discussed in Section&#160;<a href="/tag/00C5" data-tag="00C5">18.1</a>. <article class="env-definition" id="00GV">
@@ -50,9 +50,9 @@ Such colored graphs, with minor modifications, have appeared in the physics lite
 <p>
 The following theorem is a modification of Theorem&#160;<a href="/tag/00C9" data-tag="00C9">18.1.1</a>; we give it here in the form written down in <span class="cite">[<a href="/bibliography/kirillov-stringnet">Kir2011</a>]</span>. <article class="env-theorem" id="00D3">
   <p><a class="environment-identifier" href="/tag/00D3">Theorem <span data-tag="00D3">18.5.1</span>.</a> There is a unique way to assign to every $\mathcal{C}$-colored planar graph $\Gamma $ in a disk $D\subset \mathbb {R}^2$ a vector </p>
-  <div class="equation" >
-    <span class="equation-label">18.5.4</span>
-    <div>\begin{equation}  \langle \Gamma \rangle _ D\in \langle A_1^{\varepsilon _1}\boxtimes \dots \boxtimes A_ k^{\varepsilon _ k}\rangle  \end{equation}</div>
+  <div class="equation" id="00JX">
+    <span class="equation-label"><a href="/tag/00JX" data-tag="00JX">18.5.4</a></span>
+    <div>\begin{equation} \label{e:evaluation-disk} \langle \Gamma \rangle _ D\in \langle A_1^{\varepsilon _1}\boxtimes \dots \boxtimes A_ k^{\varepsilon _ k}\rangle  \end{equation}</div>
 </div>
   <p> where $A_1, \dots , A_ k$ are colors of edges meeting the boundary of $D$ (legs), taken in counterclockwise order, with the same sign conventions as before so that the following conditions are satisfied: </p>
   <p><ol>
@@ -98,7 +98,7 @@ Moreover, it turns out that we can also define $\langle \Gamma \rangle $ for a $
 <p>
 <article class="env-lemma" id="00D6">
   <p><a class="environment-identifier" href="/tag/00D6">Lemma <span data-tag="00D6">18.5.3</span>.</a> Let $\Gamma $ be a $\mathcal{C}$-colored graph on the sphere $S^2$. Choose a point $p\in S^2$ which does not lie on any of the edges of $\Gamma $; then we can identify $S^2\setminus \{ p\} \simeq \mathbb {R}^2$ and thus define $\langle \Gamma \rangle _{S^2\setminus \{ p\} }\in \mathbf{k}$. </p>
-  <p>Then so-defined $\langle \Gamma \rangle _{S^2\setminus \{ p\} }$ does not depend on the choice of point $p$. </p>
+  <p>Then the so-defined $\langle \Gamma \rangle _{S^2\setminus \{ p\} }$ does not depend on the choice of point $p$. </p>
 </article> Indeed, it suffices to show that the number $\langle \Gamma \rangle _{S^2\setminus \{ p\} }$ does not change when we move point $p$ through one of the edges of $\Gamma $. But this is exactly the equality of left and right traces in Definition&#160;<a href="/tag/00C3" data-tag="00C3">17.3.3</a>: 
 </p>
 <div class="centered"><img class="includegraphics" src="/static/figures/c18-eqfig08.svg" /></div>
@@ -116,8 +116,8 @@ To simplify the future constructions, we introduce two additional conventions fo
 </article> 
 </p>
 <p>
-<article class="env-convention" id="">
-  <p><a class="environment-identifier" href="/tag/">Convention <span data-tag="">18.5.2</span>.</a>A dashed line in a colored graph will stand for the sum of all colorings of an edge by simple objects $i$, each taken with coefficient $d_ i=\dim X_ i$: </p>
+<article class="env-convention" id="00JZ">
+  <p><a class="environment-identifier" href="/tag/00JZ">Convention <span data-tag="00JZ">18.5.2</span>.</a> A dashed line in a colored graph will stand for the sum of all colorings of an edge by simple objects $i$, each taken with coefficient $d_ i=\dim X_ i$: </p>
   <div class="equation" id="00ET">
     <span class="equation-label"><a href="/tag/00ET" data-tag="00ET">18.5.6</a></span>
     <div class="centered"><img class="includegraphics" src="/static/figures/c18-eqfig03.svg"></div>
@@ -127,8 +127,8 @@ To simplify the future constructions, we introduce two additional conventions fo
 <p>
 Using these conventions, we can formulate some properties of colored graphs. <article class="env-lemma" id="00DA">
   <p><a class="environment-identifier" href="/tag/00DA">Lemma <span data-tag="00DA">18.5.4</span>.</a> We have the following equalities (here and below, equality of two colored graphs should be understood as equality $\langle \Gamma _1\rangle =\langle \Gamma _2\rangle $): </p>
-  <div class="equation" >
-    <span class="equation-label">18.5.7</span>
+  <div class="equation" id="00K0">
+    <span class="equation-label"><a href="/tag/00K0" data-tag="00K0">18.5.7</a></span>
     <div class="centered"><img class="includegraphics" src="/static/figures/c18-eqfig04.svg"></div>
 </div>
 </article> 

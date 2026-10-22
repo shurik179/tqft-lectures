@@ -1,5 +1,6 @@
 abrams,Abr1996
 aguiar,Agu2000
+alexander,Ale1930
 atiyah,Ati1988
 ayala-francis2020,AF2020
 ayala-francis2017,AF
@@ -28,6 +29,7 @@ davidovich,Dav2011
 dkr,DKR2011
 dijkgraaf-thesis,Dij1989
 DW,DW1990
+douglas-reutter,DR2018
 dsps-dualizable,DSPS2020
 dsps-balanced,DSPS2019
 eno,ENO2005
@@ -38,8 +40,11 @@ freed-bordism,Fre2012
 freed-higher-algebraic,Fre1994
 freed-quinn,FQ1993
 fhk,FHK1994
+fuchs-galindo-jaklitsch-schweigert,FGJS2025
 frobenius-characters,Fro1896
+frobenius-schur,FS1906
 fuchs-schaumann-schweigert-trace,FSS2017
+fuchs-schweigert-yang,FSY2025
 gay-wehrheim-woodward,GWW2012
 goerss-jardine,GJ1999
 gordon-power-street,GPS1995
@@ -63,6 +68,7 @@ leinster,Lei2004
 levin-wen,LW2005
 lickorish,Lic1999
 loday,Lod2004
+mackaay-spherical,Mac1999
 lurie-cobordism,Lur2009a
 lurie-HTT,Lur2009b
 lurie-HA,Lur2017
@@ -72,10 +78,11 @@ matsumoto,Mat2002
 may,May1992
 may-loops,May1972
 may-thomason,MT1978
+mednykh,Med1978
 milnor-morse-theory,Mil1963
 milnor-h-cobordism,Mil1965
 milnor-review,Mil2011
-moore-segal,MS
+moore-segal,MS2006
 nikolaus-sagave,NS2017
 oeckl,Oec2005
 pachner,Pac1987
@@ -94,6 +101,7 @@ schommer-pries-category,SP2014
 segal-gamma,Seg1974
 shulman,Shu2010
 simpson,Sim2012
+snyder-mednykh,Sny2017
 tamsamani,Tam1999
 teleman-five-lectures,Tel2016
 toen,Toë2004

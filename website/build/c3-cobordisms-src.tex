@@ -53,13 +53,14 @@ the in-boundary is at the top, and the out-boundary is at the bottom.
   An isomorphism of two cobordisms $M_1, M_2$ from $N_0$ to $N_1$ is a
   diffeomorphism $f\colon M_1\to M_2$ which makes the following diagram commute:
   \begin{equation}\label{e:cob-iso}
-  \begin{tikzcd}[column sep=5mm, row sep=2mm]
-    & M_1\arrow[dd, "f"]\\
-    \ov{N_0}\sqcup N_1
-    \arrow[ur]
-    \arrow[dr]\\
-    & M_2
-  \end{tikzcd}
+  \begin{tikzpicture}[vcenter]
+    \node (n) at (0,0) {$\ov{N_0}\sqcup N_1$};
+    \node (m1) at (1.7,0.8) {$M_1$};
+    \node (m2) at (1.7,-0.8) {$M_2$};
+    \draw[->] (n) -- (m1);
+    \draw[->] (n) -- (m2);
+    \draw[->] (m1) -- node[right, scale=0.7] {$f$} (m2);
+  \end{tikzpicture}
   \end{equation}
 \end{definition}
 Given two cobordisms $N_0\cob{M_1}N_1$, $N_1\cob{M_2}N_2$, it is natural to
@@ -156,7 +157,7 @@ begin with the simplest possible case, that of a 1-dimensional TQFT.
         %\draw[->] (0,0)--(0,-1) arc (-180:0:0.25) arc (180:0:0.25) -- +(0,-1);
         \pic[->]{rigidity};
         \node at (1.5, -1) {$=$};
-        \draw [->] (2,0)--(2,-2);
+        \draw[object] [->] (2,0)--(2,-2);
       \end{tikzpicture}
       \qquad
       (V_+\to V_+ \otimes V_- \otimes V_+ \to V_+) = \id_{V_+}\\[20pt]
@@ -165,7 +166,7 @@ begin with the simplest possible case, that of a 1-dimensional TQFT.
         %\draw[->] (0,0)--(0,-1) arc (-180:0:0.25) arc (180:0:0.25) -- +(0,-1);
         \pic[<-, x=-1cm]{rigidity};
         \node at (0.5, -1) {$=$};
-        \draw [<-] (1,0)--(1,-2);
+        \draw[object] [<-] (1,0)--(1,-2);
       \end{tikzpicture}
       \qquad
       (V_-\to V_- \otimes V_+ \otimes V_- \to V_-) = \id_{V_-}
@@ -312,8 +313,8 @@ $$
       \draw [bend left=15, looseness=1.25] (43.center) to (42.center);
       \draw [bend right, looseness=0.75] (42.center) to (41.center);
       \draw [bend right=15, looseness=1.25] (38.center) to (41.center);
-      \draw [dashed, bend right, looseness=0.50] (44.center) to (45.center);
-      \draw [dashed, bend left=15] (44.center) to (45.center);
+      \draw [cut, bend right, looseness=0.50] (44.center) to (45.center);
+      \draw [cut,dashed, bend left=15] (44.center) to (45.center);
       \node[left] at ($(45.center)+(-0.20,0.60)$) {$N$};
       \node[left] at ($(45.center)+(+5.50,-1.50)$) {$\del M$};
       \node[below] at ($(45.center)+(0.50,-4.00)$) {$M$};
@@ -368,7 +369,7 @@ $$
 
 
 This lemma is another form of the gluing axiom for TQFT (compare with
-\eqref{e:tqft-gluing0}). We leave the proof as an exercise to the reader. 
+\eqref{e:tqft-gluing0}). We leave the proof as an exercise to the reader.
 
 Note that unlike the one-dimensional case, in general we cannot claim that any
 rigid object of $\calC$ defines a TQFT. The proper generalization of that
@@ -419,7 +420,7 @@ We leave the proof of this lemma as an easy exercise to the reader.
 
 
 
-This immediately implies  the following theorem.
+This immediately implies the following theorem.
 \begin{theorem}\label{t:tqft-functoriality}
   Let $Z\colon \nCob\to \calC$ be an $n$-dimensional TQFT.
   \begin{enumerate}
@@ -431,15 +432,14 @@ This immediately implies  the following theorem.
 \end{theorem}
 
 As a corollary, this gives the action of the mapping class group on $Z(N)$.
-Recall that for an oriented  closed manifold $N$, the mapping clas group
+Recall that for an oriented closed manifold $N$, the mapping class group
 \index{mapping class group} $\Ga(N)$ is defined as the group of isotopy
-classes of orientation-preserving diffeomorphisms $\ph \colon N\to N$. 
-
-
+classes of orientation-preserving diffeomorphisms $\ph \colon N\to N$.
 
 \begin{corollary}\label{c:mapping-class}
-  Let $Z$ be an $n$-dimensional TQFT. Then for any closed  oriented $(n-1)$-manifold 
-  $N$,  vector space $Z(N)$ has a natural action of the mapping class group $\Ga(N)$. 
-\end{corollary}  
+  Let $Z$ be an $n$-dimensional TQFT. Then for any closed oriented
+  $(n-1)$-manifold $N$, the vector space $Z(N)$ has a natural action of the
+  mapping class group $\Ga(N)$.
+\end{corollary}
 
 \clearpage

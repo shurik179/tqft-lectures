@@ -1,7 +1,7 @@
 <h2 id="s:balanced-product" class="tex-section"><span data-tag="00BA">16.5</span> Balanced tensor product</h2>
 
 <p>
-So far, we have defined a notion of a finite tensor category and a notion of module category over a finite tensor category; these notions are natural analogs of the notion of a commutative algebra and modules over algebras. Our next goal is defining an analog of tensor product over $A$. 
+So far, we have defined a notion of a finite tensor category and a notion of module category over a finite tensor category; these notions are natural analogs of the notion of an associative algebra and modules over algebras. Our next goal is defining an analog of tensor product over $A$. 
 </p>
 <p>
 Recall that given an algebra $A$, a right $A$-module $M_ A$, and a left $A$-module ${}_ AN$, there are several ways to define tensor product $M \otimes _ A N$. The most straightforward is defining $M\otimes _ A N$ as a suitable quotient of $M\otimes N$. However, a better approach is defining $M\otimes _ A N$ via a universal property: namely, it is uniquely determined by the condition that for every vector space $L$, we have a functorial isomorphism 
@@ -10,7 +10,7 @@ Recall that given an algebra $A$, a right $A$-module $M_ A$, and a left $A$-modu
   \[  \operatorname{Hom}_\mathbf{k}(M\otimes _ A N, L) = \operatorname{Bal}_ A(M \times N, L)  \]
 </div>
 <p>
- where $\operatorname{Bal}_ A$ is the space of $A$-balanced maps, i.e., bilinear maps $M\times N \to L$ satisfying condition 
+ where $\operatorname{Bal}_ A$ is the space of $A$-balanced maps, i.e., bilinear maps $M\times N \to L$ satisfying the condition 
 </p>
 <div class="equation">
   \[  f(ma, n) = f(m, an)  \]
@@ -39,9 +39,9 @@ One can also define a notion of morphisms of $\mathcal{C}$-balanced functors. We
 </p>
 <p>
 <article class="env-definition" id="00BC">
-  <p><a class="environment-identifier" href="/tag/00BC">Definition <span data-tag="00BC">16.5.2</span>.</a> In the assumptions of Definition&#160;<a href="/tag/00BB" data-tag="00BB">16.5.1</a>, a balanced tensor product is a $\mathbf{k}$-linear category $\mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}$ together with a $\mathcal{C}$-balanced functor $\boxtimes _\mathcal{C}\colon \mathcal{M}\times \mathcal{N}\to \mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}$ such that for all $\mathbf{k}$-linear categories $\mathcal{L}$, the functor $\boxtimes _\mathcal{C}$ induces an equivalence of categories </p>
+  <p><a class="environment-identifier" href="/tag/00BC">Definition <span data-tag="00BC">16.5.2</span>.</a> Under the assumptions of Definition&#160;<a href="/tag/00BB" data-tag="00BB">16.5.1</a>, a balanced tensor product is a $\mathbf{k}$-linear category $\mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}$ together with a $\mathcal{C}$-balanced functor $\boxtimes _\mathcal{C}\colon \mathcal{M}\times \mathcal{N}\to \mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}$ such that for all $\mathbf{k}$-linear categories $\mathcal{L}$, the functor $\boxtimes _\mathcal{C}$ induces an equivalence of categories </p>
   <div class="equation">
-  \[  \operatorname{Bal}_\mathcal{C}(\mathcal{M}\times \mathcal{N}, \mathcal{L})\simeq \operatorname{Fun}(\mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}, \mathcal{L})  \]
+  \[  \operatorname{Bal}_\mathcal{C}(\mathcal{M}\times \mathcal{N}, \mathcal{L})\simeq \operatorname{Fun}(\mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}, \mathcal{L}).  \]
 </div>
 </article> It is easy to show that if such $\mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}$ exists, it is unique; more precisely, the balanced tensor product is unique up to equivalence, and this equivalence is in turn unique up to unique natural isomorphism. Said another way, the 2-category of linear categories representing the balanced tensor product is either contractible or empty. The hard part is proving existence of $\mathcal{M}\boxtimes _\mathcal{C}\mathcal{N}$. 
 </p>

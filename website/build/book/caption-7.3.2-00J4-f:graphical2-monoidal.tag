@@ -1,0 +1,1 @@
+<figcaption class="figcaption">Figure 7.3.2. Convention for diagrams in monoidal 2-categories. Diagram on the right shows 2-morphism $f\implies g$ where $f,g$ are 1-morphisms $A\to B_1\otimes B_2$</figcaption>

@@ -13,13 +13,13 @@ Since the empty zero-dimensional manifold $\emptyset _0$ is the unit under disjo
   \[  Z_\mathcal{C}( \emptyset _0)=\mathbf{Vec_ f} \]
 </div>
 <p>
-To each unoriented edge $r \in E$, assign an object 
+To each unoriented edge $r \in K_1$, assign an object 
 </p>
 <div class="equation">
-  \[  E_ r = \bigoplus _{i \in \mathcal{O}(\mathcal{C})} X_ i \boxtimes X_ i^* \in \mathcal{C}_{r'} \boxtimes \mathcal{C}_{r''}  \]
+  \[  e_ r = \bigoplus _{i \in \mathcal{O}(\mathcal{C})} X_ i \boxtimes X_ i^* \in \mathcal{C}_{r'} \boxtimes \mathcal{C}_{r''}  \]
 </div>
 <p>
- where $r',r''$ are two possible orientations of $r$. Because of symmetry of $E_ r$ ( see Lemma&#160;<a href="/tag/00DC" data-tag="00DC">18.6.1</a> ), it doesn't matter which orientation is labelled $r'$ or $r''$. 
+ where $r',r''$ are two possible orientations of $r$. Because of symmetry of $e_ r$ ( see Lemma&#160;<a href="/tag/00DC" data-tag="00DC">18.6.1</a> ), it doesn't matter which orientation is labelled $r'$ or $r''$. 
 </p>
 <p>
 For an oriented 1-manifold $N$ ( possibly with a boundary ) we choose a cell decompostion of it and define 

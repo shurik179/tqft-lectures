@@ -108,12 +108,12 @@ $\Bun_G(M)$ is equivalent to $\Hom(\pi_1(M,x),G)\q G$.
 
 
 \begin{example}\label{x:bundles_s1}
-  Let $M=S^1$. Then $\tBun_G(S^1)\simeq G$, and $\Bun_G(S^1)\simeq G\q G$,
-  where $G$ acts on itself by conjugation. In particular, there is
-  a bijection between the set of isomorphism classes of $\Bun_G(S^1)$ and the
-  set of conjugacy classes in $G$; if we denote by $P_g$ the bundle
-  corresponding to $g\in G$, then $\Aut(P_g)$ is the centralizer of $g$:
-  $\Aut(P_g)\simeq Z_g=\{h\in G\st hgh^{-1}=g\}$.
+  Let $M=S^1$. Then $\tBun_G(S^1)\simeq G$, and $\Bun_G(S^1)\simeq G\q G$, where
+  $G$ acts on itself by conjugation. In particular, there is a bijection between
+  the set of isomorphism classes of $\Bun_G(S^1)$ and the set of conjugacy
+  classes in $G$; if we denote by $P_g$ the bundle corresponding to $g\in G$,
+  then $\Aut(P_g)$ is the centralizer of $g$:
+  $\Aut(P_g)\simeq C(g)=\{h\in G\st hgh^{-1}=g\}$.
 \end{example}
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
@@ -171,10 +171,10 @@ $$
 $$
 where $\Stab(x)=\{g\in G\st g(x)=x\}=\Aut_{X\q G}(x)$.
 \begin{example}\label{x:bun-circle}
-  Let $M=S^1$. Then $\tBun_G(M)\simeq G$, so $|\Bun_G(M)|=\frac{1}{|G|}
-  |\tBun_G(M)|=1$.
-  For an element $g\in G$, the automorphism group of the corresponding bundle
-  is the centralizer of $g$: $\Aut(P_g)=Z_g$; thus,
+  Let $M=S^1$. Then $\tBun_G(M)\simeq G$, so
+  $|\Bun_G(M)|=\frac{1}{|G|} |\tBun_G(M)|=1$. For an element $g\in G$, the
+  automorphism group of the corresponding bundle is the centralizer of $g$:
+  $\Aut(P_g)=C(g)$; thus,
   $$
   \frac{1}{|\Aut(P_g)|}= \frac{|[g]|}{|G|}
   $$
@@ -238,23 +238,59 @@ definition of DW theory.
   bundles $P_0\to P|_{N_0}$, and $\Aut(P, \ph)$ is the group of
   automorphisms of $P$ which commute with $\ph$.
 \end{theorem}
+Note that if $M$ is connected and $N_0$ is non-empty, there are no non-trivial
+automorphisms of $(P,\ph)$, so in this case the denominator is equal to 1.
 
-Note that if $M$ is connected and $N_0$ is non-empty, there are
-no non-trivial automorphisms of $(P,\ph)$.
 
-Equivalently, one can define %FIXME: verify!!
-$$
-  Z_G(M)([P_0]) = \sum_{[P_1]} \Bigl(
+\begin{proof}[Sketch of proof]
+  We will sketch the proof of the gluing axiom; all other parts are
+  straightforward and are left to the reader. Denote by $\Bun_G(M;P_0)$ the
+  groupoid whose objects are pairs $(P,\ph)$ as in the theorem, and whose
+  morphisms $(P,\ph)\to(P',\ph')$ are isomorphisms $f\colon P\to P'$ such that
+  $f|_{N_0}\circ\ph=\ph'$. By \deref{d:count}, the coefficient of $[P_1]$ in
+  $Z_G(M)([P_0])$ is the cardinality $|\Bun_G(M;P_0)_{P_1}|$ of the full
+  subgroupoid of pairs with $P|_{N_1}\simeq P_1$.
+
+  Now let $N_1\cob{M'}N_2$ be another cobordism, and let $M''=M\cup_{N_1}M'$.
+  Gluing bundles along $N_1$ shows that $\Bun_G(M'';P_0)$ is equivalent to the
+  groupoid of quadruples $(P,\ph,P',\al)$, where $(P,\ph)\in\Bun_G(M;P_0)$ and
+  $(P',\al)\in\Bun_G(M';P|_{N_1})$. The group $\Aut(P,\ph)$ acts on
+  $\Bun_G(M';P|_{N_1})$ by changing $\al$, and a slight generalization of
+  \exref{x:action-groupoid} (to an action of a finite group on a groupoid) gives
+  $$
+    \begin{aligned}
+      |\Bun_G(M'';P_0)_{P_2}|
+      &=\sum_{[(P,\ph)]}\frac{|\Bun_G(M';P|_{N_1})_{P_2}|}{|\Aut(P,\ph)|}\\
+      &=\sum_{[P_1]}|\Bun_G(M;P_0)_{P_1}|\cdot|\Bun_G(M';P_1)_{P_2}|.
+    \end{aligned}
+  $$
+  The left-hand side is the coefficient of $[P_2]$ in $Z_G(M'')([P_0])$, and the
+  right-hand side is the coefficient of $[P_2]$ in $Z_G(M')(Z_G(M)([P_0]))$.
+\end{proof}
+
+\begin{exercise}\label{ec:DW-alternative}
+  Assume that for any bundle $P$ on $M$, any automorphism of bundle $P|_{N_0}$
+  can be extended to the whole $P$. Prove that in this case, \eqref{e:DWmain}
+  can be rewritten as follows:
+  $$
+    Z_G(M)([P_0]) = \sum_{[P_1]} \Bigl(
                                     \sum_{[P]} \frac{1}{|\Aut_0(P)|}
                                 \Bigr) [P_1]
-$$
-where the outer sum is over all isomorphism classes of bundles on $N_1$, the
-inner sum is over all isomorphism classes of bundles on $M$ such that
-$P|_{N_0}\simeq P_0$, $P|_{N_1}\simeq P_1$, and $\Aut_0(P)$ denotes the group of
-automorphisms of $P$ which are the identity on $N_0$. Some authors instead use
-automorphisms that are identity on $N_1$; these two definitions are equivalent
-after conjugation by the operator
-$Z_G(N)\to Z_G(N)\colon [P]\mapsto \frac{[P]}{|\Aut(P)|}$.
+  $$
+  where the outer sum is over all isomorphism classes of bundles on $N_1$, the
+  inner sum is over all isomorphism classes of bundles on $M$ such that
+  $P|_{N_0}\simeq P_0$, $P|_{N_1}\simeq P_1$, and $\Aut_0(P)$ denotes the group
+  of automorphisms of $P$ which are the identity on $N_0$.
+
+  Note, however, that in general (i.e., without the assumption that every
+  automorphism of $P|_{N_0}$ extends to the whole $P$) these two formulas do not
+  agree.
+
+  (Some authors instead use automorphisms that are identity on $N_1$; these two
+  definitions are equivalent after conjugation by the operator $Z_G(N)\to
+  Z_G(N)\colon [P]\mapsto \frac{[P]}{|\Aut(P)|}$).
+
+\end{exercise}
 
 \begin{example}\label{x:dw-invariants}\par\noindent
   \begin{enumerate}
@@ -355,19 +391,19 @@ $$
 $$
 We can use this to compute $Z_G(\Si_g)$, where $\Si_g$ is a closed
 surface of genus $g$. Indeed, by \leref{l:semisimple_theory}, we have
-$$
+\begin{equation}\label{e:dw_genusg1}
   Z_G(\Si_g)= \sum_i \la_i^{1-g} = |G|^{2g-2} \sum_i (\dim V_i)^{2-2g}
-$$
+\end{equation}
 where the sum is over all isomorphism classes of irreducible representations.
 On the other hand, by \eqref{e:dw_closed},
 $$
   Z_G(\Si_g) =\frac{|\Hom(\pi_1(\Si_g), G)|}{|G|}.
 $$
-The structure of the fundamental group $\pi_1(\Si_g)$ is well-known. For
-$g=0$ this group is trivial, and for $g\ge 1$ it is generated by elements
-$a_i, b_i$, $i=1, \dots, g$, with a single relation $\prod_i [a_i,b_i]=1$,
-where $[a_i,b_i] = a_ib_ia_i^{-1}b_i^{-1}$ is the group commutator. Thus,
-for $g\ge 1$, we get the following identity:
+The structure of the fundamental group $\pi_1(\Si_g)$ is well known. For $g=0$
+this group is trivial, and for $g\ge 1$ it is generated by elements $a_i, b_i$,
+$i=1, \dots, g$, with a single relation $\prod_i [a_i,b_i]=1$, where
+$[a_i,b_i] = a_ib_ia_i^{-1}b_i^{-1}$ is the group commutator. Thus, for
+$g\ge 1$, we get the following identity:
 \begin{equation}\label{e:dw_genusg}
   |G|^{2g-1} \sum_i (\dim V_i)^{2-2g}
   =\bigl|
@@ -383,15 +419,28 @@ which can also be proved directly using representation theory methods without
 any reference to TQFT. This formula was first obtained by Frobenius in 1896;
 see \ocite{frobenius-characters}.
 
+For arbitrary $g$, identity \eqref{e:dw_genusg} can also be proved by
+representation-theoretic methods; as far as we are aware, it first appeared in
+\ocite{mednykh} and is sometimes called Mednykh's formula. Remarkably, an
+analogous formula for non-orientable surfaces appeared much earlier, in the 1906
+paper by Frobenius and Schur, see \ocite{frobenius-schur}*{Section 4}. To be
+precise, that paper never mentions surfaces; instead, the authors count the
+number of solutions of the equation $a_1^2\cdots a_k^2=1$ in $G$. But this is
+exactly the defining relation of the fundamental group of a non-orientable
+surface obtained as a connected sum of $k$ copies of $\R P^2$, so the answer
+they obtain is the analog of \eqref{e:dw_genusg} for non-orientable surfaces.
+See \ocite{snyder-mednykh} for the history of these formulas and for a proof
+based on lattice TQFTs.
+
 %%%%%%%%%%%%%%%%%%%%%%%%
 \section{Path integral interpretation of DW theory}\label{s:DW-path-integral}
 One can rewrite our definition of DW theory so that it looks similar to the
-original description of QFT in terms of path integrals. Namely, let $BG$
-be the classifying space of the group $G$; this is a topological space which
-is obtained by taking a contractible space $EG$ on which $G$ acts freely and
-then defining $BG=EG/G$. (Explicit constructions of $EG$ and $BG$ are
-well known; note, however, that for a nontrivial finite group $G$, the space
-$BG$ is necessarily infinite-dimensional.)
+original description of QFT in terms of path integrals. Namely, let $BG$ be the
+classifying space of the group $G$; this is a topological space which is
+obtained by taking a contractible space $EG$ on which $G$ acts freely and then
+defining $BG=EG/G$. (Explicit constructions of $EG$ and $BG$ are well known;
+note, however, that for a non-trivial finite group $G$, the space $BG$ is
+necessarily infinite-dimensional.)
 
 We have the universal $G$-bundle $EG\to BG$; thus, any continuous map
 $\ga\colon M\to BG$ gives rise to the pullback bundle
@@ -436,5 +485,10 @@ $$
 $$
 Thus, the ``twist'' $\om$ can also be thought of as an element
 in $H^{n+1}(BG,\Z)$.
+
+Note that above, we only defined $Z_G^{\om}(M)$ for a closed manifold $M$; to
+define a full TQFT, we need to fix not only the cohomology class $\om$ but also
+an actual cocycle representing that class. Details can be found in
+\ocite{freed-quinn}.
 
 \clearpage

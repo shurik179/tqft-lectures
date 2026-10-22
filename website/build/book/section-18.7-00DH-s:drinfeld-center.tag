@@ -46,7 +46,7 @@ Morphisms:
 </p>
 <p>
 <article class="env-example" id="00DK">
-  <p><a class="environment-identifier" href="/tag/00DK">Example <span data-tag="00DK">18.7.1</span>.</a> Let $\mathbf{Vec}_ G$ be the category of $G$-graded vector spaces. Then an object of $\mathcal{Z}(\mathbf{Vec}_ G)$ is a $G$-graded vector space together with a collection of isomorphisms $V_{gh}\simeq V_{hg}$ for any $g$. Equivalently, it is a $G$-graded vector space together with an action of $G$ such that </p>
+  <p><a class="environment-identifier" href="/tag/00DK">Example <span data-tag="00DK">18.7.1</span>.</a> Let $\mathbf{Vec}_ G$ be the category of $G$-graded vector spaces. Then an object of $\mathcal{Z}(\mathbf{Vec}_ G)$ is a $G$-graded vector space together with a collection of isomorphisms $V_{gh}\simeq V_{hg}$ for any $g,h\in G$. Equivalently, it is a $G$-graded vector space together with an action of $G$ such that </p>
   <div class="equation">
   \[  gV_ h\subset V_{ghg^{-1}}.  \]
 </div>
@@ -68,7 +68,7 @@ If $\mathcal{C}$ is a pivotal (respectively, spherical) category, then $\mathcal
 </p>
 </li>
 </ol></p>
-</article> The proof is mostly straightforward; details can be fond in <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.13</span>]</span>. 
+</article> The proof is mostly straightforward; details can be found in <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.13</span>]</span>. 
 </p>
 <p>
 <article class="env-lemma" id="00DM">
@@ -87,7 +87,7 @@ If $\mathcal{C}$ is a pivotal (respectively, spherical) category, then $\mathcal
 <article class="env-proof">
     <p>
       <strong>Proof.</strong>
-      Indeed, by Lemma&#160;<a href="/tag/00DL" data-tag="00DL">18.7.1</a>, $\mathcal{Z}(\mathcal{C})$ is a rigid monoidal $\mathbf{k}$-linear category, and the unit object of $\mathcal{Z}(\mathcal{C})=\mathbf{1}$ is simple. Thus, it only remains to show that $\mathcal{Z}(\mathcal{C})$ is finite and semisimple. This immediately follows from Lemma&#160;<a href="/tag/00DM" data-tag="00DM">18.7.2</a> together with Theorem&#160;<a href="/tag/00B7" data-tag="00B7">16.4.2</a> 
+      Indeed, by Lemma&#160;<a href="/tag/00DL" data-tag="00DL">18.7.1</a>, $\mathcal{Z}(\mathcal{C})$ is a rigid monoidal $\mathbf{k}$-linear category, and the unit object of $\mathcal{Z}(\mathcal{C})=\mathbf{1}$ is simple. Thus, it only remains to show that $\mathcal{Z}(\mathcal{C})$ is finite and semisimple. This immediately follows from Lemma&#160;<a href="/tag/00DM" data-tag="00DM">18.7.2</a> together with Theorem&#160;<a href="/tag/00B7" data-tag="00B7">16.4.2</a>. 
       <span class="qed">$\square$</span>
     </p>
 </article>
@@ -125,8 +125,8 @@ Since every object of $\mathcal{Z}(\mathcal{C})$ is also an object of $\mathcal{
 <p>
 <article class="env-exercise" id="00DT">
   <p><a class="environment-identifier" href="/tag/00DT">Exercise <span data-tag="00DT">18.7.2</span>.</a> Let $\mathcal{C}$ be a spherical fusion category and let $(Z,\gamma )$, $(Z', \gamma ')$ be two objects of $\mathcal{Z}(\mathcal{C})$. Define a map $P\colon \operatorname{Hom}_\mathcal{C}(Z,Z')\to \operatorname{Hom}_\mathcal{C}(Z,Z')$ (note that at the moment we are not requiring any compatibility with half-braidings $\gamma , \gamma '$) by the graph below: </p>
-  <div class="equation" >
-    <span class="equation-label">18.7.2</span>
+  <div class="equation" id="00K2">
+    <span class="equation-label"><a href="/tag/00K2" data-tag="00K2">18.7.2</a></span>
     <div class="centered"><img class="includegraphics" src="/static/figures/c18-eqfig06.svg"></div>
 </div>
   <p> Use Lemma&#160;<a href="/tag/00DA" data-tag="00DA">18.5.4</a> to prove that then $P$ is a projector onto $\operatorname{Hom}_{\mathcal{Z}(\mathcal{C})}(Z,Z')\subset \operatorname{Hom}_\mathcal{C}(Z,Z')$. </p>
@@ -138,9 +138,9 @@ Finally, note that for algebras, we had a natural embedding $z(A)\subset A$ and 
 <p>
 Similar constructions exist for categories. Namely, we have the obvious forgetful functor 
 </p>
-<div class="equation" >
-    <span class="equation-label">18.7.3</span>
-    <div>\begin{equation}  \begin{aligned}  F\colon \mathcal{Z}(\mathcal{C})& \to \mathcal{C}\\  (Z,\gamma )& \mapsto Z. \end{aligned} \end{equation}</div>
+<div class="equation" id="00K3">
+    <span class="equation-label"><a href="/tag/00K3" data-tag="00K3">18.7.3</a></span>
+    <div>\begin{equation} \label{e:forgetful} \begin{aligned}  F\colon \mathcal{Z}(\mathcal{C})& \to \mathcal{C}\\  (Z,\gamma )& \mapsto Z. \end{aligned} \end{equation}</div>
 </div>
 <p>
 <article class="env-theorem" id="00DU">

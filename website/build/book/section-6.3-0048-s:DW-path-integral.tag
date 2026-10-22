@@ -1,6 +1,6 @@
 <h2 id="s:DW-path-integral" class="tex-section"><span data-tag="0048">6.3</span> Path integral interpretation of DW theory</h2>
 <p>
- One can rewrite our definition of DW theory so that it looks similar to the original description of QFT in terms of path integrals. Namely, let $BG$ be the classifying space of the group $G$; this is a topological space which is obtained by taking a contractible space $EG$ on which $G$ acts freely and then defining $BG=EG/G$. (Explicit constructions of $EG$ and $BG$ are well known; note, however, that for a nontrivial finite group $G$, the space $BG$ is necessarily infinite-dimensional.) 
+ One can rewrite our definition of DW theory so that it looks similar to the original description of QFT in terms of path integrals. Namely, let $BG$ be the classifying space of the group $G$; this is a topological space which is obtained by taking a contractible space $EG$ on which $G$ acts freely and then defining $BG=EG/G$. (Explicit constructions of $EG$ and $BG$ are well known; note, however, that for a non-trivial finite group $G$, the space $BG$ is necessarily infinite-dimensional.) 
 </p>
 <p>
 We have the universal $G$-bundle $EG\to BG$; thus, any continuous map $\gamma \colon M\to BG$ gives rise to the pullback bundle $P_\gamma = \gamma ^*(EG)$ over $M$. It is well known that any $G$-bundle can be obtained in this way; more precisely, we have a bijection 
@@ -38,6 +38,9 @@ Note that the short exact sequence of abelian groups $0\to \mathbb {Z}\to \mathb
 </div>
 <p>
  Thus, the “twist” $\omega $ can also be thought of as an element in $H^{n+1}(BG,\mathbb {Z})$. 
+</p>
+<p>
+Note that above, we only defined $Z_ G^{\omega }(M)$ for a closed manifold $M$; to define a full TQFT, we need to fix not only the cohomology class $\omega $ but also an actual cocycle representing that class. Details can be found in <span class="cite">[<a href="/bibliography/freed-quinn">FQ1993</a>]</span>. 
 </p>
 <p>
 <br /> 

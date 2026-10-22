@@ -9,7 +9,7 @@ Recall that we denote by $B^ k=[0,1]^ k$ the $k$-ball with the canonical PL stru
 <article class="env-definition" id="0087">
   <p><a class="environment-identifier" href="/tag/0087">Definition <span data-tag="0087">11.3.1</span>.</a> A <em>generalized $k$-cell</em> in $\mathbb {R}^ N$ is a subset $C\subset \mathbb {R}^ N$ together with a decomposition $C=\odot {C}\sqcup \overset {\text{\bf \Large .}}{C}$ such that $\odot {C}=\varphi (\operatorname{Int}B^ k)$, $\overset {\text{\bf \Large .}}{C}=\varphi (\partial B^ k)$ (and thus $C=\varphi (B^ k)$) for some PL map $\varphi \colon B^ k\to \mathbb {R}^ N$ which is injective on the interior of $B^ k$. </p>
   <p>In such a situation, the map $\varphi $ is called a <em>characteristic map</em>. </p>
-</article> It is easy to show that in fact $\varphi $ is determined by $C$ together with the decomposition $C=\odot {C}\sqcup \overset {\text{\bf \Large .}}{C}$, uniquely up to an automorphism of $B^ k$. 
+</article> It is easy to show that in fact $\varphi $ is determined by $C$ together with the decomposition $C=\odot {C}\sqcup \overset {\text{\bf \Large .}}{C}$, uniquely up to an automorphism of $B^ k$ (see <span class="cite">[<a href="/bibliography/PLCW">Kir2012</a>, <span class="postnote">Theorem 3.4</span>]</span>). 
 </p>
 <p>
 <article class="env-definition" id="0088">
@@ -85,12 +85,12 @@ Three more examples of PLCW decompositions are shown in Figure&#160;<a href="/ta
 For PLCW decompositions, we have an analog of Pachner moves. Informally, these operations consist of erasing a $(k-1)$-disk separating two different $k$-cells. More formally, they are defined as follows. 
 </p>
 <p>
-Let $M$ be an $n$-dimensional PL manifold together with a PLCW decomposition $K$, and let $A=\varphi (B^ k)$ be a $k$-cell in $K$. Let $L=\varphi ^*(K)$ be the induced PLCW decomposition of the boundary $\partial B^ k=S^{k-1}$. Let $H=\{ x_ k=0\} $ be a hyperplane in $\mathbb {R}^ k$; it cuts $B^ k$ into two half-balls, $B_{\pm }^ k$, separated by the disk $B_0^ k\simeq B^{k-1}$. Let $E=S^{k-1}\cap H$ be the equator of $S^{k-1}$. Assume that $E$ is a union of cells of $L$. Then we can construct a subdivision of $K$ by replacing cell $A=\varphi (B^ k)$ by two $k$-cells $A_\pm =\varphi (B_\pm ^ k)$ and a $(k-1)$-cell $A_0=\varphi (B_0^ k)$; in other words, we “cut” the $k$-ball $B^ k$ into two parts by a $(k-1)$-dimensional disk. We will call such subdivisions <em>elementary</em>. 
+Let $M$ be an $n$-dimensional PL manifold together with a PLCW decomposition $K$, and let $A=\varphi (B^ k)$ be a $k$-cell in $K$. Let $L=\varphi ^*(K)$ be the induced PLCW decomposition of the boundary $\partial B^ k=S^{k-1}$. Let $H=\{ x_ k=1/2\} $ be a hyperplane in $\mathbb {R}^ k$; it cuts $B^ k$ into two half-balls, $B_{\pm }^ k$, separated by the disk $B_0^ k\simeq B^{k-1}$. Let $E=S^{k-1}\cap H$ be the equator of $S^{k-1}$. Assume that $E$ is a union of cells of $L$. Then we can construct a subdivision of $K$ by replacing cell $A=\varphi (B^ k)$ by two $k$-cells $A_\pm =\varphi (B_\pm ^ k)$ and a $(k-1)$-cell $A_0=\varphi (B_0^ k)$; in other words, we “cut” the $k$-ball $B^ k$ into two parts by a $(k-1)$-dimensional disk. We will call such subdivisions <em>elementary</em>. 
 </p>
 <p>
 <article class="env-theorem" id="008C">
   <p><a class="environment-identifier" href="/tag/008C">Theorem <span data-tag="008C">11.3.1</span>.</a> Any two PLCW decompositions of a PL $n$-manifold $M$ can be obtained from each other by a sequence of elementary subdivisions and their inverses. </p>
-</article> A proof of this fact can be found in <span class="cite">[<a href="/bibliography/PLCW">Kir2012</a>]</span>. 
+</article> A proof of this fact can be found in <span class="cite">[<a href="/bibliography/PLCW">Kir2012</a>, <span class="postnote">Theorem 8.1</span>]</span>. 
 </p>
 <p>
 For $n=2$, there are two kinds of such subdivisions: 
@@ -108,14 +108,14 @@ Subdividing a 2-cell, i.e., cutting a polygon into two by a diagonal.
  Note that the word “diagonal” includes an arc connecting two adjacent vertices (but does not include a loop around a vertex). These two kinds of moves are shown in Figure&#160;<a href="/tag/008D" data-tag="008D">11.3.2</a>. 
 </p>
 <figure class="figure">
-  <div class="centered"><img class="includegraphics" src="/static/figures/c11-fig04.svg" /> <figcaption class="figcaption">Figure 11.3.2. Elementary moves for $n=2$</figcaption> </div>
+  <div class="centered"><img class="includegraphics" src="/static/figures/c11-fig04.svg" /> <figcaption class="figcaption">Figure 11.3.2. Elementary moves for $n=2$.</figcaption> </div>
 
 </figure>
 <p>
 A sequence of such elementary moves relating two PLCW decompositions of a disk is shown in Figure&#160;<a href="/tag/008E" data-tag="008E">11.3.3</a>. 
 </p>
 <figure class="figure">
-  <div class="centered"><img class="includegraphics" src="/static/figures/c11-fig05.svg" /> <figcaption class="figcaption">Figure 11.3.3. A sequence of elementary subdivisions of a disk</figcaption>  </div>
+  <div class="centered"><img class="includegraphics" src="/static/figures/c11-fig05.svg" /> <figcaption class="figcaption">Figure 11.3.3. A sequence of elementary subdivisions of a disk.</figcaption>  </div>
 
 </figure>
 <p>

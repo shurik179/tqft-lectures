@@ -21,9 +21,9 @@ Appropriate composition laws and identity morphisms for 1- and 2-morphisms.
 </p>
 <p>
 <article class="env-example" id="004C">
-  <p><a class="environment-identifier" href="/tag/004C">Example <span data-tag="004C">7.1.1</span>.</a> The 2-category $\mathbf{Cat}$ of all (small) categories. Objects of this category are categories, 1-morphisms are functors, and 2-morphisms are functorial morphisms. </p>
+  <p><a class="environment-identifier" href="/tag/004C">Example <span data-tag="004C">7.1.1</span>.</a> The 2-category $\mathbf{Cat}$ of all (small) categories. Objects of this 2-category are categories, 1-morphisms are functors, and 2-morphisms are functorial morphisms. </p>
 </article> <article class="env-example" id="004D">
-  <p><a class="environment-identifier" href="/tag/004D">Example <span data-tag="004D">7.1.2</span>.</a> The 2-category $\mathbf{Alg}$ of algebras and bimodules. Objects of this category are unital associative algebras (not necessarily finite-dimensional) over a fixed ground field $\mathbf{k}$, 1-morphisms $M\colon A\to B$ are $B$-$A$-bimodules, and 2-morphisms are morphisms of bimodules. Composition of 1-morphisms is given by tensor product over the algebra: </p>
+  <p><a class="environment-identifier" href="/tag/004D">Example <span data-tag="004D">7.1.2</span>.</a> The 2-category $\mathbf{Alg}$ of algebras and bimodules. Objects of this 2-category are unital associative algebras (not necessarily finite-dimensional) over a fixed ground field $\mathbf{k}$, 1-morphisms $M\colon A\to B$ are $B$-$A$-bimodules, and 2-morphisms are morphisms of bimodules. Composition of 1-morphisms is given by tensor product over the algebra: </p>
   <div class="equation">
   \[  ({}_ CM_ B, {}_ BN_ A)\mapsto {}_ C M\otimes _ B N_ A  \]
 </div>
@@ -58,22 +58,26 @@ Objects are represented by regions in the plane, 1-morphisms by lines separating
 </li>
 </ol>
 <p>
-Following <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>, <span class="postnote">Appendix A.4</span>]</span>, we will call diagrams of the first kind <em>pasting diagrams</em> and diagrams of the second kind <em>string diagrams</em>. In both cases, we will accept the convention that 1-morphisms go “from left to right”, and 2-morphisms go “from top to bottom”. The figure below (borrowed with modifications from <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>]</span>) shows a comparison of these two types of graphical presentation. 
+Following <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>, <span class="postnote">Appendix A.4</span>]</span>, we will call diagrams of the first kind <em>pasting diagrams</em> and diagrams of the second kind <em>string diagrams</em>. In both cases, we adopt the convention that 1-morphisms go “from right to left”, and 2-morphisms go “from top to bottom”. It may seem strange — normally when one writes maps, the arrows go from left to right — but it does make many constructions (most importantly, composition of 1-morphisms) look more natural. 
+</p>
+<p>
+The figure below (borrowed with modifications from <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>]</span>) shows a comparison of these two types of graphical presentation. 
 </p>
 <figure class="figure">
   <p>
  <img class="includegraphics" src="/static/figures/c7-fig02.svg" /> 
 </p>
-<figcaption class="figcaption">Figure 7.1.1. Pasting Diagrams vs String Diagrams</figcaption>
+<figcaption class="figcaption">Figure 7.1.1. Pasting diagrams vs. string diagrams.</figcaption>
 
 </figure>
 <p>
-To turn Definition&#160;<a href="/tag/004B" data-tag="004B">7.1.1</a> into a rigorous definition, we need to define compositions for 1-morphisms and 2-morphisms and state appropriate associativity and unit laws. There are a couple of subtle points; for example, for 2-morphisms we need not only composition of 2-morphisms shown below (vertical composition) 
+To turn Definition&#160;<a href="/tag/004B" data-tag="004B">7.1.1</a> into a rigorous definition, we need to define compositions for 1-morphisms and 2-morphisms and state appropriate associativity and unit laws. There are a couple of subtle points; for example, for 2-morphisms we need not only the obvious composition of 2-morphisms (vertical composition) 
 </p>
 <figure class="figure">
   <p>
  <img class="includegraphics" src="/static/figures/c7-fig03.svg" /> 
 </p>
+<figcaption class="figcaption">Figure 7.1.2. Vertical composition of 2-morphisms.</figcaption>
 
 </figure>
 <p>
@@ -83,10 +87,11 @@ but also “horizontal composition”, which we denote by $\beta $$$○$$α$$ to
   <p>
  <img class="includegraphics" src="/static/figures/c7-fig04.svg" /> 
 </p>
+<figcaption class="figcaption">Figure 7.1.3. Horizontal composition of 2-morphisms.</figcaption>
 
 </figure>
 <p>
-We can save some effort if we start by saying that for given objects $X,Y$, all 1-morphisms between them, together with 2-morphisms between those, form a category. That takes care of (vertical) composition of 2-morphisms, identity 2-morphism, etc. 
+We can save some effort if we start by saying that for given objects $X,Y$, all 1-morphisms between them, together with 2-morphisms between those, form a category. That takes care of (vertical) composition of 2-morphisms, identity 2-morphisms, etc. 
 </p>
 <p>
 <article class="env-definition" id="004F">
@@ -133,7 +138,7 @@ The exact meaning of “horizontal composition is associative” is as follows. 
 </p>
 
 </figure></p>
-  <p> This is known as the “exchange condition”; it is a special case of the so-called <em>pasting theorem</em>; broadly speaking, this theorem claims that given a composable pasting diagram, the result of composition does not depend on the order in which we are doing the compositions. Formulating it precisely is somewhat technical; see <span class="cite">[<a href="/bibliography/power-pasting">Pow1990</a>]</span>. </p>
+  <p> This is known as the “exchange condition”; it is a special case of the so-called <em>pasting theorem</em>; broadly speaking, this theorem claims that given a composable pasting diagram, the result of composition does not depend on the order in which we do the compositions. Formulating it precisely is somewhat technical; see <span class="cite">[<a href="/bibliography/power-pasting">Pow1990</a>]</span>. </p>
 </article> <article class="env-lemma" id="004H">
   <p><a class="environment-identifier" href="/tag/004H">Lemma <span data-tag="004H">7.1.2</span>.</a> Let $X$ be an object in a strict 2-category $\mathcal{C}$. Consider the monoid of 2-morphisms $\operatorname{Hom}(1_ X, 1_ X)$. Then horizontal and vertical compositions coincide, and the resulting composition is commutative. </p>
 </article> This is known as the <em>Eckmann–Hilton argument</em>; see <span class="cite">[<a href="/bibliography/leinster">Lei2004</a>, <span class="postnote">Lemma 1.2.4</span>]</span>. It can be viewed as a categorical analog of the well-known topological fact: for $k&gt;1$, homotopy groups $\pi _ k(X)$ are commutative. 

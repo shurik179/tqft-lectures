@@ -76,26 +76,26 @@ the graphs used to represent common algebraic operations.
 %  \begin{tikzpicture}
 %    % bilinear form
 %    \node (E1) at (-0.5, 0.5) {};
-%    \draw (E1) -- +(0,-0.5)  arc (180:360:0.5cm) --+(0,0.5);
+%    \draw[object] (E1) -- +(0,-0.5)  arc (180:360:0.5cm) --+(0,0.5);
 %    \node at (1,0) {$=$};
 %    \node[dotnode] (E2) at (1.5,0){};
-%    \draw (E2)--+(-0.3,0.7);
-%    \draw (E2)--+(0.3,0.7);
-%    \draw (E2)--+(0,-0.5) node[dotnode]{};
+%    \draw[object] (E2)--+(-0.3,0.7);
+%    \draw[object] (E2)--+(0.3,0.7);
+%    \draw[object] (E2)--+(0,-0.5) node[dotnode]{};
 %    \node[scale=0.8] at (0.5,-1) {$(\, , \,)\colon A\otimes A\to \kk$};
 %    % e
 %    \node (F1) at (3,-0.5) {};
-%    \draw (F1) -- +(0,0.5)  arc (180:0:0.5cm) --+(0,-0.5);
+%    \draw[object] (F1) -- +(0,0.5)  arc (180:0:0.5cm) --+(0,-0.5);
 %    \node at (4.5,0) {$=$};
 %    \node[dotnode] (F2) at (5,0){};
-%    \draw (F2)--+(0,0.5) node[dotnode]{};
-%    \draw (F2)--+(-0.3,-0.7);
-%    \draw (F2)--+(0.3,-0.7);
+%    \draw[object] (F2)--+(0,0.5) node[dotnode]{};
+%    \draw[object] (F2)--+(-0.3,-0.7);
+%    \draw[object] (F2)--+(0.3,-0.7);
 %    \node[scale=0.8] at (4, -1) {$e=\De(1)\in A\otimes A$};
 %    % casimir
 %    \node[dotnode] (om) at (7,0) {};
-%    \draw (om) arc(-90:270:0.4cm);
-%    \draw (om)--+(0,-0.7);
+%    \draw[object] (om) arc(-90:270:0.4cm);
+%    \draw[object] (om)--+(0,-0.7);
 %    \node[scale=0.8] at (7, -1) {$E=m(e)\in A$};
 %  \end{tikzpicture}
 
@@ -370,25 +370,23 @@ where $T=\Si_1$ is the two-dimensional torus.
   In particular, the dual of an $A$-bimodule is again an $A$-bimodule.
 
   Let $A$ be a symmetric Frobenius algebra.
-  \begin{enumerate}
-    \item
-      Show that the map $A\to A^*\colon a\mapsto (a, -)$ is a morphism of
-      $A$-bimodules.
-    \item
-      More generally, let $M$ be a finite-dimensional left $A$-module. Let
-      $M^\vee =\Hom_A(M, A)$; it has a natural structure of a right
-      $A$-module. Show that then the map below is an isomorphism of right
-      $A$-modules: %FIXME
-      \begin{align*}
-        M^\vee &\to M^*\\
-        f&\mapsto \eps(f(-)),
-      \end{align*}
-      and the inverse is given by
-      \begin{align*}
-        M^* &\to M^\vee\\
-        \la&\mapsto \sum \la(x_im)x^i,
-      \end{align*}
-      where $x_i, x^i$ are as in \eqref{e:e1}.
-  \end{enumerate}
+      Show that $a\mapsto (a, -)$ defines an isomorphism of $A$-bimodules
+      $A\to A^*$.
+
 \end{exercise}
+\begin{exercise}\label{ec:bimodule-central}
+  Let $A$, $B$ be associative algebras over $\kk$. Let $M$ be a
+  finite-dimensional $A$-$B$-bimodule, and let $M^*$ be the dual vector space;
+  by the previous exercise, $M^*$ is then a $B$-$A$-bimodule.
+  Let $m_i$, $m^i$ be dual bases in $M$, $M^*$. Prove that the element
+  $$
+    C=\sum m_i\otimes m^i \in M\otimes M^*
+  $$
+  is bicentral: for any $a\in A$, $b\in B$, we have
+  \begin{align*}
+    &\sum (am_i)\otimes m^i= \sum m_i \otimes (m^ia),\\
+    &\sum m_ib\otimes m^i = \sum m_i\otimes bm^i.
+  \end{align*}
+\end{exercise}
+
 \clearpage

@@ -1,0 +1,15 @@
+<article class="env-proof">
+    <p>
+      <strong>Sketch of proof.</strong>
+       We will sketch the proof of the gluing axiom; all other parts are straightforward and are left to the reader. Denote by $\operatorname{Bun}_ G(M;P_0)$ the groupoid whose objects are pairs $(P,\varphi )$ as in the theorem, and whose morphisms $(P,\varphi )\to (P',\varphi ')$ are isomorphisms $f\colon P\to P'$ such that $f|_{N_0}\circ \varphi =\varphi '$. By Definition&#160;<a href="/tag/003Y" data-tag="003Y">6.2.1</a>, the coefficient of $[P_1]$ in $Z_ G(M)([P_0])$ is the cardinality $|\operatorname{Bun}_ G(M;P_0)_{P_1}|$ of the full subgroupoid of pairs with $P|_{N_1}\simeq P_1$. 
+    <p>
+      Now let $N_1\Rightarrow N_2$ be another cobordism, and let $M''=M\cup _{N_1}M'$. Gluing bundles along $N_1$ shows that $\operatorname{Bun}_ G(M'';P_0)$ is equivalent to the groupoid of quadruples $(P,\varphi ,P',\alpha )$, where $(P,\varphi )\in \operatorname{Bun}_ G(M;P_0)$ and $(P',\alpha )\in \operatorname{Bun}_ G(M';P|_{N_1})$. The group $\operatorname{Aut}(P,\varphi )$ acts on $\operatorname{Bun}_ G(M';P|_{N_1})$ by changing $\alpha $, and a slight generalization of Example&#160;<a href="/tag/003Z" data-tag="003Z">6.2.2</a> (to an action of a finite group on a groupoid) gives 
+    <p>
+      <div class="equation">
+  \[  \begin{aligned}  |\operatorname{Bun}_ G(M'';P_0)_{P_2}| & =\sum _{[(P,\varphi )]}\frac{|\operatorname{Bun}_ G(M';P|_{N_1})_{P_2}|}{|\operatorname{Aut}(P,\varphi )|}\\ & =\sum _{[P_1]}|\operatorname{Bun}_ G(M;P_0)_{P_1}|\cdot |\operatorname{Bun}_ G(M';P_1)_{P_2}|. \end{aligned}  \]
+</div>
+    <p>
+       The left-hand side is the coefficient of $[P_2]$ in $Z_ G(M'')([P_0])$, and the right-hand side is the coefficient of $[P_2]$ in $Z_ G(M')(Z_ G(M)([P_0]))$. 
+      <span class="qed">$\square$</span>
+    </p>
+</article>

@@ -1,11 +1,12 @@
 \documentclass[border=3pt]{standalone}
 \input{figpre.tex}
 \begin{document}
-\begin{tikzcd}[column sep=5mm, row sep=2mm]
-    & M_1\arrow[dd, "f"]\\
-    \ov{N_0}\sqcup N_1
-    \arrow[ur]
-    \arrow[dr]\\
-    & M_2
-  \end{tikzcd}
+\begin{tikzpicture}[vcenter]
+    \node (n) at (0,0) {$\ov{N_0}\sqcup N_1$};
+    \node (m1) at (1.7,0.8) {$M_1$};
+    \node (m2) at (1.7,-0.8) {$M_2$};
+    \draw[->] (n) -- (m1);
+    \draw[->] (n) -- (m2);
+    \draw[->] (m1) -- node[right, scale=0.7] {$f$} (m2);
+  \end{tikzpicture}
 \end{document}

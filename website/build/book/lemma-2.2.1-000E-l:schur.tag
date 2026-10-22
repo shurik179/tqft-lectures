@@ -5,7 +5,7 @@
 If $X,Y\in \mathcal{A}$ are simple objects, then any morphism $f\colon X\to Y$ is either zero or invertible. 
 </p>
 </li><li><p>
-If $\mathbf{k}$ is algebraically closed, then for any non-zero simple $X\in \mathcal{A}$, $\operatorname{Hom}_\mathcal{A}(X,X)=\mathbf{k}$. 
+If $\mathbf{k}$ is algebraically closed, then for any non-zero simple $X\in \mathcal{A}$ we have $\operatorname{Hom}_\mathcal{A}(X,X)=\mathbf{k}$. 
 </p>
 </li>
 </ol></p>

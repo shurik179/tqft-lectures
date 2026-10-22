@@ -1,9 +1,9 @@
 <h2 id="s:ssfrob" class="tex-section"><span data-tag="006F">9.3</span> Separable symmetric Frobenius algebras</h2>
 <p>
- The results of the previous section show that fully dualizable objects in $\mathbf{Alg}$ are separable algebras. However, for future use, let us also consider this question: what are fully dualizable algebras for which the evaluation $\operatorname{ev}_ A$ and coevaluation $\operatorname{coev}_ A$ are adjoints of each other? 
+ The results of the previous section show that fully dualizable objects in $\mathbf{Alg}$ are separable algebras. However, for future use, let us also consider this question: what are fully dualizable algebras for which the evaluation $\mathrm{ev}_ A$ and coevaluation $\mathrm{coev}_ A$ (or, more precisely, $\mathrm{ev}$ and $\widetilde{\mathrm{coev}}= c \circ \mathrm{coev}$, where $c$ is the commutativity isomorphism) are adjoints of each other? 
 </p>
 <p>
-One way to answer that is to use the notion of Serre functor, introduced in Section&#160;<a href="/tag/005P" data-tag="005P">8.3</a>. By the results of that section, if $\operatorname{ev}$ has left and right duals $\operatorname{ev}^ L$, $\operatorname{ev}^ R$, then they coincide with the coevaluation $\operatorname{coev}$ twisted by the Serre automorphism or its inverse. Thus, to construct adjunctions $\operatorname{ev}\dashv \operatorname{coev}$, $\operatorname{coev}\dashv \operatorname{ev}$ we need to construct an isomorphism $S_ A\simeq 1_ A$. Since by Exercise&#160;<a href="/tag/006E" data-tag="006E">9.2.2</a> the Serre automorphism for an algebra $A$ is given by $A^*$ considered as an $A$-bimodule, we see that trivialization of the Serre automorphism is the same as a choice of an isomorphism of $A$-bimodules $A\simeq A^*$. 
+One way to answer that is to use the notion of Serre automorphism, introduced in Section&#160;<a href="/tag/005P" data-tag="005P">8.3</a>. By the results of that section, if $\mathrm{ev}$ has left and right adjoints $\mathrm{ev}^ L$, $\mathrm{ev}^ R$, then they coincide with the coevaluation $\widetilde{\mathrm{coev}}$ twisted by the Serre automorphism or its inverse. Thus, to construct adjunctions $\mathrm{ev}\dashv \widetilde{\mathrm{coev}}$, $\widetilde{\mathrm{coev}}\dashv \mathrm{ev}$ we need to construct an isomorphism $S_ A\simeq 1_ A$. Since by Exercise&#160;<a href="/tag/006E" data-tag="006E">9.2.2</a> the Serre automorphism for an algebra $A$ is given by $A^*$ considered as an $A$-bimodule, we see that trivialization of the Serre automorphism is the same as a choice of an isomorphism of $A$-bimodules $A\simeq A^*$. 
 </p>
 <p>
 It turns out that the answer is related to Frobenius algebras. Recall that a symmetric Frobenius algebra is a finite-dimensional algebra $A$ together with a linear map $\varepsilon \colon A\to \mathbf{k}$ such that the pairing 
@@ -20,27 +20,27 @@ It turns out that the answer is related to Frobenius algebras. Recall that a sym
 </article> 
 </p>
 <p>
-However, it is useful to also give a more direct construction, relating adjunctions $\operatorname{ev}\dashv \operatorname{coev}$, $\operatorname{coev}\dashv \operatorname{ev}$ defined by (<a href="/tag/0064" data-tag="0064">9.1.1</a>) with the Frobenius algebra structure. 
+However, it is useful to also give a more direct construction, relating adjunctions $\mathrm{ev}\dashv \widetilde{\mathrm{coev}}$, $\widetilde{\mathrm{coev}}\dashv \mathrm{ev}$ defined by (<a href="/tag/0064" data-tag="0064">9.1.1</a>) with the Frobenius algebra structure. 
 </p>
 <p>
 <article class="env-theorem" id="006H">
-  <p><a class="environment-identifier" href="/tag/006H">Theorem <span data-tag="006H">9.3.1</span>.</a> Let $A$ be an algebra considered as an object in $\mathbf{Alg}$. Then defining adjunction data for $\operatorname{ev}_ A\dashv \operatorname{coev}_ A$ is equivalent to defining on $A$ a structure of a symmetric Frobenius algebra. </p>
+  <p><a class="environment-identifier" href="/tag/006H">Theorem <span data-tag="006H">9.3.1</span>.</a> Let $A$ be an algebra considered as an object in $\mathbf{Alg}$. Then defining adjunction data for $\mathrm{ev}_ A\dashv \widetilde{\mathrm{coev}}_ A$ is equivalent to defining on $A$ a structure of a symmetric Frobenius algebra. </p>
 </article> In particular, this theorem shows that such an adjunction is only possible if $A$ is finite-dimensional. 
 </p>
 <article class="env-proof">
     <p>
       <strong>Proof.</strong>
-      By definition, adjunction data consists of the unit and the counit of adjunction, i.e., 2-morphisms $\varepsilon \colon \operatorname{ev}_ A\circ \operatorname{coev}_ A \to 1_\mathbf{k}$, $\eta \colon 1_{A\otimes A^{\mathrm{op}}}\to \operatorname{coev}_ A\circ \operatorname{ev}_ A$, where $\operatorname{ev}_ A\colon A\otimes A^{\mathrm{op}}\to \mathbf{k}$, $\operatorname{coev}_ A \colon \mathbf{k}\to A\otimes A^{\mathrm{op}}$ are evaluation and coevaluation 1-morphisms. 
+      By definition, adjunction data consists of the unit and the counit of adjunction, i.e., 2-morphisms $\varepsilon \colon \mathrm{ev}_ A\circ \widetilde{\mathrm{coev}}_ A \to 1_\mathbf{k}$, $\eta \colon 1_{A\otimes A^{\mathrm{op}}}\to \widetilde{\mathrm{coev}}_ A\circ \mathrm{ev}_ A$, where $\mathrm{ev}_ A\colon A\otimes A^{\mathrm{op}}\to \mathbf{k}$, $\widetilde{\mathrm{coev}}_ A \colon \mathbf{k}\to A\otimes A^{\mathrm{op}}$ are evaluation and coevaluation 1-morphisms. 
     <p>
-      Recalling that $\operatorname{ev}_ A$ is given by $A$ considered as a right $A^ e$ module, and $\operatorname{coev}_ A$ is given by $A$ considered as a left $A^ e$ module, we see that composition of 1-morphisms $\operatorname{ev}_ A \circ \operatorname{coev}_ A$, considered as a $\mathbf{k}$-bimodule, in other words a vector space, is given by 
+      Recalling that $\mathrm{ev}_ A$ is given by $A$ considered as a right $A^ e$-module, and $\widetilde{\mathrm{coev}}_ A$ is given by $A$ considered as a left $A^ e$-module (recall that $A^ e=A\otimes A^{\mathrm{op}}$), we see that composition of 1-morphisms $\mathrm{ev}_ A \circ \widetilde{\mathrm{coev}}_ A$, considered as a $\mathbf{k}$-bimodule, in other words a vector space, is given by 
     <p>
       <div class="equation">
-  \[  \operatorname{ev}_ A \circ \operatorname{coev}_ A \simeq A\otimes _{A^ e} A\simeq A/[A,A]  \]
+  \[  \mathrm{ev}_ A \circ \widetilde{\mathrm{coev}}_ A \simeq A\otimes _{A^ e} A\simeq A/[A,A]  \]
 </div>
     <p>
-       where $[A,A]$ is the subspace in $A$ generated by $xy-yx, x,y\in A$. Note that $A/[A,A]$ is just a vector space; it has no natural algebra structure (unlike the situation with Lie algebras, where $L/[L,L]$ is a Lie algebra), since $[A,A]$ is not an ideal in $A$. 
+       where $[A,A]$ is the subspace in $A$ generated by $xy-yx, x,y\in A$. Note that $A/[A,A]$ is just a vector space; it has no natural algebra structure, since $[A,A]$ is not an ideal in $A$ (unlike the situation with Lie algebras, where $L/[L,L]$ is a Lie algebra). 
     <p>
-      Thus, we see that the counit of adjunction $\varepsilon \colon \operatorname{ev}_ A \circ \operatorname{coev}_ A\to 1_\mathbf{k}$ is a linear map 
+      Thus, we see that the counit of adjunction $\varepsilon \colon \mathrm{ev}_ A \circ \widetilde{\mathrm{coev}}_ A\to 1_\mathbf{k}$ is a linear map 
     <p>
       <div class="equation">
   \[  \varepsilon \colon A/[A,A]\to \mathbf{k} \]
@@ -78,15 +78,15 @@ However, it is useful to also give a more direct construction, relating adjuncti
 </article> 
 </p>
 <p>
-So far we have discussed adjunction $\operatorname{ev}\dashv \operatorname{coev}$. What about the other adjunction, $\operatorname{coev}\dashv \operatorname{ev}$? 
+So far we have discussed adjunction $\mathrm{ev}\dashv \widetilde{\mathrm{coev}}$. What about the other adjunction, $\widetilde{\mathrm{coev}}\dashv \mathrm{ev}$? 
 </p>
 <p>
-First, by Theorem&#160;<a href="/tag/0065" data-tag="0065">9.1.2</a>, in order for $\operatorname{coev}={}_{A^ e}A$ to have a right adjoint it is necessary that $A$ is projective over $A^ e$, that is, that $A$ is separable. It turns out that this is also sufficient — if we assume we already have adjunction $\operatorname{ev}\dashv \operatorname{coev}$. 
+First, by Theorem&#160;<a href="/tag/0065" data-tag="0065">9.1.2</a>, in order for $\widetilde{\mathrm{coev}}={}_{A^ e}A$ to have a right adjoint it is necessary that $A$ is projective over $A^ e$, that is, that $A$ is separable. It turns out that this is also sufficient — if we assume we already have adjunction $\mathrm{ev}\dashv \widetilde{\mathrm{coev}}$. 
 </p>
 <p>
 <article class="env-theorem" id="006L">
-  <p><a class="environment-identifier" href="/tag/006L">Theorem <span data-tag="006L">9.3.2</span>.</a> Let $A$ be an algebra together with adjunction data $\operatorname{ev}_ A\dashv \operatorname{coev}_ A$, $\operatorname{coev}_ A\dashv \operatorname{ev}_ A$. Then $A$ is separable and has a canonical structure of a symmetric Frobenius algebra, with the counit $\varepsilon \colon A/[A,A]\to \mathbf{k}$ given by the counit of adjunction $\operatorname{ev}\dashv \operatorname{coev}$. </p>
-  <p>Conversely, let $A$ be a separable symmetric Frobenius algebra. Then we can define adjunction data $\operatorname{ev}_ A\dashv \operatorname{coev}_ A$, $\operatorname{coev}_ A\dashv \operatorname{ev}_ A$. </p>
+  <p><a class="environment-identifier" href="/tag/006L">Theorem <span data-tag="006L">9.3.2</span>.</a> Let $A$ be an algebra together with adjunction data $\mathrm{ev}_ A\dashv \widetilde{\mathrm{coev}}_ A$, $\widetilde{\mathrm{coev}}_ A\dashv \mathrm{ev}_ A$. Then $A$ is separable and has a canonical structure of a symmetric Frobenius algebra, with the counit $\varepsilon \colon A/[A,A]\to \mathbf{k}$ given by the counit of adjunction $\mathrm{ev}\dashv \widetilde{\mathrm{coev}}$. </p>
+  <p>Conversely, let $A$ be a separable symmetric Frobenius algebra. Then we can define adjunction data $\mathrm{ev}_ A\dashv \widetilde{\mathrm{coev}}_ A$, $\widetilde{\mathrm{coev}}_ A\dashv \mathrm{ev}_ A$. </p>
 </article> 
 </p>
 <p>
@@ -94,7 +94,7 @@ To prove this theorem, we will need two preliminary results.
 </p>
 <p>
 <article class="env-theorem" id="006M">
-  <p><a class="environment-identifier" href="/tag/006M">Theorem <span data-tag="006M">9.3.3</span>.</a> For an algebra $A$, adjunction data for adjunction $\operatorname{coev}_ A\dashv \operatorname{ev}_ A$ is equivalent to an element $C\in A/[A,A]$ and a bicentral element </p>
+  <p><a class="environment-identifier" href="/tag/006M">Theorem <span data-tag="006M">9.3.3</span>.</a> For an algebra $A$, adjunction data for adjunction $\widetilde{\mathrm{coev}}_ A\dashv \mathrm{ev}_ A$ is equivalent to an element $C\in A/[A,A]$ and a bicentral element </p>
   <div class="equation">
   \[  \tilde e=\sum \tilde x_ i\otimes \tilde x^ i\in A\otimes A  \]
 </div>
@@ -102,7 +102,7 @@ To prove this theorem, we will need two preliminary results.
 </article> Note that bicentrality of $\tilde e$ implies that $\sum \tilde x_ i C \tilde x^ i$ only depends on the class of $C$ in $A/[A,A]$. 
 </p>
 <p>
-The proof of this theorem is similar to the proof of Theorem&#160;<a href="/tag/006H" data-tag="006H">9.3.1</a>; the element $C$ corresponds to the unit $\mathbf{k}\to \operatorname{ev}_ A \circ \operatorname{coev}_ A$, and $\tilde e$ corresponds to the counit $\operatorname{coev}_ A\circ \operatorname{ev}_ A \to 1_{A^ e}$. We leave the details to the reader. 
+The proof of this theorem is similar to the proof of Theorem&#160;<a href="/tag/006H" data-tag="006H">9.3.1</a>; the element $C$ corresponds to the unit $\mathbf{k}\to \mathrm{ev}_ A \circ \widetilde{\mathrm{coev}}_ A$, and $\tilde e$ corresponds to the counit $\widetilde{\mathrm{coev}}_ A\circ \mathrm{ev}_ A \to 1_{A^ e}$. We leave the details to the reader. 
 </p>
 <p>
 Before proving the next theorem, we need some notation. Let $A$ be a symmetric Frobenius algebra and let $x_ i, x^ i$ be dual bases with respect to the Frobenius pairing. Consider the map $f\colon A\to A$ given by $x\mapsto \sum x_ i xx^ i$. Then bicentrality of $e$ implies that for any $x$, $f(x)\in z(A)$, where $z(A)$ is the center of $A$. Similarly, it also shows that $f(xy)=f(yx)$, so we can consider $f$ as a map 
@@ -170,15 +170,15 @@ Now we can return to Theorem&#160;<a href="/tag/006L" data-tag="006L">9.3.2</a>.
 <article class="env-proof">
     <p>
       <strong>Proof of Theorem&#160;<a href="/tag/006L" data-tag="006L">9.3.2</a>.</strong>
-       One direction is easy. Assume that we have adjunctions $\operatorname{ev}_ A\dashv \operatorname{coev}_ A$, $\operatorname{coev}_ A\dashv \operatorname{ev}_ A$. By Theorem&#160;<a href="/tag/006H" data-tag="006H">9.3.1</a>, the first of these adjunctions defines on $A$ a structure of a symmetric Frobenius algebra. By Theorem&#160;<a href="/tag/006M" data-tag="006M">9.3.3</a>, the second adjunction gives an element $\sum \tilde x_ i \otimes C\tilde x^ i$ which is a separability idempotent (see Lemma&#160;<a href="/tag/0068" data-tag="0068">9.2.1</a>); thus, $A$ is separable. 
+       One direction is easy. Assume that we have adjunctions $\mathrm{ev}_ A\dashv \widetilde{\mathrm{coev}}_ A$, $\widetilde{\mathrm{coev}}_ A\dashv \mathrm{ev}_ A$. By Theorem&#160;<a href="/tag/006H" data-tag="006H">9.3.1</a>, the first of these adjunctions defines on $A$ a structure of a symmetric Frobenius algebra. By Theorem&#160;<a href="/tag/006M" data-tag="006M">9.3.3</a>, the second adjunction gives an element $\sum \tilde x_ i \otimes C\tilde x^ i$ which is a separability idempotent (see Lemma&#160;<a href="/tag/0068" data-tag="0068">9.2.1</a>); thus, $A$ is separable. 
     <p>
-      Conversely, let $A$ be a separable symmetric Frobenius algebra. By Theorem&#160;<a href="/tag/006H" data-tag="006H">9.3.1</a>, this gives rise to adjunction $\operatorname{ev}_ A\dashv \operatorname{coev}_ A$, so we only need to construct the second adjunction $\operatorname{coev}_ A\dashv \operatorname{ev}_ A$. To do it, let $C=[w^{-1}]\in A/[A,A]$, where $w$ is the Euler element (see Theorem&#160;<a href="/tag/006P" data-tag="006P">9.3.4</a>) and $\tilde e=e =\sum x_ i \otimes x^ i$; by Theorem&#160;<a href="/tag/006M" data-tag="006M">9.3.3</a> they define an adjunction $\operatorname{coev}_ A\dashv \operatorname{ev}_ A$. 
+      Conversely, let $A$ be a separable symmetric Frobenius algebra. By Theorem&#160;<a href="/tag/006H" data-tag="006H">9.3.1</a>, this gives rise to adjunction $\mathrm{ev}_ A\dashv \widetilde{\mathrm{coev}}_ A$, so we only need to construct the second adjunction $\widetilde{\mathrm{coev}}_ A\dashv \mathrm{ev}_ A$. To do it, let $C=[w^{-1}]\in A/[A,A]$, where $w$ is the Euler element (see Theorem&#160;<a href="/tag/006P" data-tag="006P">9.3.4</a>) and $\tilde e=e =\sum x_ i \otimes x^ i$; by Theorem&#160;<a href="/tag/006M" data-tag="006M">9.3.3</a> they define an adjunction $\widetilde{\mathrm{coev}}_ A\dashv \mathrm{ev}_ A$. 
       <span class="qed">$\square$</span>
     </p>
 </article>
 <p>
  <article class="env-remark" id="">
-  <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">9.3.3</span>.</a>The careful reader can note that the construction of bi-adjunction $\operatorname{ev}\dashv \operatorname{coev}$, $\operatorname{coev}\dashv \operatorname{ev}$ from a symmetric Frobenius algebra has an extra feature: the elements $e$, $\tilde e$, which are parts of these adjunctions, actually coincide. It is natural to ask whether it is always so: does having two adjunctions as above automatically imply that $\tilde e=e$? </p>
+  <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">9.3.3</span>.</a>The careful reader can note that the construction of bi-adjunction $\mathrm{ev}\dashv \widetilde{\mathrm{coev}}$, $\widetilde{\mathrm{coev}}\dashv \mathrm{ev}$ from a symmetric Frobenius algebra has an extra feature: the elements $e$, $\tilde e$, which are parts of these adjunctions, actually coincide. It is natural to ask whether it is always so: does having two adjunctions as above automatically imply that $\tilde e=e$? </p>
   <p>The answer is “no”: in general, $\tilde e\ne e$; however, if both adjunctions exist, then we can modify data for one of them so that the equality $\tilde e=e$ is satisfied. See the discussion of “cusp flip relation” at the end of Section&#160;<a href="/tag/007D" data-tag="007D">10.4</a>. </p>
 </article> 
 </p>
@@ -228,7 +228,7 @@ Another reformulation of this corollary is the statement that the map
   <p>
  <img class="includegraphics" src="/static/figures/c9-fig01.svg" /> 
 </p>
-<figcaption class="figcaption">Figure 9.3.1. Projector onto $z(A)$, see (<a href="/tag/006V" data-tag="006V">9.3.11</a>). Red dot stands for operator of multiplication by $w^{-1}$.</figcaption>
+<figcaption class="figcaption">Figure 9.3.1. Projector onto $z(A)$, see (<a href="/tag/006V" data-tag="006V">9.3.11</a>). The red dot stands for the operator of multiplication by $w^{-1}$.</figcaption>
 
 
 </figure>

@@ -1,6 +1,6 @@
 <h2 id="s:lattice-gauge" class="tex-section"><span data-tag="0095">12.3</span> Finite group gauge theory as lattice theory</h2>
 <p>
- Let us consider a special example, which we have already discussed using a different approach in Example&#160;<a href="/tag/007T" data-tag="007T">10.6.1</a>, namely when the algebra $A=\mathbf{k}[G]$ is the group algebra of a finite group $G$ and Frobenius structure is given by 
+ Let us consider a special example, which we have already discussed using a different approach in Example&#160;<a href="/tag/007T" data-tag="007T">10.6.1</a>, namely when the algebra $A=\mathbf{k}[G]$ is the group algebra of a finite group $G$ and the Frobenius structure is given by 
 </p>
 <div class="equation">
   \[  \varepsilon (g)=\delta _{g,1} = \frac{1}{|G|}\operatorname{tr}_ R(g), \qquad g\in G,  \]
@@ -24,7 +24,7 @@ In this case, the map $\langle \,  , \, \rangle $ is given by
   \[  \langle g_1, \dots , g_ k\rangle =\begin{cases}  1, &  g_1\dots g_ k=1\\  0, &  \text{otherwise} \end{cases}  \]
 </div>
 <p>
- Thus, one easily sees that for a closed 2-manifold $M$ the state-sum (<a href="/tag/008P" data-tag="008P">12.1.10</a>) becomes 
+ Thus, one easily sees that for a closed 2-manifold $M$ the state sum (<a href="/tag/008P" data-tag="008P">12.1.10</a>) becomes 
 </p>
 <div class="equation">
   \[  Z_ A(M,K)=\frac{1}{|G|^ V} \sum _{c} 1  \]

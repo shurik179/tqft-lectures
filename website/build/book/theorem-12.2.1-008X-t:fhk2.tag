@@ -16,7 +16,7 @@ For a closed oriented one-dimensional manifold $N$, let $M=N\times I$ considered
     <div>\begin{equation} \label{e:fhk-pairing} Z_ A(N\times I)\colon Z_ A(N)\otimes Z_ A(\overline{N})\to \mathbf{k}\end{equation}</div>
 </div>
 <p>
- defined by (<a href="/tag/008W" data-tag="008W">12.2.5</a>), is a non-degenerate bilinear pairing. 
+ defined by (<a href="/tag/008W" data-tag="008W">12.2.5</a>) is a non-degenerate bilinear pairing. 
 </p>
 </li>
 </ol></p>

@@ -14,10 +14,10 @@ A vector space $V_+=Z(\bullet ^+)$
 A vector space $V_-=Z(\bullet ^-)$ 
 </p>
 </li><li><p>
-A linear map $\operatorname{ev}= Z(\cup )\colon V_+\otimes V_-\to \mathbf{k}$ 
+A linear map $\mathrm{ev}= Z(\cup )\colon V_+\otimes V_-\to \mathbf{k}$ 
 </p>
 </li><li><p>
-A linear map $\operatorname{coev}= Z(\cap )\colon \mathbf{k}\to V_-\otimes V_+$ 
+A linear map $\mathrm{coev}= Z(\cap )\colon \mathbf{k}\to V_-\otimes V_+$ 
 </p>
 </li>
 </ul></p>
@@ -40,10 +40,10 @@ A linear map $\operatorname{coev}= Z(\cap )\colon \mathbf{k}\to V_-\otimes V_+$
 the intervals $\bullet ^+\to \bullet ^+$ and $\bullet ^-\to \bullet ^-$, on which $Z$ is the identity of $V_+$ resp. $V_-$; 
 </p>
 </li><li><p>
-the <em>cup</em> $\bullet ^+\sqcup \bullet ^-\to \varnothing $, on which $Z$ is a linear map $\operatorname{ev}\colon V_+\otimes V_-\to \mathbf{k}$; 
+the <em>cup</em> $\bullet ^+\sqcup \bullet ^-\to \varnothing $, on which $Z$ is a linear map $\mathrm{ev}\colon V_+\otimes V_-\to \mathbf{k}$; 
 </p>
 </li><li><p>
-the <em>cap</em> $\varnothing \to \bullet ^-\sqcup \bullet ^+$, on which $Z$ is a linear map $\operatorname{coev}\colon \mathbf{k}\to V_-\otimes V_+$. 
+the <em>cap</em> $\varnothing \to \bullet ^-\sqcup \bullet ^+$, on which $Z$ is a linear map $\mathrm{coev}\colon \mathbf{k}\to V_-\otimes V_+$. 
 </p>
 </li>
 </ul>
@@ -52,7 +52,7 @@ the <em>cap</em> $\varnothing \to \bullet ^-\sqcup \bullet ^+$, on which $Z$ is 
     <p>
       It remains to identify the relations these data must satisfy. The snake cobordism on the left-hand side of the first equation of (<a href="/tag/001C" data-tag="001C">3.2.1</a>) is diffeomorphic (rel boundary) to the straight interval on the right-hand side; applying $Z$ to this diffeomorphism gives the first snake identity. The second is obtained analogously by reversing orientations. 
     <p>
-      Conversely, given data $(V_+, V_-, \operatorname{ev}, \operatorname{coev})$ satisfying (<a href="/tag/001C" data-tag="001C">3.2.1</a>), one defines $Z$ on objects and connected cobordisms by the formulas above and extends to general objects and morphisms by tensor product and composition. The relations (<a href="/tag/001C" data-tag="001C">3.2.1</a>) ensure that the result is independent of the decomposition; with this, $Z$ is well-defined as a symmetric monoidal functor $\mathbf{Cob}_1\to \mathbf{Vec}$. 
+      Conversely, given data $(V_+, V_-, \mathrm{ev}, \mathrm{coev})$ satisfying (<a href="/tag/001C" data-tag="001C">3.2.1</a>), one defines $Z$ on objects and connected cobordisms by the formulas above and extends to general objects and morphisms by tensor product and composition. The relations (<a href="/tag/001C" data-tag="001C">3.2.1</a>) ensure that the result is independent of the decomposition; with this, $Z$ is well-defined as a symmetric monoidal functor $\mathbf{Cob}_1\to \mathbf{Vec}$. 
       <span class="qed">$\square$</span>
     </p>
 </article>

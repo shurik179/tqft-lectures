@@ -47,7 +47,7 @@ This lemma immediately follows from the following elementary observation, whose 
 </div>
 <p>
  where $\operatorname{Stab}(x)=\{ g\in G\;  | \; g(x)=x\} =\operatorname{Aut}_{X/ \!  /G}(x)$. <article class="env-example" id="003W">
-  <p><a class="environment-identifier" href="/tag/003W">Example <span data-tag="003W">6.2.1</span>.</a> Let $M=S^1$. Then $\widetilde{\operatorname{Bun}}_ G(M)\simeq G$, so $|\operatorname{Bun}_ G(M)|=\frac{1}{|G|} |\widetilde{\operatorname{Bun}}_ G(M)|=1$. For an element $g\in G$, the automorphism group of the corresponding bundle is the centralizer of $g$: $\operatorname{Aut}(P_ g)=Z_ g$; thus, </p>
+  <p><a class="environment-identifier" href="/tag/003W">Example <span data-tag="003W">6.2.1</span>.</a> Let $M=S^1$. Then $\widetilde{\operatorname{Bun}}_ G(M)\simeq G$, so $|\operatorname{Bun}_ G(M)|=\frac{1}{|G|} |\widetilde{\operatorname{Bun}}_ G(M)|=1$. For an element $g\in G$, the automorphism group of the corresponding bundle is the centralizer of $g$: $\operatorname{Aut}(P_ g)=C(g)$; thus, </p>
   <div class="equation">
   \[  \frac{1}{|\operatorname{Aut}(P_ g)|}= \frac{|[g]|}{|G|}  \]
 </div>
@@ -91,19 +91,33 @@ Now that we have discussed the proper way of counting, we can return to the defi
     <div>\begin{equation} \label{e:DWmain} Z_ G(M)([P_0])=\sum _{(P, \varphi )} \frac{1}{|\operatorname{Aut}(P,\varphi )|} [P|_{N_1}] \end{equation}</div>
 </div>
   <p> where the sum is over all isomorphism classes of pairs $(P, \varphi )$, where $P$ is a $G$-bundle on $M$, $\varphi $ is an isomorphism of bundles $P_0\to P|_{N_0}$, and $\operatorname{Aut}(P, \varphi )$ is the group of automorphisms of $P$ which commute with $\varphi $. </p>
-</article> 
+</article> Note that if $M$ is connected and $N_0$ is non-empty, there are no non-trivial automorphisms of $(P,\varphi )$, so in this case the denominator is equal to 1. 
 </p>
+<article class="env-proof">
+    <p>
+      <strong>Sketch of proof.</strong>
+       We will sketch the proof of the gluing axiom; all other parts are straightforward and are left to the reader. Denote by $\operatorname{Bun}_ G(M;P_0)$ the groupoid whose objects are pairs $(P,\varphi )$ as in the theorem, and whose morphisms $(P,\varphi )\to (P',\varphi ')$ are isomorphisms $f\colon P\to P'$ such that $f|_{N_0}\circ \varphi =\varphi '$. By Definition&#160;<a href="/tag/003Y" data-tag="003Y">6.2.1</a>, the coefficient of $[P_1]$ in $Z_ G(M)([P_0])$ is the cardinality $|\operatorname{Bun}_ G(M;P_0)_{P_1}|$ of the full subgroupoid of pairs with $P|_{N_1}\simeq P_1$. 
+    <p>
+      Now let $N_1\Rightarrow N_2$ be another cobordism, and let $M''=M\cup _{N_1}M'$. Gluing bundles along $N_1$ shows that $\operatorname{Bun}_ G(M'';P_0)$ is equivalent to the groupoid of quadruples $(P,\varphi ,P',\alpha )$, where $(P,\varphi )\in \operatorname{Bun}_ G(M;P_0)$ and $(P',\alpha )\in \operatorname{Bun}_ G(M';P|_{N_1})$. The group $\operatorname{Aut}(P,\varphi )$ acts on $\operatorname{Bun}_ G(M';P|_{N_1})$ by changing $\alpha $, and a slight generalization of Example&#160;<a href="/tag/003Z" data-tag="003Z">6.2.2</a> (to an action of a finite group on a groupoid) gives 
+    <p>
+      <div class="equation">
+  \[  \begin{aligned}  |\operatorname{Bun}_ G(M'';P_0)_{P_2}| & =\sum _{[(P,\varphi )]}\frac{|\operatorname{Bun}_ G(M';P|_{N_1})_{P_2}|}{|\operatorname{Aut}(P,\varphi )|}\\ & =\sum _{[P_1]}|\operatorname{Bun}_ G(M;P_0)_{P_1}|\cdot |\operatorname{Bun}_ G(M';P_1)_{P_2}|. \end{aligned}  \]
+</div>
+    <p>
+       The left-hand side is the coefficient of $[P_2]$ in $Z_ G(M'')([P_0])$, and the right-hand side is the coefficient of $[P_2]$ in $Z_ G(M')(Z_ G(M)([P_0]))$. 
+      <span class="qed">$\square$</span>
+    </p>
+</article>
 <p>
-Note that if $M$ is connected and $N_0$ is non-empty, there are no non-trivial automorphisms of $(P,\varphi )$. 
-</p>
-<p>
-Equivalently, one can define 
-</p>
-<div class="equation">
+<article class="env-exercise" id="00J0">
+  <p><a class="environment-identifier" href="/tag/00J0">Exercise <span data-tag="00J0">6.2.1</span>.</a> Assume that for any bundle $P$ on $M$, any automorphism of bundle $P|_{N_0}$ can be extended to the whole $P$. Prove that in this case, (<a href="/tag/00G9" data-tag="00G9">6.2.3</a>) can be rewritten as follows: </p>
+  <div class="equation">
   \[  Z_ G(M)([P_0]) = \sum _{[P_1]} \Bigl ( \sum _{[P]} \frac{1}{|\operatorname{Aut}_0(P)|} \Bigr ) [P_1]  \]
 </div>
-<p>
- where the outer sum is over all isomorphism classes of bundles on $N_1$, the inner sum is over all isomorphism classes of bundles on $M$ such that $P|_{N_0}\simeq P_0$, $P|_{N_1}\simeq P_1$, and $\operatorname{Aut}_0(P)$ denotes the group of automorphisms of $P$ which are the identity on $N_0$. Some authors instead use automorphisms that are identity on $N_1$; these two definitions are equivalent after conjugation by the operator $Z_ G(N)\to Z_ G(N)\colon [P]\mapsto \frac{[P]}{|\operatorname{Aut}(P)|}$. 
+  <p> where the outer sum is over all isomorphism classes of bundles on $N_1$, the inner sum is over all isomorphism classes of bundles on $M$ such that $P|_{N_0}\simeq P_0$, $P|_{N_1}\simeq P_1$, and $\operatorname{Aut}_0(P)$ denotes the group of automorphisms of $P$ which are the identity on $N_0$. </p>
+  <p>Note, however, that in general (i.e., without the assumption that every automorphism of $P|_{N_0}$ extends to the whole $P$) these two formulas do not agree. </p>
+  <p>(Some authors instead use automorphisms that are identity on $N_1$; these two definitions are equivalent after conjugation by the operator $Z_ G(N)\to Z_ G(N)\colon [P]\mapsto \frac{[P]}{|\operatorname{Aut}(P)|}$). </p>
+</article> 
 </p>
 <p>
 <article class="env-example" id="0041">
@@ -136,7 +150,7 @@ Let us now consider the special case $n=2$. In this case, every element $g\in G$
 <article class="env-lemma" id="0042">
   <p><a class="environment-identifier" href="/tag/0042">Lemma <span data-tag="0042">6.2.3</span>.</a> The unit, the counit, and the multiplication in $A$ are given by </p>
   <div class="equation" id="0043">
-    <span class="equation-label"><a href="/tag/0043" data-tag="0043">6.2.6</a></span>
+    <span class="equation-label"><a href="/tag/0043" data-tag="0043">6.2.8</a></span>
     <div>\begin{equation} \label{e:dw-frob-structure} \begin{aligned}  1 & = \frac{1}{|G|} [P_1]\\  \varepsilon ([P_ g]) & = \delta _{g,1}\\  [P_{g_1}][P_{g_2}]& =\sum _{h\in G} [P_{g_1 hg_2h^{-1}}]. \end{aligned} \end{equation}</div>
 </div>
 </article> The proof of this lemma is given by an explicit computation. For example, the unit is given by <img class="includegraphics" src="/static/figures/c6-eqfig01.svg" />; since every bundle on a disk is trivial, and the automorphism group of the trivial bundle is $G$, the definition of $Z_ G(M)$ given in Theorem&#160;<a href="/tag/0040" data-tag="0040">6.2.2</a> becomes $\frac{1}{|G|} [P_1]$. The other cases are given by similar explicit computations. 
@@ -149,7 +163,7 @@ Let us now consider the special case $n=2$. In this case, every element $g\in G$
 </div>
   <p> Then this map is an algebra isomorphism $A\xrightarrow {\sim }\mathbb {C}[G]^ G=z(\mathbb {C}[G])$ (here, $z$ stands for the center of the algebra), which identifies $\varepsilon $ with the map </p>
   <div class="equation" id="00EP">
-    <span class="equation-label"><a href="/tag/00EP" data-tag="00EP">6.2.10</a></span>
+    <span class="equation-label"><a href="/tag/00EP" data-tag="00EP">6.2.12</a></span>
     <div>\begin{equation} \label{e:dw-eps} \varepsilon (g) = \frac{1}{|G|}\delta _{g, 1}= \frac{1}{|G|^2}\operatorname{tr}_{R}(g), \end{equation}</div>
 </div>
   <p> where $R=\mathbb {C}[G]$ is the regular representation. </p>
@@ -159,7 +173,7 @@ Let us now consider the special case $n=2$. In this case, every element $g\in G$
 We can describe the algebra $A=\mathbb {C}[G]^ G$ in the form of Theorem&#160;<a href="/tag/003F" data-tag="003F">5.2.2</a>. Namely, let $\{ V_ i\} $ be the set of representatives of isomorphism classes of irreducible representations of $G$; recall that by Maschke's theorem, any complex finite-dimensional representation of $G$ is isomorphic to a direct sum of copies of the $V_ i$. By a well-known result of representation theory of finite groups, $\mathbb {C}[G]\simeq \bigoplus _ i \operatorname{End}(V_ i)$, which implies 
 </p>
 <div class="equation" id="00EQ">
-    <span class="equation-label"><a href="/tag/00EQ" data-tag="00EQ">6.2.11</a></span>
+    <span class="equation-label"><a href="/tag/00EQ" data-tag="00EQ">6.2.13</a></span>
     <div>\begin{equation} \label{e:dw-projectors} A=\mathbb {C}[G]^ G=\bigoplus _ i \mathbb {C}e_ i, \end{equation}</div>
 </div>
 <p>
@@ -175,7 +189,7 @@ We can describe the algebra $A=\mathbb {C}[G]^ G$ in the form of Theorem&#160;<a
 </article> 
 </p>
 <p>
-Since every $V_ i$ appears in the regular representation with multiplicity $d_ i=\dim V_ i$, (<a href="/tag/00EP" data-tag="00EP">6.2.10</a>) gives 
+Since every $V_ i$ appears in the regular representation with multiplicity $d_ i=\dim V_ i$, (<a href="/tag/00EP" data-tag="00EP">6.2.12</a>) gives 
 </p>
 <div class="equation">
   \[  \varepsilon (e_ i) = \lambda _ i = \frac{(\dim V_ i)^2}{|G|^2}.  \]
@@ -183,8 +197,9 @@ Since every $V_ i$ appears in the regular representation with multiplicity $d_ i
 <p>
  We can use this to compute $Z_ G(\Sigma _ g)$, where $\Sigma _ g$ is a closed surface of genus $g$. Indeed, by Lemma&#160;<a href="/tag/003G" data-tag="003G">5.2.3</a>, we have 
 </p>
-<div class="equation">
-  \[  Z_ G(\Sigma _ g)= \sum _ i \lambda _ i^{1-g} = |G|^{2g-2} \sum _ i (\dim V_ i)^{2-2g}  \]
+<div class="equation" id="00J1">
+    <span class="equation-label"><a href="/tag/00J1" data-tag="00J1">6.2.14</a></span>
+    <div>\begin{equation} \label{e:dw-genusg1} Z_ G(\Sigma _ g)= \sum _ i \lambda _ i^{1-g} = |G|^{2g-2} \sum _ i (\dim V_ i)^{2-2g} \end{equation}</div>
 </div>
 <p>
  where the sum is over all isomorphism classes of irreducible representations. On the other hand, by (<a href="/tag/00EN" data-tag="00EN">6.2.2</a>), 
@@ -193,18 +208,21 @@ Since every $V_ i$ appears in the regular representation with multiplicity $d_ i
   \[  Z_ G(\Sigma _ g) =\frac{|\operatorname{Hom}(\pi _1(\Sigma _ g), G)|}{|G|}.  \]
 </div>
 <p>
- The structure of the fundamental group $\pi _1(\Sigma _ g)$ is well-known. For $g=0$ this group is trivial, and for $g\ge 1$ it is generated by elements $a_ i, b_ i$, $i=1, \dots , g$, with a single relation $\prod _ i [a_ i,b_ i]=1$, where $[a_ i,b_ i] = a_ ib_ ia_ i^{-1}b_ i^{-1}$ is the group commutator. Thus, for $g\ge 1$, we get the following identity: 
+ The structure of the fundamental group $\pi _1(\Sigma _ g)$ is well known. For $g=0$ this group is trivial, and for $g\ge 1$ it is generated by elements $a_ i, b_ i$, $i=1, \dots , g$, with a single relation $\prod _ i [a_ i,b_ i]=1$, where $[a_ i,b_ i] = a_ ib_ ia_ i^{-1}b_ i^{-1}$ is the group commutator. Thus, for $g\ge 1$, we get the following identity: 
 </p>
 <div class="equation" id="00ER">
-    <span class="equation-label"><a href="/tag/00ER" data-tag="00ER">6.2.12</a></span>
+    <span class="equation-label"><a href="/tag/00ER" data-tag="00ER">6.2.15</a></span>
     <div>\begin{equation} \label{e:dw-genusg} |G|^{2g-1} \sum _ i (\dim V_ i)^{2-2g} =\bigl | \{ a_1, \dots , a_ g, b_1, \dots , b_ g\in G\;  | \; \prod _ i [a_ i,b_ i]=1\}  \bigr |. \end{equation}</div>
 </div>
 <p>
-In particular, for $g=1$ (<a href="/tag/00ER" data-tag="00ER">6.2.12</a>) gives 
+In particular, for $g=1$ (<a href="/tag/00ER" data-tag="00ER">6.2.15</a>) gives 
 </p>
 <div class="equation">
   \[  |\{ g,h\in G\;  | \; gh=hg\} |=|G|\cdot (\text{number of irreps of $G$})  \]
 </div>
 <p>
  which can also be proved directly using representation theory methods without any reference to TQFT. This formula was first obtained by Frobenius in 1896; see <span class="cite">[<a href="/bibliography/frobenius-characters">Fro1896</a>]</span>. 
+</p>
+<p>
+For arbitrary $g$, identity (<a href="/tag/00ER" data-tag="00ER">6.2.15</a>) can also be proved by representation-theoretic methods; as far as we are aware, it first appeared in <span class="cite">[<a href="/bibliography/mednykh">Med1978</a>]</span> and is sometimes called Mednykh's formula. Remarkably, an analogous formula for non-orientable surfaces appeared much earlier, in the 1906 paper by Frobenius and Schur, see <span class="cite">[<a href="/bibliography/frobenius-schur">FS1906</a>, <span class="postnote">Section 4</span>]</span>. To be precise, that paper never mentions surfaces; instead, the authors count the number of solutions of the equation $a_1^2\cdots a_ k^2=1$ in $G$. But this is exactly the defining relation of the fundamental group of a non-orientable surface obtained as a connected sum of $k$ copies of $\mathbb {R}P^2$, so the answer they obtain is the analog of (<a href="/tag/00ER" data-tag="00ER">6.2.15</a>) for non-orientable surfaces. See <span class="cite">[<a href="/bibliography/snyder-mednykh">Sny2017</a>]</span> for the history of these formulas and for a proof based on lattice TQFTs. 
 </p>

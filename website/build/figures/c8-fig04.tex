@@ -7,15 +7,15 @@
         \coordinate (LB) at (0,0);
         \coordinate (RT) at (3, 2);
         \coordinate (RB) at (3, 0);
-        \node[label=below:$f$] (f1) at (.9, 0){};
-        \node[label=above:$f$] (f2) at (2.1, 2){};
+        \node[label=below:$g$] (g1) at (.9, 0){};
+        \node[label=above:$g$] (g2) at (2.1, 2){};
 
         %%%%
-        \path[spath/save=zigzag] (f1.center) -- ++(0,1) arc (180:0: 0.3 cm) arc
-        (180: 360: 0.3 cm) -- (f2.center);
+        \path[spath/save=zigzag] (g1.center) -- ++(0,1) arc (180:0: 0.3 cm) arc
+        (180: 360: 0.3 cm) -- (g2.center);
         %%% fills
-        \fill [lightblue] [spath/use= zigzag] -- (LT) -- (LB)--(f1.center);
-        \fill [lightred] [spath/use= zigzag] -- (RT) -- (RB) -- (f1.center);
+        \fill [lightblue] [spath/use= zigzag] -- (LT) -- (LB)--(g1.center);
+        \fill [lightred] [spath/use= zigzag] -- (RT) -- (RB) -- (g1.center);
         %%% draw line
         \draw[spath/use= zigzag];
         \node[right] at (0, 1) {$X$};
@@ -27,8 +27,8 @@
         \draw (5, 2) -- (5, 0);
         \node[right] at (4, 1) {$X$};
         \node[left] at (6, 1) {$Y$};
-        \node[above] at (5,2) {$f$};
-        \node[below] at (5,0) {$f$};
+        \node[above] at (5,2) {$g$};
+        \node[below] at (5,0) {$g$};
       \end{scope}
 
       \begin{scope}[yshift = -4cm]
@@ -36,14 +36,14 @@
         \coordinate (LB) at (0,0);
         \coordinate (RT) at (3, 2);
         \coordinate (RB) at (3, 0);
-        \coordinate (g1) at (.9, 2);\node[above] at (g1) {$g$};
-        \coordinate (g2) at (2.1, 0);\node[below] at (g2) {$g$};
+        \coordinate (f1) at (.9, 2);\node[above] at (f1) {$f$};
+        \coordinate (f2) at (2.1, 0);\node[below] at (f2) {$f$};
 
-        \path[spath/save=zigzag] (g1) -- ++(0,-1) arc (180:360: 0.3 cm) arc
-        (180: 0: 0.3 cm) -- (g2);
+        \path[spath/save=zigzag] (f1) -- ++(0,-1) arc (180:360: 0.3 cm) arc
+        (180: 0: 0.3 cm) -- (f2);
         %%% fills
         \fill [lightred] (LT)  [spath/use= zigzag] -- (LB) -- (LT);
-        \fill [lightblue] [spath/use= zigzag] -- (RB) -- (RT) -- (g1);
+        \fill [lightblue] [spath/use= zigzag] -- (RB) -- (RT) -- (f1);
         %%% draw line
         \draw[spath/use= zigzag];
         \node[right] at (0, 1) {$Y$};
@@ -56,6 +56,8 @@
         \node[right] at (4, 1) {$Y$};
         \node[left] at (6, 1) {$X$};
         \draw (5, 2) -- (5, 0);
+        \node[above] at (5,2) {$f$};
+        \node[below] at (5,0) {$f$};
 
       \end{scope}
 

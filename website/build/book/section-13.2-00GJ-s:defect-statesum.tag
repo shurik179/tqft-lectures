@@ -1,26 +1,34 @@
 <h2 id="s:defect-statesum" class="tex-section"><span data-tag="00GJ">13.2</span> State sum construction of TQFT with defects</h2>
 
 <p>
-In this section we sketch the construction of the TQFT with defects, i.e., a functor $Z^{\mathrm{defect}}\colon \mathbf{Bord}_2(\mathcal{C})\to \mathcal{C}$, using state sum approach. As before, we only consider the target category $\mathcal{C}=\mathbf{Alg}$. For simplicity, in this section we only explain how one defines $Z(M,C)$ for a colored stratified closed 2-manifold $M$; generalization of this to cobordisms will be explained in the next section. Our exposition follows <span class="cite">[<a href="/bibliography/dkr">DKR2011</a>]</span> with minor changes, though their notation differs from ours (in particular, they use $T^{\mathrm{cw}}$ for what we denote by $Z\equiv Z^{\mathrm{defect}}$). 
+In this section we sketch the construction of the TQFT with defects, i.e., a functor $Z^{\mathrm{defect}}\colon \mathbf{Bord}_2(\mathcal{C})\to \mathcal{C}$, using state sum approach. As before, we only consider the target category $\mathcal{C}=\mathbf{Alg}$. For simplicity, in this section we only explain how one defines $Z(M,C)$ for a colored stratified closed 2-manifold $M$; generalization of this to cobordisms will be explained in the next section. Our exposition follows <span class="cite">[<a href="/bibliography/dkr">DKR2011</a>]</span> with changes, though their notation differs from ours (in particular, they use $T^{\mathrm{cw}}$ for what we denote by $Z\equiv Z^{\mathrm{defect}}$). 
 </p>
 <p>
 The state sum construction below is a generalization of construction in Chapter&#160;<a href="/tag/008F" data-tag="008F">12</a>. Thus, given $\mathcal{C}$-colored stratified closed 2-manifold $M$, we begin by choosing a PLCW decomposition $K$ of it; we require that this PLCW decomposition is transversal to the stratification. 
 </p>
 <p>
-As in Section&#160;<a href="/tag/008G" data-tag="008G">12.1</a>, we denote by $K_2$ the set of 2-cells of $K$, by $K_1$ the set of 1-cells (edges), and by $K_0$, the set of vertices. Further, we assume that every edge $r\in K_1$ has at most one intersection with the defect lines, i.e. stratum $M_1$, and each 2-cell $F$ of the decopmosition contains at most one point from $M_0$. An examples of such PLCW decomposition of a stratified manifold is shown in Figure&#160;<a href="/tag/00FK" data-tag="00FK">13.2.1</a>. 
+The following theorem is a minor varation of Theorem&#160;<a href="/tag/008C" data-tag="008C">11.3.1</a>. 
+</p>
+<p>
+<article class="env-lemma" id="00JF">
+  <p><a class="environment-identifier" href="/tag/00JF">Lemma <span data-tag="00JF">13.2.1</span>.</a> Let $M$ be a closed stratified 2-manifold, and $K$, $K'$ two PLCW decompositions of $M$ which are transversal to the stratification. Then one can connect $K$, $K'$ by a sequence of elementary subdivisions and their inverses so that all PLCW decomposition appearing in the process are again transversal to the stratification. </p>
+</article> 
+</p>
+<p>
+As in Section&#160;<a href="/tag/008G" data-tag="008G">12.1</a>, we denote by $K_2$ the set of 2-cells of $K$, by $K_1$ the set of 1-cells (edges), and by $K_0$, the set of vertices. An examples of such PLCW decomposition of a stratified manifold is shown in Figure&#160;<a href="/tag/00FK" data-tag="00FK">13.2.1</a>. 
 </p>
 <p>
 As in Section&#160;<a href="/tag/008G" data-tag="008G">12.1</a>, we will denote by $E$ the set of <em>oriented</em> edges of $K$, i.e., pairs consisting of an edge $r\in K_1$ and an orientation of $r$. Thus, every (unoriented) edge $r\in K_1$ gives rise to two oriented edges $r', r''\in E$. To every oriented edge $r\in E$, we assign a vector space $Q_ r$ s follows: 
 </p>
 <div class="equation" id="00FJ">
     <span class="equation-label"><a href="/tag/00FJ" data-tag="00FJ">13.2.1</a></span>
-    <div>\begin{equation} \label{e:q-definition} Q_{r} = \begin{cases}  A, &  \text{if $r$ does not cross a defect line and lies within component of $M_2$ colored by algebra $A$ },\\  X, &  \text{if $r$ crosses defect line which is colored by bimodule $X$, with orientation as shown below FIXME} \end{cases} \end{equation}</div>
+    <div>\begin{equation} \label{e:q-definition} Q_{r} = \begin{cases}  A, &  \text{if $r$ does not cross a defect line and lies within}\\ & \text{component of $M_2$ colored by algebra $A$ },\\  X_1 \otimes _{A_1} X_2 \otimes \dots \otimes _{A_{k-1}} X_ k, &  \text{where $X_ i$ are colors of the defect lines crossing $r$ }\\ & \text{and $A_ i$ are the colors of lines separating them, as shown below FIXME} \end{cases} \end{equation}</div>
 </div>
 <p>
-We define an intermediate vector space $Q(M)$ by tensoring the contribution of 
+We define an intermediate vector space $Q(M)$ by tensoring the contribution of all oriented edges: 
 </p>
 <div class="equation" id="00GK">
-    <span class="equation-label"><a href="/tag/00GK" data-tag="00GK">13.2.4</a></span>
+    <span class="equation-label"><a href="/tag/00GK" data-tag="00GK">13.2.6</a></span>
     <div>\begin{equation} \label{e:Qr} Q(M) = \bigotimes _{r\in E} Q_ r. \end{equation}</div>
 </div>
 <p>
@@ -89,7 +97,7 @@ Finally, for a 2-cell $F$ of $K$, we define the space
 If the 2-cell contains a single vertex $v\in M_0$, and for each edge $r$ of $F$ there is a unique defect line passing through that edge, then we define 
 </p>
 <div class="equation" >
-    <span class="equation-label">13.2.5</span>
+    <span class="equation-label">13.2.7</span>
     <div>\begin{equation}  \varepsilon _ F=\varphi _ v\colon X_1\otimes _{A}\dots \otimes X_ k\to \mathbf{k}\end{equation}</div>
 </div>
 <p>
@@ -102,7 +110,7 @@ If $F$ contains a vertex, but certain edges don't intersect any defect lines, we
 FIXME 
 </p>
 </li><li class="custom-item" data-marker="II."><p>
-If the cell $F$ has no vertex and contains a unique defect line, colored by $X$ and crossing two edges of $F$, then we add on this line a single vertex $v$ colored by $\varphi _ v=\operatorname{ev}_ X\colon X^*\otimes X\to \mathbf{k}$, and then use the previous construction. 
+If the cell $F$ has no vertex and contains a unique defect line, colored by $X$ and crossing two edges of $F$, then we add on this line a single vertex $v$ colored by $\varphi _ v=\mathrm{ev}_ X\colon X^*\otimes X\to \mathbf{k}$, and then use the previous construction. 
 </p>
 </li><li class="custom-item" data-marker="III."><p>
 If no defect line passes through $F$, and $F$ lies in region labelled by algebra $A$, then 
@@ -128,7 +136,7 @@ As before, taking the tensor product over all 2-cells $F\in K_2$ and observing t
 We now define the invariant of a $\mathcal{C}$-colored stratified manifold $M$ with a given cell decomposition $K$ by 
 </p>
 <div class="equation" id="00GL">
-    <span class="equation-label"><a href="/tag/00GL" data-tag="00GL">13.2.6</a></span>
+    <span class="equation-label"><a href="/tag/00GL" data-tag="00GL">13.2.8</a></span>
     <div>\begin{equation} \label{e:defect-state-sum} Z(M,C,K)=\varepsilon _ M (e_ M) \end{equation}</div>
 </div>
 <p>
@@ -138,7 +146,7 @@ We now define the invariant of a $\mathcal{C}$-colored stratified manifold $M$ w
 The functor $Z$ for a bordism $M:U\rightarrow V$ is defined as: 
 </p>
 <div class="equation" >
-    <span class="equation-label">13.2.7</span>
+    <span class="equation-label">13.2.9</span>
     <div>\begin{equation}  Z(M) : Z(U) \xrightarrow {id_{Z(U)} \otimes P(M)} Z(U) \otimes Q(M) \otimes Z(V) \xrightarrow {E(M) \otimes id_{Z(V)}} Z(V) \end{equation}</div>
 </div>
 <p>
@@ -151,7 +159,7 @@ Let's define the functor on a (decorated) circle $O$ first. For a more general o
 The map $P(M): \mathbf{k}\rightarrow Q(M) \otimes Z(V)$ is defined as: 
 </p>
 <div class="equation" >
-    <span class="equation-label">13.2.8</span>
+    <span class="equation-label">13.2.10</span>
     <div>\begin{equation}  P(M) = \bigotimes _{e \in C_1(M), e \notin \partial _{\mathrm{in}} M} P_ e \end{equation}</div>
 </div>
 <p>
@@ -171,7 +179,7 @@ Let's say a defect line $x$ passes through two edges such that $q_1 \in X_ x^*$ 
 If the 2-cell contains a junction such that one domain wall passes through each edge of the 2-cell, we use the map $\varphi _ p$, defined in (<a href="/tag/00GH" data-tag="00GH">13.1.1</a>), to assign an element of $\mathbf{k}$ as: 
 </p>
 <div class="equation" >
-    <span class="equation-label">13.2.9</span>
+    <span class="equation-label">13.2.11</span>
     <div>\begin{equation}  E_ p(q_1 \otimes \cdots \otimes q_ m)=\varphi _ p \circ \pi _\otimes (q_1 \otimes \cdots \otimes q_ m) \end{equation}</div>
 </div>
 <p>
@@ -184,7 +192,7 @@ If the 2-cell contains a junction such that one domain wall passes through each 
 For example, for the defect network shown above, we indicate by subscripts as to which definition of $E_ p$ will be used in different polygons. Altogether, the evaluation map $E(M)$ is then defined as: 
 </p>
 <div class="equation" >
-    <span class="equation-label">13.2.10</span>
+    <span class="equation-label">13.2.12</span>
     <div>\begin{equation}  E(M) = \bigotimes _{p \in C_2(M)} E_ p \end{equation}</div>
 </div>
 <p>

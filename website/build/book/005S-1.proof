@@ -1,0 +1,31 @@
+<article class="env-proof">
+    <p>
+      <strong>Sketch of proof.</strong>
+       We outline the proof, referring the reader to <span class="cite">[<a href="/bibliography/pstragowski">pstragowski</a>, <span class="postnote">Section 3.1</span>]</span> for details (note that he uses $L, R$ for our $A,B$ respectively). 
+    <p>
+      First, recall the rigidity conditions (<a href="/tag/005G" data-tag="005G">8.2.1</a>): 
+    <p>
+      <div class="centered"><img class="includegraphics" src="figures/c8-eqfig04.svg" /></div>
+    <p>
+       By using Exercise&#160;<a href="/tag/00J6" data-tag="00J6">8.1.1</a>, this implies similar isomorphisms for $\mathrm{ev}^ L, \mathrm{coev}^ L$ (where $\mathrm{coev}^ L$ is the left adjoint of $\mathrm{coev}$): 
+    <p>
+      <div class="centered"><img class="includegraphics" src="figures/c8-eqfig05.svg" /></div>
+    <p>
+      Using these isomorphisms and functoriality of $c_{X,Y}$, it is straightforward to prove that $S_ A S^{-1}_{A}\simeq 1_ A$, $S^{-1}_ A S_{A}\simeq 1_ A$; it is easiest to do that in the graphical language, by manipulating the diagrams. 
+    <p>
+      In the same way, one proves 
+    <p>
+      <div class="equation">
+  \begin{align*}  \mathrm{ev}^ L& \simeq (S_ A^{-1}\otimes 1_ B) \widetilde{\mathrm{coev}}\\  \mathrm{coev}^ L& \simeq \widetilde\mathrm{ev}(1_ B\otimes S_ A) \end{align*}
+</div>
+    <p>
+       where $\widetilde\mathrm{ev}= \mathrm{ev}\circ c_{B,A}\colon B\otimes A\to \mathbf{1}$. Rewriting the last isomorphism in the form $\widetilde\mathrm{ev}(1_ B\otimes S_ A)\dashv \mathrm{coev}$, and using the second part of Exercise&#160;<a href="/tag/00J6" data-tag="00J6">8.1.1</a> with $\varphi =(1_ B\otimes S_ A^{-1})\circ c_{A,B}\colon A\otimes B\to B\otimes A$, we get 
+    <p>
+      <div class="equation">
+  \[  \mathrm{ev}\dashv ( S_ A \otimes 1_ B)\widetilde{\mathrm{coev}} \]
+</div>
+    <p>
+       which is equivalent to $\mathrm{ev}^ R\simeq ( S_ A \otimes 1_ B)\widetilde{\mathrm{coev}}$. 
+      <span class="qed">$\square$</span>
+    </p>
+</article>

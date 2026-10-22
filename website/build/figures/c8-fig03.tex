@@ -9,9 +9,9 @@
         \coordinate (LB) at (0, 0);
         \coordinate (RT) at (2, 1);
         \coordinate (RB) at (2, 0);
-        \node (f) [label=below:$f$] at (.5, 0) {};
-        \node (g) [label=below:$g$]  at (1.5, 0) {};
-        \path[spath/save = arc] (f) arc (180: 0: 0.5 cm);
+        \node (f) [label=below:$f$] at (1.5, 0) {};
+        \node (g) [label=below:$g$]  at (0.5, 0) {};
+        \path[spath/save = arc] (g) arc (180: 0: 0.5 cm);
         %% fills
         \fill [lightblue] [spath/use=arc] -- (RB)--(RT)--(LT)--(LB)--cycle;
         \fill [lightred] [spath/use=arc]--cycle;
@@ -28,9 +28,9 @@
         \coordinate (LB) at (0, 0);
         \coordinate (RT) at (2, 1);
         \coordinate (RB) at (2, 0);
-        \node (g) [label=above:$g$] at (.5, 1) {};
-        \node (f) [label=above:$f$]  at (1.5, 1) {};
-        \path[spath/save = arc] (g) arc (180: 360: 0.5 cm);
+        \node (g) [label=above:$g$] at (1.5, 1) {};
+        \node (f) [label=above:$f$]  at (0.5, 1) {};
+        \path[spath/save = arc] (f) arc (180: 360: 0.5 cm);
         %% fills
         \fill [lightred] [spath/use=arc] -- (RT)--(RB)--(LB)--(LT)--cycle;
         \fill [lightblue] [spath/use=arc]--cycle;

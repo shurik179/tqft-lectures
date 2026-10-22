@@ -41,7 +41,7 @@ coloring, i.e., assignment of an object of $\mathcal{C}$ to every arc or circle,
 An example of such a diagram is shown in Figure&#160;<a href="/tag/00C8" data-tag="00C8">18.1.2</a>. 
 </p>
 <figure class="figure">
-  <div class="centered"><img class="includegraphics" src="/static/figures/c18-fig02.svg" /> <figcaption class="figcaption">Figure 18.1.2. An example of $\mathcal{C}$-colored diagram</figcaption> </div>
+  <div class="centered"><img class="includegraphics" src="/static/figures/c18-fig02.svg" /> <figcaption class="figcaption">Figure 18.1.2. An example of a $\mathcal{C}$-colored diagram.</figcaption> </div>
 
 </figure>
 <p>
@@ -60,7 +60,8 @@ Second, we can define the tensor product $\Gamma _1\otimes \Gamma _2$ by placing
   <p>
 <img class="includegraphics" src="/static/figures/c18-fig03.svg" /> &#8195;&#8195;&#8195;&#8195;<img class="includegraphics" src="/static/figures/c18-fig04.svg" /> 
 </p>
-<figcaption class="figcaption">Figure 18.1.3. Composition and tensor product of diagrams</figcaption>
+<figcaption class="figcaption">Figure 18.1.3. Composition and tensor product of diagrams.</figcaption>
+
 
 </figure>
 <p>
@@ -68,7 +69,7 @@ Second, we can define the tensor product $\Gamma _1\otimes \Gamma _2$ by placing
   <p><a class="environment-identifier" href="/tag/00C9">Theorem <span data-tag="00C9">18.1.1</span>.</a> Let $\mathcal{C}$ be a pivotal category. Then there is a unique way to assign to each $\mathcal{C}$-colored diagram $\Gamma $ a morphism $F(\Gamma )\colon F_{\mathrm{top}}(\Gamma )\to F_{\mathrm{bot}}(\Gamma )$ such that </p>
   <p><ol>
   <li><p>
-$F(\Gamma )$ only depends on isotopy class of $\Gamma $ 
+$F(\Gamma )$ only depends on the isotopy class of $\Gamma $ 
 </p>
 </li><li><p>
 $F(\Gamma _2\circ \Gamma _1)=F(\Gamma _2) F(\Gamma _1)$ 

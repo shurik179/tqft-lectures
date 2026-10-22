@@ -46,7 +46,7 @@ The time evolution operator $U_{t_0,t_1}\colon \mathcal{H}_ N \rightarrow \mathc
 Note that the integral in (<a href="/tag/00FP" data-tag="00FP">1.2.2</a>) does not explicitly use the decomposition of spacetime $M$ as a product of space $N$ and time interval $[t_0, t_1]$: it only uses the metric on $M$ (which is used in the Lagrangian density) and the fact that $M$ has two boundary components, $N_0=N\times \{ t_0\} $ and $N_1 = N\times \{ t_1\} $. The same integral makes perfect sense if we allow spacetime $M$ to have a different topology: for any $n$-dimensional manifold $M$ whose boundary is presented as $\partial M=\overline{N_0}\sqcup N_1$ (where the bar denotes orientation reversal), formula (<a href="/tag/00FP" data-tag="00FP">1.2.2</a>) defines an operator $U\colon \mathcal{H}_{N_0}\to \mathcal{H}_{N_1}$. 
 </p>
 <p>
-The above formulas freely use integrals over infinite-dimensional spaces of paths/fields, which are very hard to define rigorously; there are many continuum quantum field theories for which a complete rigorous construction of the path integral is not currently available. Usually the best one can do is to write the asymptotic formulas, expanding the operator $U$ or the kernel $K$ as a series in powers of $\hbar $, and even that requires a lot of work. 
+The above formulas freely use integrals over infinite-dimensional spaces of paths/fields, which are very hard to define rigorously. For that reason, for a general quantum field theory no complete rigorous construction of the path integral is currently available. Usually the best one can do is to write the asymptotic formulas, expanding the operator $U$ or the kernel $K$ as a series in powers of $\hbar $, and even that requires a lot of work. 
 </p>
 <p>
 However, if we are willing to ignore these problems for now, we can use the path integral formula (<a href="/tag/00FP" data-tag="00FP">1.2.2</a>) to establish various properties of QFT. For example, it is easy to show the composition property 
@@ -170,7 +170,8 @@ $U_{t_0,t_1}\colon \mathcal{H}_ N\to \mathcal{H}_ N$
         rowspan=""
         colspan="">
       <p>
- Laws of motion 
+ Laws of 
+motion 
 </p>
 
     </td>

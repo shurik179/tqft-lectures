@@ -9,14 +9,14 @@ In the previous chapters, we have given two constructions of an extended
 bimodules: one construction was based on the work of Schommer-Pries, describing
 the 2-category $\Bordor_2$ by generators and relations, and the other was based
 on triangulations (or more general PL cell decompositions) of a 2-manifold. In
-both cases, such a theory is determined by $A=Z(\bullet)$ which must be a
+both cases, such a theory is determined by $A=Z(\bullet^+)$ which must be a
 separable symmetric Frobenius algebra. This is a special case of the general
 cobordism hypothesis, according to which extended framed $n$-dimensional TQFTs
 with values in $\calC$ are described by fully dualizable objects in $\calC$, and
 oriented extended TQFTs are described by $\SO(n)$ homotopy fixed points in
 $\calC^{\fd}$. In particular, for $n=2$, $\calC=\Alg$, fully dualizable objects
-are separable algebras, and $\SO(2)$ homotopy fixed points are
-separable symmetric Frobenius algebras.
+are separable algebras, and $\SO(2)$ homotopy fixed points are separable
+symmetric Frobenius algebras.
 
 In this chapter, we start exploring the 3d analog of these constructions. As we
 will show, in this case one possible replacement for the 2-category $\Alg$ is
@@ -37,16 +37,16 @@ proofs, referring the reader to original papers.
 \section{Review of 2-category $\Alg$}\label{s:alg-review}
 For comparison, we recall the main steps in the construction of the 2-category $\Alg$:
 \begin{itemize}
-  \item We start with the category $\vect$ of $\kk$-vector spaces and define
-    the tensor product functor $\otimes\colon\vect\times\vect \to \vect$
+  \item We start with the category $\vect$ of $\kk$-vector spaces and define the
+    tensor product functor $\otimes\colon\vect\times\vect \to \vect$.
   \item Next, we define an algebra $A$ as an object $A\in\vect$ together with
     a morphism $m\colon A\otimes A\to A$ and an element $1\in A$ satisfying
     associativity and unit axioms. We also define the notion of morphisms between
     algebras.
-  \item We define the notion of left and right $A$-module and $A$-$B$-bimodules,
-  together with module homomorphisms.
-  \item Finally, we define the notion of tensor product over an algebra: given right
-  $A$-module $M$ and left $A$-module $N$, we define $M\otimes_A N$
+  \item We define the notions of left and right $A$-modules and
+  $A$-$B$-bimodules, together with module homomorphisms.
+  \item Finally, we define the notion of tensor product over an algebra: given a
+  right $A$-module $M$ and a left $A$-module $N$, we define $M\otimes_A N$.
 \end{itemize}
 
 Let us now proceed to defining categorical analogs of all of the above.
@@ -64,9 +64,8 @@ vector spaces.
 Let us now consider a more restrictive set of requirements.
 
 \begin{definition}\label{d:finite-linear}
-  A $\kk$-linear category $\calA$ is called \emph{finite}
-  \index{category!finite} if it satisfies the
-  following properties:
+  A $\kk$-linear abelian category $\calA$ is called \emph{finite}
+  \index{category!finite} if it satisfies the following properties:
   \begin{enumerate}
     \item For any $A,B\in \calA$, the vector space $\Hom_\calA(A,B)$ is
       finite-dimensional.
@@ -88,31 +87,34 @@ Note that we do not assume that $\calA$ is semisimple.
 \end{example}
 
 
-Unless stated otherwise, all functors between $\kk$-linear categories will
+As before, all functors between $\kk$-linear categories will
 be assumed to be additive, $\kk$-linear, and right exact.
 
 
 \begin{definition}\label{d:linf}
-  We denote by $\Linf$ the 2-category of finite $\kk$-linear abelian
-  categories together with additive and $\kk$-linear right exact
-  functors between them and functorial morphisms.
+  We denote by $\Linf$ the 2-category whose objects are finite 
+  $\kk$-linear abelian
+  categories, 1-morphisms are  additive, $\kk$-linear right exact
+  functors, and 2-morphisms are functorial morphisms.
 \end{definition}
 The so-defined 2-category $\Linf$ is the categorical analog of the category of
 finite-dimensional vector spaces.
 
 
 
-\begin{remark}
-  One might notice that we are not quite consistent: in the $n=2$ case, we started
-  with category of all vector spaces, not necessarily finite-dimensional ones,
-  so our 2-category $\Alg$ also included infinite-dimensional algebras ---
-  which, however, were irrelevant for constructing TQFTs: any fully dualizable
-  (i.e., separable) algebra is automatically finite-dimensional. In the $n=3$ case,
-  we start with finite linear categories from the beginning.
+\begin{remark}\label{r:finite-vs-locally-finite}
+  One might notice that we are not quite consistent: in the $n=2$ case, we
+  started with the category of all vector spaces, not necessarily
+  finite-dimensional ones, so our 2-category $\Alg$ also included
+  infinite-dimensional algebras --- which, however, were irrelevant for
+  constructing TQFTs: any fully dualizable (i.e., separable) algebra is
+  automatically finite-dimensional. In the $n=3$ case, we start with finite
+  linear categories from the beginning.
 
   The reason is mostly technical; many of the constructions below work for any
   locally finite category (i.e., a category only satisfying the first 2
-  conditions of \deref{d:finite-linear}). I expect that one can in fact define a
+  conditions of \deref{d:finite-linear}). It is natural to  expect 
+  that one can in fact define a
   version of the (not yet constructed) 3-category $\Tens$ starting with
   locally finite linear categories rather than finite; however, it does create
   some technical difficulties, and since we expect that the only categories we
@@ -181,20 +183,20 @@ Below are some examples of finite tensor categories.
 
 \begin{example}\label{x:vecf-tensor}
   The category $\vecf$ of finite-dimensional vector spaces over $\kk$ is a
-  finite tensor category. This theory is the categorical analog of the trivial
+  finite tensor category. This category is the categorical analog of the trivial
   algebra $A=\kk$.
 \end{example}
 
 
 \begin{example}\label{x:repg-tensor}
   Let $G$ be a finite group. The category $\Rep G$ of finite-dimensional
-  representations of $G$ is a finite tensor category.
+  representations of $G$ over $\kk$ is a finite tensor category.
 \end{example}
-Note that if we replaced finite group by a compact group, the resulting category
+Note that if we replaced a finite group by a compact group, the resulting category
 would not be finite.
 
 \begin{example}\label{x:hopf-tensor}
-  Let $H$ be a finite-dimensional Hopf algebra. Then category of
+  Let $H$ be a finite-dimensional Hopf algebra. Then the  category of
   finite-dimensional $H$-modules is a finite tensor category.
 \end{example}
 
@@ -204,7 +206,7 @@ would not be finite.
   Then $\vect_G$ is a finite tensor category.
 \end{example}
 
-As for algebras, for finite tensor categories we have the notion of ``opposite''
+As with algebras, for finite tensor categories we have the notion of ``opposite''
 multiplication: if $\calC$ is a finite tensor category, we denote by
 $\calC^\mop$ the same category but with opposite tensor product:
 $A\otimes^{\mop} B=B \otimes A$. (Notation $\mop$ is an abbreviation for
@@ -223,21 +225,21 @@ Our next step is defining a categorical analog of a module over an algebra.
   $$
   \otimes\colon \calC \times \calM \to \calM
   $$
-  which is right exact in $\calC$ argument, and with functorial isomorphisms
+  which is right exact in the $\calC$ argument, and with functorial isomorphisms
   \begin{align*}
   &(c_1\otimes c_2)\otimes m \simeq c_1 \otimes (c_2\otimes m)\\
   & \one \otimes m \simeq m
   \end{align*}
   which satisfy the obvious pentagon and unit axioms.
 \end{definition}
-Note that in many references (e.g., \cite{dsps-balanced}), condition that
+Note that in many references (e.g., \cite{dsps-balanced}), the condition that
 $\otimes$ is right exact is not part of the definition. However, this condition
 is necessary for most of what follows, so if we do not include it as part of the
 definition, we would need to add it as an additional assumption in our theorems.
 \begin{theorem}\label{t:module-action-exact}
   Let $\calM$ be a finite module category over a finite tensor category $\calC$.
-  Then the action functor $\calC\otimes \calM\to\calM$ is exact in
-  $\calC$ and also exact in $\calM$.
+  Then the action functor $\calC\times \calM\to\calM$ is exact in $\calC$ and
+  also exact in $\calM$.
 \end{theorem}
 We refer the reader to \cite[Corollary 2.26]{dsps-balanced} for the proof.
 
@@ -256,7 +258,7 @@ again satisfying obvious compatibility conditions.
 
 \begin{example}\label{x:linear-cat-module}
   Any finite linear category has a natural structure of a module category over
-  $\vecf$.
+  $\vecf$ (see discussion at the end of \seref{s:deligne-product}).
 \end{example}
 
 \begin{example}\label{x:coset-module}
@@ -273,13 +275,13 @@ again satisfying obvious compatibility conditions.
   $\Mod_\calC(A)$ the category of right modules over $A$, with the obvious
   morphisms between them. Then the category $\Mod_\calC(A)$ is a finite module
   category over $\calC$. Moreover, it can be shown (see
-  \cite[Corollary 7.10.5]{etingof-fusion}) that every finite $\calC$ module
+  \cite[Corollary 7.10.5]{etingof-fusion}) that every finite $\calC$-module
   category can be obtained in this way. For $\calC=\vecf$, this is exactly the
   statement given in \exref{x:finite-cat-alg}.
 
   This construction allows one to reduce the study of module categories over
   $\calC$ (which in general are difficult to describe) to the study of modules
-  over an algebra, which is a much more explicit question. This is one of the
+  over an algebra, which usually makes it much easier. This is one of the
   main tools used to prove results about module categories; proofs of most
   theorems below are based on this approach. However, since we skip most
   proofs, we will not go into more details about algebras in categories.
@@ -293,7 +295,7 @@ again satisfying obvious compatibility conditions.
   $$
     J\colon F(c\otimes m)\isoto c\otimes F(m)
   $$
-  satisfying the obvious pentagon and triangle relations. Unless explicitly
+  satisfying the obvious pentagon  relations. Unless explicitly
   stated otherwise, we will always assume that $F$ is right exact; we will
   denote the set of all right exact module functors $\calM\to \calN$ by
   $$
@@ -330,8 +332,8 @@ and bimodule categories.
    category $\calC$. Then the category $\Fun_\calC(\calM, \calN)$ is
    a finite $\kk$-linear category.
 
-   If, in addition, $\calC, \calM_1, \calM_2$ are semisimple, then
-   $\Fun_\calC(\calM, \calN)$  is also semisimple.
+   If, in addition, $\calC, \calM, \calN$ are semisimple, then
+   $\Fun_\calC(\calM, \calN)$ is also semisimple.
 \end{theorem}
 Proof of the first part can be found in \cite[Proposition
 7.11.6]{etingof-fusion}. (Note that in the book, they did not spell out exact requirements on
@@ -348,7 +350,7 @@ The second part is \cite[Theorem 2.16]{eno}.
   This category is naturally a finite
   $\calD$-$\calC$ bimodule category (compare with \ecref{ec:dual-module-frob}).
 
-  In a similar way, we can define category
+  In a similar way, we can define the category
   $$
     {}^\vee\calM= \Fun_{\calD^\mop}(\calM, \calD)
   $$
@@ -361,10 +363,9 @@ The second part is \cite[Theorem 2.16]{eno}.
 \begin{lemma}\label{l:bimodule-2category}
   Let $\calC$, $\calD$ be finite tensor categories. The 2-category of finite
   $\calC$-$\calD$ bimodule categories is equivalent to the 2-category of finite
-  $(\calC\boxtimes \calD^{\mop})$ module categories. In particular, 2-category
-  of
-  left $\calC$-module categories is equivalent to the 2-category of right
-  $\calC^\mop$-module categories.
+  $(\calC\boxtimes \calD^{\mop})$-module categories. In particular, the
+  2-category of left $\calC$-module categories is equivalent to the 2-category
+  of right $\calC^\mop$-module categories.
 \end{lemma}
 
 
@@ -414,7 +415,7 @@ The second part is \cite[Theorem 2.16]{eno}.
 
 So far, we have defined a notion of a finite tensor category and a notion of
 module category over a finite tensor category; these notions are natural
-analogs of the notion of a commutative algebra and modules over algebras. Our
+analogs of the notion of an associative algebra and modules over algebras. Our
 next goal is defining an analog of tensor product over $A$.
 
 Recall that given an algebra $A$, a right $A$-module $M_A$, and a left
@@ -426,8 +427,8 @@ that for every vector space $L$, we have a functorial isomorphism
 $$
 \Hom_\kk(M\otimes_A N, L) = \Bal_A(M \times N, L)
 $$
-where $\Bal_A$ is the space of $A$-balanced maps, i.e., bilinear maps $M\times N
-\to L$ satisfying condition
+where $\Bal_A$ is the space of $A$-balanced maps, i.e., bilinear maps
+$M\times N \to L$ satisfying the condition
 $$
 f(ma, n) = f(m, an)
 $$
@@ -458,15 +459,14 @@ denote by $\Bal_\calC(\calM\times \calN, \calL)$ the category of
 $\calC$-balanced functors $\calM\times \calN\to \calL$.
 
 \begin{definition}\label{d:deligne-balanced}
-  In the assumptions of \deref{d:balanced}, a balanced tensor product is a
+  Under the assumptions of \deref{d:balanced}, a balanced tensor product is a
   $\kk$-linear category $\calM\boxtimes_\calC \calN$ together with a
   $\calC$-balanced functor $\boxtimes_\calC\colon \calM\times \calN\to \calM
-  \boxtimes_\calC \calN$ such that for all $\kk$-linear categories
-  $\calL$, the functor $\boxtimes_\calC$
-  induces an equivalence of categories
+  \boxtimes_\calC \calN$ such that for all $\kk$-linear categories $\calL$, the
+  functor $\boxtimes_\calC$ induces an equivalence of categories
   $$
     \Bal_\calC(\calM\times \calN, \calL)\simeq
-    \Fun(\calM\boxtimes_\calC \calN, \calL)
+    \Fun(\calM\boxtimes_\calC \calN, \calL).
   $$
 \end{definition}
 It is easy to show that if such $\calM\boxtimes_\calC \calN$ exists, it is
@@ -525,10 +525,14 @@ This lemma can be found in \cite[Remark 3.7]{dsps-balanced}.
   tensor category $\vecf$.
 \end{theorem}
 This theorem is stated in this form in
-\cite[Theorem 2.2.18]{dsps-dualizable}.
+\cite[Theorem 2.2.18]{dsps-dualizable}. 
 
-\begin{remark}
-  In my opinion, the current state of this and related statements is somewhat
+Warning: in \cite{dsps-dualizable}, they use the opposite convention:
+1-morphisms $\calC\to\calD$ are finite linear $\calC$-$\calD$ bimodule
+categories (note the order).
+
+\begin{remark}\label{r:3cat-tens}
+  In our opinion, the current state of this and related statements is somewhat
   unsatisfactory. \cite[Theorem 2.2.18]{dsps-dualizable} does not give a
   proof; instead, they refer the reader to \cite{jfs}, where this statement
   seems to be stated in Example~8.10. That example does not state the theorem in
@@ -536,9 +540,9 @@ This theorem is stated in this form in
   thinking about tensor categories as algebras in a (suitably defined)
   2-category of $\kk$-linear categories, and provides a reference to yet another
   100-page paper where the theory of $E_n$ algebras in the setting of infinity
-  categories is discussed. I have no doubt that the result is correct, and
-  can be extracted from these papers, but I would much appreciate a
-  more direct proof.
+  categories is discussed. There is  no doubt that the result is correct, and
+  can be extracted from these papers, but a more direct proof would be much 
+  appreciated.
 \end{remark}
 
 

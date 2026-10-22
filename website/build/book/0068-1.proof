@@ -5,7 +5,7 @@
     <p>
       Similarly, (2)$\implies $(1) is immediate from the definition: if such a morphism $\Delta $ exists, then $A$ is a direct summand in the free $A^ e$-module $A\otimes A\simeq A^ e$. 
     <p>
-      Finally, (3) is just a rewriting of (2). 
+      Finally, (3) is just a rewriting of (2); the relation between these two statements is given by $E=\Delta (1)$. 
       <span class="qed">$\square$</span>
     </p>
 </article>

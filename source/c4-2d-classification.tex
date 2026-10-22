@@ -145,7 +145,7 @@ isomorphism, $M_i$ does not depend on the choice of $a_i$. We will refer to
 \eqref{e:morse_decomposition} as a
 \emph{Morse decomposition}\index{Morse decomposition} of a cobordism.
 
-In particular, for $n=2$, for an excellent Morse function $f$ each non-critical
+In particular, for $n=2$, for an excellent Morse function $f$, each non-critical
 level set is a smooth one-dimensional manifold (and thus a finite disjoint union
 of circles). Using the Morse lemma, it is easy to see that each connected
 elementary cobordism is isomorphic to one of the four cobordisms shown in
@@ -507,7 +507,7 @@ a cap), then the operator $Z(M)\colon \kk \to A$ does not depend on the choice
 of the isomorphism of $M$ with the standard cap; a similar result holds for the
 cup.
 
-If $M$ is a cobordism $S^1\sqcup S^1\to S^1$ which is isomorphic to the
+If $M$ is a cobordism $S^1\sqcup S^1\cob{} S^1$ which is isomorphic to the
 standard copants, there are just two isomorphisms up to isotopy; one is
 obtained from the other by composing with the diffeomorphism that interchanges
 the two circles that form the in-boundary. But since $m$ is symmetric as
@@ -553,14 +553,13 @@ $c_1<c_2$, for $s>0$, $c_1>c_2$, and for $s=0$, $c_1=c_2=c$. Choose some
 $a_0<c<a_1$ such that $[a_0,a_1]$ contains no other critical values, and
 consider the (non-elementary) cobordism $M=f_{0}^{-1}([a_0, a_1])$.
 
-Since operators of the form $X\otimes 1$ and $1\otimes Y$ commute anyway, if
-the points $p_1, p_2$ are in different connected components of the cobordism
-$M$, then the crossing move does not give any new conditions on
-$m, i, \Delta, \eps$.
-Therefore, we only need to consider the case when the two critical points $p_1,
-p_2$ are in the same connected component of the critical level set
-$S=f_0^{-1}(c)$. This immediately implies that each of the critical points is of
-index 1.
+Since operators of the form $X\otimes 1$ and $1\otimes Y$ commute
+automatically, if the points $p_1, p_2$ are in different connected components
+of the cobordism $M$, then the crossing move does not give any new conditions
+on $m, i, \Delta, \eps$. Therefore, we only need to consider the case when the
+two critical points $p_1, p_2$ are in the same connected component of the
+critical level set $S=f_0^{-1}(c)$. This immediately implies that each of the
+critical points is of index 1.
 
 The set $S$ is a smooth curve except at critical points, where $S$ looks like a
 coordinate cross; thus, $S$ is a graph with two 4-valent vertices $p_1$, $p_2$.
@@ -909,7 +908,7 @@ following theorem.
 A standard way to restate the above theorem is using the notion of a Frobenius
 algebra.
 \begin{definition}\label{d:frobenius}\index{Frobenius algebra}
-  A Frobenius algebra is a vector space $A$ over a field $\kk$ with two
+  A \emph{Frobenius algebra} is a vector space $A$ over a field $\kk$ with two
   structures:
   \begin{itemize}
     \item A structure of an associative algebra, with multiplication $m$ and

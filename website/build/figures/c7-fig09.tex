@@ -1,0 +1,19 @@
+\documentclass[border=3pt]{standalone}
+\input{figpre.tex}
+\begin{document}
+\begin{tikzpicture}
+   \begin{scope}
+      \node[morphism] (f) at (0,0) {\small$f$};
+      \draw (f)-- +(1,0) node[right] {\small$A$};
+      \draw (f.150)-- +(-1,0) node[left] {\small$B_1$};
+      \draw (f.210)-- +(-1.2,0) node[left] {\small$B_2$};
+   \end{scope}
+   \draw[->,2morphism] (0, -0.5)--(0,-1.5);
+   \begin{scope}[yshift = -2cm]
+      \node[morphism] (g) at (0,0) {\small$g$};
+      \draw (g)-- +(1,0) node[right] {\small$A$};
+      \draw (g.150)-- +(-1,0) node[left] {\small$B_1$};
+      \draw (g.210)-- +(-1.2,0) node[left] {\small$B_2$};
+   \end{scope}
+  \end{tikzpicture}
+\end{document}

@@ -147,12 +147,22 @@ to\wd0{\hss$\times$\hss}}\box0}
 \newcommand{\sss}{{\mathrm{ss}}}
 \newcommand{\tauzero}{\tau_{\leq 0}}
 \newcommand{\tauone}{\tau_{\leq 1}}
-\newcommand{\figscale}[2] 						%  used in figures for proof of 
+\newcommand{\figscale}[2] 						%  used in figures for proof of
 {\raisebox{-0.5\height}%							%  invariance of TV in chapter 19
 	{\includegraphics[scale=#1]{#2}}}
 \newcommand{\xxto}{\xrightarrow}            % long arrow, used in chapter 19
 \newcommand{\DD}{\dim(\calC)}      % dimension of category, use in chapter 19
 \newcommand{\ccc}[1]{\underset{\scriptstyle #1}{\bullet}} %used in chapter 19
+% The following four(ish) definitions intend to keep the manifold names
+% consistent across Chapters 12,19, 20 etc
+\newcommand{\OneManifold}{N} % We will denote a generic 1d manifold by N
+\newcommand{\TwoManifold}{M} % We will denote a generic 2d manifold by M
+\newcommand{\ThreeManifold}{Y} % We will denote a generic 3d manifold by Y
+\newcommand{\FourManifold}{X}
+\newcommand{\TwoCell}{F}  % F for face
+\newcommand{\Twocell}{f}  % Lowercase symbol is used in definition of TV invariant
+\newcommand{\ThreeCell}{B}  % B for ball
+\DeclareMathOperator{\TwoFunctor}{Z}  % In Kirillov-Balsam, 2d TV functor was denoted H, but we will use Z
 
 \DeclareMathOperator{\id}{id}
 \DeclareMathOperator{\tr}{tr}
@@ -161,8 +171,12 @@ to\wd0{\hss$\times$\hss}}\box0}
 \DeclareMathOperator{\Bal}{Bal}
 \DeclareMathOperator{\Diff}{Diff}
 \DeclareMathOperator{\Fun}{Fun}
-\DeclareMathOperator{\ev}{ev}
-\DeclareMathOperator{\coev}{coev}
+\newcommand{\ev}{\mathrm{ev}}
+\newcommand{\tev}{\widetilde{\ev}}
+
+\newcommand{\coev}{\mathrm{coev}}
+\newcommand{\tcoev}{\widetilde{\coev}}
+
 \DeclareMathOperator{\Bun}{Bun}
 \newcommand{\tBun}{\widetilde{\Bun}}
 \DeclareMathOperator{\Aut}{Aut}

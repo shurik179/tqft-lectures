@@ -143,8 +143,8 @@ famous Schur's lemma in representation theory.
   \begin{enumerate}
     \item If $X,Y\in \calA$ are simple objects, then any morphism
       $f\colon X\to Y$ is either zero or invertible.
-    \item If $\kk$ is algebraically closed, then for any non-zero
-      simple $X\in \calA$, $\Hom_\calA(X,X)=\kk$.
+    \item If $\kk$ is algebraically closed, then for any non-zero simple
+      $X\in \calA$ we have $\Hom_\calA(X,X)=\kk$.
   \end{enumerate}
 \end{lemma}
 As with the usual Schur's lemma, part 1 is trivial, and part 2 is immediate
@@ -183,8 +183,8 @@ we get the definition of a group).
 \end{theorem}
 It may seem obvious, but in fact it is not quite trivial; essentially it is the
 statement that if we construct a graph whose vertices correspond to different
-expressions written above, and edges to applications of the associativity and
-unit relations, then this graph is connected.
+expressions written above, and edges correspond to applications of the
+associativity and unit relations, then this graph is connected.
 
 If we only include $a_1, \dots, a_n$ but no 1's, then such expressions are
 naturally described by planar binary trees. For example, the bracketings $((a_1
@@ -197,6 +197,9 @@ a_2)a_3) a_4$ and $(a_1 a_2)(a_3 a_4)$ correspond to the trees below:
   %%%%% ((12)(3 4)
   \includegraphics{figures/c2-fig02.svg}
 \end{center}
+In particular, this implies that the number of such bracketings is given by the
+famous Catalan numbers.
+
 Adding ones requires a minor modification, adding appropriately
 colored leaves to the tree.
 
@@ -249,20 +252,6 @@ conditions, as suggested by Convention~\ref{conv:canonical}.
       \begin{equation}\label{e:pentagon}\includegraphics{figures/c2-fig04.svg}\end{equation}
       (all arrows are given by the associativity isomorphism $\al$, tensored
       with identity morphisms where necessary.)
-%      \begin{equation}\label{e:pentagon}
-%        \begin{tikzcd}[column sep=huge,row sep=large]
-%          ((A\otimes B)\otimes C)\otimes D
-%          \arrow[r,"\alpha_{A,B,C}\otimes \mathrm{id}_D"]
-%          \arrow[d,"\alpha_{A\otimes B,C,D}"']
-%          & (A\otimes (B\otimes C))\otimes D
-%          \arrow[r,"\alpha_{A,B\otimes C,D}"]
-%          & A\otimes((B\otimes C)\otimes D)
-%          \arrow[d,"\mathrm{id}_A\otimes \alpha_{B,C,D}"] \\
-%          (A\otimes B)\otimes(C\otimes D)
-%          \arrow[rr,"\alpha_{A,B,C\otimes D}"']
-%          && A\otimes(B\otimes(C\otimes D))
-%        \end{tikzcd}
-%      \end{equation}
 
   \end{enumerate}
 \end{definition}
@@ -449,7 +438,20 @@ is connected.
   2.6]{etingof-fusion}).
 \end{exercise}
 
-
+\begin{remark}\label{r:fusion}
+  If $\calA$ is a semisimple locally finite $\kk$-linear monoidal category, with
+  simple objects $X_i$, $i\in I$, then tensor product allows us to define
+  structure constants $N_{ij}^k$ by
+  $$
+    X_i \otimes X_j \simeq \bigoplus_k N_{ij}^k X_k
+  $$
+  (in physics, these formulas are sometimes called \emph{fusion
+  rules}\index{fusion rules}). However, as \ecref{ec:twisted-group-cat} shows,
+  fusion coefficients $N_{ij}^k$ are not enough to define the monoidal structure
+  on $\calA$. Indeed, for $\vect_G^\om$ the fusion coefficients are the same as
+  for $\vect_G$, but in general, these two categories are not monoidally
+  equivalent.
+\end{remark}
 
 We can restate Mac Lane's coherence theorem as follows.
 \begin{theorem}\label{t:strictify}
@@ -472,6 +474,11 @@ We can restate Mac Lane's coherence theorem as follows.
   \label{f:graphical-morphism}
 \end{figure}
 \end{convention}
+
+Note that at the moment, these diagrams are just for illustration purposes, to
+make it easier to follow algebraic proofs. We will later discuss that in fact,
+one can prove algebraic results by manipulating diagrams; see
+\seref{s:graphical}.
 
 
 
@@ -648,8 +655,8 @@ The following example provides the motivation for this definition.
   requiring that for any $v\in V, f\in V^*$, we have
   \begin{equation}
    \begin{aligned}
-    \sum \<v^i, v\>v_i &= v\\
-    \sum \<f, v_i\>v^i &= f
+    \sum \<v^i, v\>v_i &= v,\\
+    \sum \<f, v_i\>v^i &= f.
    \end{aligned}
   \end{equation}
 \end{example}
@@ -657,19 +664,26 @@ The following example provides the motivation for this definition.
 \begin{lemma}\label{l:rigidity_vect}
   A vector space $V$, considered as an object in the monoidal category $\vect$,
   has a left dual if and only if it is finite-dimensional. In this case, the
-  left dual is given by $V^*$, with evaluation and coevaluation defined as in
-  \exref{x:dual-vector}.
+  left dual is given by the dual vector space $V^*$, with evaluation and
+  coevaluation defined as in \exref{x:dual-vector}.
 \end{lemma}
+Indeed, if $V$ has a left dual $W$, introduce $v_i\in V$, $w_i \in W$ by
+$\coev(1)=\sum v_i \otimes w_i \in V\otimes W$. Note that it must be a finite
+sum, by the definition of tensor product. Thus, the rigidity equation
+$\sum \<w_i, v\>v_i = v$, where $\<\, , \,\>$ is the evaluation map
+$\ev\colon W\otimes V\to \kk$, implies that $V$ is finite-dimensional.
+Conversely, if $V$ is finite-dimensional, then \exref{x:dual-vector} shows that
+it has a dual.
 
 We now return to dual objects in arbitrary monoidal categories.
 
 It turns out that the right dual, if it exists, is unique up to a unique
 isomorphism.
 \begin{theorem}\label{t:dual_unique1}
-  Let $(A, B, \ev, \coev)$ and $(A,B', \ev', \coev')$ be two dual pairs with
-  the same $A$. Then there exists a unique morphism $\ph\colon B\to B'$ such
-  that $\ev = \ev' \circ (1_A\otimes \ph)$, $\coev' =(\ph\otimes 1_A) \coev$.
-  Moreover, $\ph$ is invertible. 
+  Let $(A, B, \ev, \coev)$ and $(A,B', \ev', \coev')$ be two dual pairs with the
+  same $A$. Then there exists a unique morphism $\ph\colon B\to B'$ such that
+  $\ev = \ev' \circ (1_A\otimes \ph)$, $\coev' =(\ph\otimes 1_A) \coev$.
+  Moreover, $\ph$ is invertible.
 \end{theorem}
 The proof is a standard snake-diagram argument: the required $\ph$ is given by
 the composition
@@ -691,8 +705,6 @@ and coevaluation morphisms become
   \end{aligned}
 \end{equation}
 
-Clearly, in a symmetric monoidal
-category, the left dual is also a right dual.
 
 \begin{definition}\label{d:rigid}
   An object $A$ in a monoidal category $\calC$ is
@@ -702,6 +714,16 @@ category, the left dual is also a right dual.
   A monoidal category is \emph{rigid}\index{monoidal category!rigid}
   if every object is rigid.
 \end{definition}
+
+\begin{remark}\label{r:left-right-duals}
+  Note that in general, even if an object $A$ has both left and right duals,
+  there is no reason to expect that they are equal (or even isomorphic). A
+  notable exception is the case of symmetric monoidal categories, where one has
+  a canonical isomorphism between left and right duals. More generally,
+  categories with an isomorphism between left and right duals are called
+  \emph{pivotal}; we will study them in detail later (see \deref{d:pivotal},
+  \chref{c:spherical}).
+\end{remark}
 
 \begin{example}\label{x:vector-rigid}
   By \leref{l:rigidity_vect}, a vector space $V$ is rigid as an object of

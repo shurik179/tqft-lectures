@@ -8,10 +8,10 @@ A vector space $V_+=Z(\bullet ^+)$
 A vector space $V_-=Z(\bullet ^-)$ 
 </p>
 </li><li><p>
-A linear map $\operatorname{ev}= Z(\cup )\colon V_+\otimes V_-\to \mathbf{k}$ 
+A linear map $\mathrm{ev}= Z(\cup )\colon V_+\otimes V_-\to \mathbf{k}$ 
 </p>
 </li><li><p>
-A linear map $\operatorname{coev}= Z(\cap )\colon \mathbf{k}\to V_-\otimes V_+$ 
+A linear map $\mathrm{coev}= Z(\cap )\colon \mathbf{k}\to V_-\otimes V_+$ 
 </p>
 </li>
 </ul></p>

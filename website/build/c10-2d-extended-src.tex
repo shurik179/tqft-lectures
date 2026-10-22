@@ -17,7 +17,7 @@ specified later), subject to appropriate gluing laws.
 
 As mentioned before, the natural language for this is the language of (weak)
 2-categories: the 0-, 1-, and 2-dimensional manifolds and bordisms form a
-2-category, which we will denote by $\Bord_2$; this category has a natural
+2-category, which we will denote by $\Bord_2$; this 2-category has a natural
 symmetric monoidal structure, given by disjoint union. Thus, we give the
 following preliminary definition.
 
@@ -48,15 +48,15 @@ functions on $X$.%FIXME
 \begin{definition}\label{d:manifold-corners}\index{manifold!with corners}
   An $n$-dimensional manifold with corners is a topological space $M$ with a
   subsheaf $\calF\subset \mathscr{C}_M$ such that for each point $x\in M$ there
-  exists a homeomorphism of a neighborhood of $x$ in $M$ and a neighborhood of
-  $0$ in
+  exists a homeomorphism between a neighborhood of $x$ in $M$ and a neighborhood
+  of $0$ in
   $$
     \R_+^p\times \R^{n-p}
   $$
-  which identifies the sheaf $\calF$ with the sheaf of smooth functions
-  on $\R_+^p\times \R^{n-p}$ (we call a function on $\R_+^p\times
-  \R^{n-p}$ smooth if it is a restriction of a
-  smooth function on $\R^n$).
+  which identifies $x\leftrightarrow 0$ and identifies the sheaf $\calF$ with
+  the sheaf of smooth functions on $\R_+^p\times \R^{n-p}$ (we call a function
+  on $\R_+^p\times \R^{n-p}$ smooth if it is a restriction of a smooth function
+  on $\R^n$).
 \end{definition}
 It is easy to show that the number $p$ is well-defined: for different $p$,
 the sets $\R_+^p\times \R^{n-p}$ are not diffeomorphic. We will call this
@@ -68,10 +68,9 @@ is the codimension-$p$ stratum of the boundary. In particular, we will call
 connected components of $\del^{(1)}M$ \emph{faces}.
 
 For technical reasons, we will impose an additional requirement that each point
-$x\in M$ of index $p$ lies in the closure of exactly $p$ \textbf{different} faces;
-thus,
-we do not allow a face to ``intersect itself''. Following
-\cite{schommer-pries}, we call such a manifold ``manifold with faces''.
+$x\in M$ of index $p$ lies in the closure of exactly $p$ \textbf{different}
+faces; thus, we do not allow a face to ``intersect itself''. Following
+\cite{schommer-pries}, we call such a manifold a ``manifold with faces''.
 
 Using this, we can give a definition of a 2-cobordism.
 
@@ -89,7 +88,8 @@ Using this, we can give a definition of a 2-cobordism.
       denote by $\del_h S$ the union of closures of horizontal faces,
       and similarly for vertical faces.
     \item An isomorphism $g\colon \ov{W_0}\sqcup W_1\to \del_h S$.
-    \item An isomorphism $f\colon (Y_0\times I) \sqcup (Y_1\times I)\to \del_v S$.
+    \item An isomorphism $f\colon (Y_0\times I) \sqcup (Y_1\times I)\to \del_v
+      S$.
   \end{itemize}
   These isomorphisms must agree with the isomorphisms
   $\ov{Y_0}\sqcup Y_1\isoto \del W_i$ in the obvious way.
@@ -122,8 +122,8 @@ Using this, we can give a definition of a 2-cobordism.
   % left
   \draw (-0.5, 2.8) -- (-0.5, 2) (-0.6, 3) -- (-0.6, 2.2);
   \filldraw (-1, 2.4) circle (1pt) (-1.1, 2.6) circle (1pt);
-  \node at (-1.5, 2.5) {$Y_0$};
-  \node at (-0.5,1.75) {$Y_0 \times I$};
+  \node at (-1.5, 2.5) {$Y_1$};
+  \node at (-0.5,1.75) {$Y_1 \times I$};
   \node at (-0.25, 2.5) {$\rightarrow$};
   \draw [->] (-1.05, 2.75) to [out=90, in = 180] (-0.5, 3.4);
   \draw [->] (-1.05, 2.25) to [out=270, in = 180] (-0.5, 1.35);
@@ -131,8 +131,8 @@ Using this, we can give a definition of a 2-cobordism.
   % right
   \draw (1.6, 2.8) -- (1.6, 2) (1.5, 3) -- (1.5, 2.2);
   \filldraw (2.1, 2.4) circle (1pt) (2, 2.6) circle (1pt);
-  \node at (2.5, 2.5) {$Y_1$};
-  \node at (1.5,1.75) {$Y_1 \times I$};
+  \node at (2.5, 2.5) {$Y_0$};
+  \node at (1.5,1.75) {$Y_0 \times I$};
   \node at (1.25, 2.5) {$\leftarrow$};
   \draw [->] (2.05, 2.75) to [out=90, in=0] (1.5,3.4);
   \draw [->] (2.05, 2.25) to [out=270, in=0] (1.5,1.35);
@@ -166,16 +166,16 @@ However, horizontal composition is much trickier. Recall that for two
 1-cobordisms $W_1$, $W_0$, the smooth structure on the glued 1-manifold
 $W_0\cup_{Y_1} W_1$ is not unique. It was not a problem for a 1-d TQFT, where
 1-morphisms are isomorphism classes of cobordisms; however, to define extended
-2d TQFT, we need to define 2-cobordism between 1-morphisms, and for that we
+2d TQFT, we need to define 2-cobordisms between 1-morphisms, and for that we
 need actual 1-cobordisms, not isomorphism classes.
 
 There are two ways to deal with it. One can just randomly choose a smooth
-structure on any result of gluing $W_0\cup_{Y_1} W_1$, using the axiom of choice;
-this makes composition not strictly associative but only associative up to
-isomorphism of 1-cobordisms (as is expected in a weak 2-category), but luckily
-creates no other issues. The other, less arbitrary, approach is to add more
-structure to 1-cobordisms --- collars or a similar data; in
-\cite{schommer-pries}, he uses a structure he calls ``halo''. Both of these
+structure on any result of gluing $W_0\cup_{Y_1} W_1$, using the axiom of
+choice; this makes composition not strictly associative but only associative up
+to isomorphism of 1-cobordisms (as is expected in a weak 2-category), but
+luckily creates no other issues. The other, less arbitrary, approach is to add
+more structure to 1-cobordisms --- collars or similar data; Schommer-Pries
+\cite{schommer-pries} uses a structure he calls a ``halo''. Both of these
 approaches give a weak 2-category, and in fact they give equivalent
 2-categories, see \cite[Proposition 3.40]{schommer-pries}.
 
@@ -188,7 +188,7 @@ We do not give details of either of these constructions, referring the reader to
   structure of a symmetric monoidal 2-category, with tensor product given
   by disjoint union.
 \end{theorem}
-This seems obvious, but remarkably, requires some machinery to do carefully.
+This seems obvious but, remarkably, it requires some machinery to do carefully.
 See \cite{shulman}, \cite[Section 3.1.4]{schommer-pries}.
 
 %%%%%%%%%%%%%%
@@ -353,7 +353,7 @@ approaches later.
 %\end{figure}
 
 \begin{theorem}\label{t:bord2-generators}
-  The 2-category $\Bord_2$ has the following generators
+  The 2-category $\Bord_2$ has the following generators:
 \begin{align*}
   \text{0d generators:}& \qquad
   \begin{tikzpicture}
@@ -367,9 +367,9 @@ approaches later.
       \draw (-6.6, -.5) -- (-6.5, -.5) arc (90: -90: 0.3cm and 0.1cm);
       \draw (-5.5, -.5) arc (90: 270: 0.3cm and 0.1cm) -- (-5.4, -.7);
       \node[scale=0.7] at (-6.8, -.5) {$+$};
-      \node at (-6.7, -.7) {-};
+      \node[scale=0.7] at (-6.7, -.7) {$-$};
       \node[scale=0.7] at (-5.3, -.5) {$+$};
-      \node at (-5.2, -.7) {-};
+      \node[scale=0.7] at (-5.2, -.7) {$-$};
   \end{tikzpicture}\\
   \text{2d generators: cusps}& \qquad
   \begin{tikzpicture}[cobheight=0.8cm]
@@ -542,7 +542,7 @@ flip relation is shown in \firef{f:cusp-flip}.
       \draw (0,-3.6) -- +(2.5,0);
     \end{scope}
   \end{tikzpicture}
-  \caption{Alternative presentation of cusp flip relation. Each side is a
+  \caption{Alternative presentation of the cusp flip relation. Each side is a
     sequence of horizontal slices of the 2-cobordisms, each arrow is an
     elementary 2-morphism. Red highlight shows the area where the next move will
     be applied.}
@@ -575,7 +575,13 @@ corresponding to left and right elbows.
 
 Note that since the target category $\calC$ is a symmetric monoidal 2-category,
 we can switch the order of tensor product, e.g., considering $\ev$ as a morphism
-$B\otimes A\to \one$.
+$B\otimes A\to \one$. As in \seref{s:serre}, we will use notation with tilde for
+the switched version:
+
+\begin{align*}
+  \tev&=\ev\circ c_{B,A}\colon B\otimes A\to \one\\
+  \tcoev&=c_{B,A}\circ \coev\colon \one \to A\otimes B.
+\end{align*}
 
 \textbf{Step 2}: cusps, cusp relations, and swallowtail relations
 
@@ -588,13 +594,14 @@ $$
   \be'& \colon 1_{B}\to z_B
 \end{aligned}
 $$
-where $z_A, z_B$ are zigzag 1-morphisms:
+where $z_A, z_B$ are zigzag 1-morphisms (as before, 1-morphisms go from right to
+left, and tensor product goes back to front):
 \begin{equation}\label{e:zigzag-zazb}
   \begin{aligned}
     z_A&=Z\Bigl( \begin{tikzpicture}[baseline=-0.25cm]
-                  \pic {zigzag1};
-                  \node[scale=0.7] at (-0.2, 0) {$A$};
-                  \node[scale=0.7] at (1.4, -0.4) {$A$};
+                  \pic {zigzag2};
+                  \node[scale=0.7] at (0.2, 0) {$A$};
+                  \node[scale=0.7] at (-1.4, -0.4) {$A$};
                  \end{tikzpicture}
             \Bigr)
             =\bigl(
@@ -612,10 +619,10 @@ where $z_A, z_B$ are zigzag 1-morphisms:
             \colon B\to B
     \end{aligned}
 \end{equation}
-(compare with \seref{s:coherent-dual-pair}).
-Cusp relations are equivalent to the statement that $\al'$ is the inverse of $\al$,
-and $\be'$ is the inverse of $\be$, so we do not need to specify $\al', \be'$;
-instead, we just need to require that $\al, \be$ are isomorphisms.
+(compare with \seref{s:coherent-dual-pair}). Cusp relations are equivalent to
+the statement that $\al'$ is the inverse of $\al$, and $\be'$ is the inverse of
+$\be$, so we do not need to specify $\al', \be'$; instead, we just need to
+require that $\al, \be$ are isomorphisms.
 
 Finally, the swallowtail relations are exactly relations
 \eqref{e:swallowtail1}, \eqref{e:swallowtail2}.
@@ -623,13 +630,13 @@ Finally, the swallowtail relations are exactly relations
 Thus, summarizing, we see that the data of Steps 1 and 2 is equivalent to a
 choice of a coherent dual pair in $\calC$ (see \deref{d:coherent-dual-pair}). As
 discussed in \seref{s:coherent-dual-pair}, such a pair is essentially uniquely
-determined by $A$; thus, Steps 1 and 2 are equivalent to choosing a rigid
-object $A\in \calC$. We will denote by $B=A^*$ the dual object.
+determined by $A$; thus, Steps 1 and 2 are equivalent to choosing a rigid object
+$A\in \calC$. We will denote by $B={}^*A$ the dual object.
 
 Note that the data above is already enough to define the value of $Z$ on the
 circle, which we will denote by $\ddim A$:
 $$
-  \ddim A = Z(S^1)= \ev \circ \coev \colon \one \to \one
+  \ddim A = Z(S^1)= \ev \circ \tcoev \colon \one \to \one
 $$
 (in a 1d TQFT, it would be a number; in a 2d extended TQFT, it is a
 1-morphism $\one \to \one$).
@@ -643,8 +650,8 @@ Let us begin with the cup and the reverse saddle. They give us 2-morphisms
 \begin{equation}\label{e:adj-plus}
   \begin{aligned}
     \eta_+= Z\bigl(\tinyrevsaddle\bigr)&\colon 1_{A\otimes B}
-             \to \coev\circ \ev,\\[5pt]
-    \eps_+= Z(\tinycup) & \colon \ev \circ \coev \to 1_{\one}.
+             \to \tcoev\circ \ev,\\[5pt]
+    \eps_+= Z(\tinycup) & \colon \ev \circ \tcoev \to 1_{\one}.
   \end{aligned}
 \end{equation}
 
@@ -653,83 +660,215 @@ Let us begin with the cup and the reverse saddle. They give us 2-morphisms
 \begin{lemma}\label{l:morse-cup-saddle}
   The Morse relations involving cup and reverse saddle are equivalent to the
   requirement that $\eta_+$, $\eps_+$ are the unit and the counit of adjunction
-  $\coev \dashv \ev$.
+  $\ev \dashv \tcoev$.
 \end{lemma}
 The proof is left to the reader as an exercise.
 
 Similarly, the cap and the saddle give us 2-morphisms
 \begin{equation}\label{e:adj-minus}
   \begin{aligned}
-    \eta_-= Z(\tinycap)&\colon 1_{\one} \to \ev\circ \coev,\\
-    \eps_-= Z\bigl(\tinysaddle\bigr) & \colon \coev \circ \ev
+    \eta_-= Z(\tinycap)&\colon 1_{\one} \to \ev\circ \tcoev,\\
+    \eps_-= Z\bigl(\tinysaddle\bigr) & \colon \tcoev \circ \ev
                                         \to 1_{A\otimes B}.
   \end{aligned}
 \end{equation}
 and the Morse relations involving them are equivalent to the requirement that
-$\eta_-$, $\eps_-$ are the unit and the counit of adjunction $\ev \dashv \coev$.
-
-Following \cite{pstragowski}, we will call a collection of data
-$(A, B, \ev, \coev, \al, \be, \eta_\pm, \eps_\pm)$, where
-$(A, B, \ev, \coev, \al, \be)$ is a coherent dual pair, and
-$\eta_\pm, \eps_\pm$ are unit and counit of adjunctions
-$\ev\dashv \coev$, $\coev \dashv \ev$, a
-\emph{fully dual pair}\index{dual pair!fully dual pair}.
+$\eta_-$, $\eps_-$ are the unit and the counit of adjunction
+$\tcoev \dashv \ev$.
 
 
-Finally, the cusp flip relation gives a consistency relation between them
-(note that it involves a saddle and reverse saddle, i.e., $\eps_-$ and $\eta_+$).
-This can be written algebraically, which we skip, referring the reader to
-\cite[Section 3.2]{pstragowski} (Note that in that paper, he considers a more
-general situation: he requires that $\ev$ has both right and left adjoints, but
-does not require that both of them are given by $\ev$. This is more suited to
-the study of the framed extended theory, as opposed to the oriented one we are
-considering.)
 
-As in \cite{pstragowski}, we will call a fully dual pair \emph{coherent}
-if it additionally satisfies the cusp flip relation.
+Finally, the cusp flip relation gives a consistency relation between them (note
+that it involves a saddle and a reverse saddle, i.e., $\eps_-$ and $\eta_+$).
+Using \firef{f:cusp-flip}, we can rewrite it algebraically as follows. Label by
+$B$ the strand that runs across the top slice of each side of
+\firef{f:cusp-flip}, and read each slice from right to left, listing its strands
+from top to bottom. Then every slice is a 1-morphism $B\to B\otimes A\otimes B$.
+We leave it to the reader to check that the cusp flip relation is then the
+following equality of 2-morphisms:
+\begin{equation}\label{e:cusp-flip-alg}
+\begin{aligned}
+  &\begin{tikzpicture}[vcenter]
+    \node (x) at (3,0) {$B$};
+    \node (y) at (0,0) {$B\otimes A\otimes B$};
+    % 1-morphisms
+    \draw[->, thick, bend left=35] (x) to
+                  node[below, scale=0.8] {$\coev\otimes 1_B$} (y);
+    \draw[->, thick, bend right=35] (x) to
+                  node[above,scale=0.8] {$1_B\otimes\tcoev$} (y);
+    % 2-morphism as a double arrow between the 1-morphisms
+    \draw[line width=0.6pt, double distance=1.5pt,->] (1.5,0.25) -- (1.5,-0.25)
+    node[midway, right] {$\Phi$};
+  \end{tikzpicture}
+  =
+  \begin{tikzpicture}[vcenter]
+    \node (x) at (3,0) {$B$};
+    \node (y) at (0,0) {$B\otimes A\otimes B$};
+    % 1-morphisms
+    \draw[->, thick, bend left=35] (x) to
+                  node[below, scale=0.8] {$\coev\otimes 1_B$} (y);
+    \draw[->, thick, bend right=35] (x) to
+                  node[above,scale=0.8] {$1_B\otimes\tcoev$} (y);
+    % 2-morphism as a double arrow between the 1-morphisms
+    \draw[line width=0.6pt, double distance=1.5pt,->] (1.5,0.25) -- (1.5,-0.25)
+    node[midway, right] {$\Psi$};
+  \end{tikzpicture}\\
+  &\qquad \Phi =\bigl((1_B\otimes\eps_-)\circ 1\bigr)
+                \bigl(1\circ\be^{-1}\bigr)\\
+  &\qquad \Psi = \bigl(1\circ\tilde\be\bigr)
+                 \bigl((\tilde\eta_+\otimes 1_B)\circ  1\bigr)
+\end{aligned}
+\end{equation}
+where $\tilde \eta_+$ is the switched version of $\eta_+$:
+$$
+  \tilde\eta_+\colon 1_{B\otimes A}\simeq c_{A,B}\circ c_{B,A}
+  \xto{1\circ\eta_+\circ 1}c_{A,B}\circ(\tcoev\circ\ev)\circ c_{B,A}
+  \simeq\coev\circ\tev.
+$$
+Similarly, $\tilde \be\colon \tilde z_B\to 1_B$ is the switched version of
+$\be$. Geometrically, $\tilde\eta_+$ and $\tilde\be$ are the values of $Z$ on
+the reverse saddle and the cusp with the opposite orientation; compare ``+
+permutations'' in \firef{f:bord2-relations}.
+
+
+
+% the top slice is $1_B\otimes\tcoev$, and the bottom
+%one is $\coev\otimes 1_B$. The left-hand side of \firef{f:cusp-flip} is the
+%2-morphism
+%\begin{align*}
+%  1_B\otimes\tcoev&\xto{1\circ\be^{-1}}(1_B\otimes\tcoev)\circ z_B
+%  =\bigl(1_B\otimes(\tcoev\circ\ev)\bigr)\circ(\coev\otimes 1_B)\\
+%  &\xto{(1_B\otimes\eps_-)\circ 1}\coev\otimes 1_B.
+%\end{align*}
+%The cusp creates the zigzag $z_B=(1_B\otimes\ev)\circ(\coev\otimes 1_B)$, and
+%then the saddle $\eps_-$ is applied to $\tcoev\circ\ev$. The right-hand side is
+%the 2-morphism
+%\begin{align*}
+%  1_B\otimes\tcoev&\xto{(\tilde\eta_+\otimes 1_B)\circ 1}
+%  \bigl((\coev\circ\tev)\otimes 1_B\bigr)\circ(1_B\otimes\tcoev)
+%  =(\coev\otimes 1_B)\circ\tilde z_B\\
+%  &\xto{1\circ\tilde\be}\coev\otimes 1_B.
+%\end{align*}
+%Here the reverse saddle acts on two strands labeled $B$, $A$ (in this order),
+%so
+%it is the switched version of $\eta_+$:
+%$$
+%  \tilde\eta_+\colon 1_{B\otimes A}\simeq c_{A,B}\circ c_{B,A}
+%  \xto{1\circ\eta_+\circ 1}c_{A,B}\circ(\tcoev\circ\ev)\circ c_{B,A}
+%  \simeq\coev\circ\tev.
+%$$
+%Similarly, $\tilde z_B=(\tev\otimes 1_B)\circ(1_B\otimes\tcoev)$ is the zigzag
+%of the switched dual pair $(B,A,\tev,\tcoev)$. Let $\rho$ be the symmetry of
+%$B\otimes A\otimes B$ reversing the order of the factors. Then
+%$$
+%  \tev\otimes 1_B\simeq(1_B\otimes\ev)\circ\rho,\qquad
+%  1_B\otimes\tcoev\simeq\rho\circ(\coev\otimes 1_B),
+%$$
+%and $\rho\circ\rho\simeq 1$, which gives an isomorphism $\tilde z_B\simeq z_B$.
+%We let $\tilde\be$ be the composite $\tilde z_B\simeq z_B\xto{\be}1_B$.
+%(Geometrically, $\tilde\eta_+$ and $\tilde\be$ are the values of $Z$ on the
+%reverse saddle and the cusp with the opposite orientation; compare ``+
+%permutations'' in \firef{f:bord2-relations}.)
+%
+%The cusp flip relation is the equality of these two 2-morphisms:
+%\begin{equation}\label{e:cusp-flip}
+%  \bigl((1_B\otimes\eps_-)\circ 1\bigr)\bigl(1\circ\be^{-1}\bigr)
+%  =\bigl(1\circ\tilde\be\bigr)\bigl((\tilde\eta_+\otimes 1_B)\circ 1\bigr)
+%  \colon 1_B\otimes\tcoev\to\coev\otimes 1_B.
+%\end{equation}
+As usual, we suppress the associativity and unit isomorphisms, as well as
+isomorphisms such as $(1_B\otimes\tcoev)\circ(1_B\otimes\ev)\simeq
+1_B\otimes(\tcoev\circ\ev)$. The other versions of the relation (mirror images,
+opposite orientations) can be written in the same way. In $\Alg$, the cusp flip
+relation says that $\eps_-$ and $\eta_+$ are given by the same element of
+$A\otimes A$; see \leref{l:cusp-flip}.
+
+
+
+Following \cite{pstragowski}, we give the following definition.
+\begin{definition}
+  Let $\calC$ be a symmetric monoidal weak 2-category. A \emph{fully
+  coherent dual pair}\index{dual pair!fully dual pair} is the following
+  collection of data:
+  \begin{itemize}
+    \item A coherent dual pair $(A, B, \ev, \coev, \al, \be)$ (see
+      \deref{d:coherent-dual-pair}).
+    \item 2-morphisms
+    \begin{align*}
+      \eta_+\colon&1_{A\otimes B}\to \tcoev \circ \ev\\
+      \eps_+\colon&\ev\circ \tcoev \to 1_\one\\
+      \eta_-\colon&1_\one\to \ev\circ\tcoev\\
+      \eps_-\colon&\tcoev\circ \ev\to 1_{A\otimes B}
+    \end{align*}
+     such that $(\eta_+, \eps_+)$ are the unit and the counit of adjunction
+     $\ev\dashv \tcoev$, and $(\eta_-, \eps_-)$ are the unit and the counit of
+     adjunction $\tcoev\dashv \ev$, which also satisfy the cusp flip
+     relation \eqref{e:cusp-flip-alg}.
+   \end{itemize}
+\end{definition}
+\begin{remark}\label{r:pstragowsky}
+  Note that our definition is more resrictive than that of
+  \cite[Definition 3.12]{pstragowski}. Namely, he considers a more general
+  situation: he requires that $\ev$ has both right and left adjoints, but does
+  not require that both of them are given by $\tcoev$. This is more suited to
+  the study of the framed extended theory, as opposed to the oriented one we
+  are considering. Our definition is equivalent to his with additional
+  requirement that the Serre automorphism is trivialized: $S_A\simeq 1_A$.
+  Our cusp flip relations correspond to his cusp-counit composite realtions.
+\end{remark}
 
 This gives the following theorem.
 
 \begin{theorem}\label{t:2d-etqft-classification1}
   An extended 2d TQFT $Z\colon \Bord_2\to \calC$ is equivalent to the
-  data of a coherent fully dual pair
+  data of a fully coherent dual pair
   $(A, B, \ev, \coev, \al, \be, \eta_\pm, \eps_\pm)$ in $\calC$.
 \end{theorem}
 
-However, this can be simplified. We have already discussed that the
-coherent dual pair $(A, B, \ev, \coev, \al, \be)$ is essentially
-uniquely determined by $A$, which must be dualizable, i.e., have a
-dual in $h\calC$. Similarly, one can show that if a fully dual pair exists,
-then one can make it coherent by modifying one of the counits and keeping
-the rest of the data intact (see \cite[Theorem 3.16]{pstragowski}). Thus, we
-get the following statement.
+However, this can be simplified. We have already discussed that the coherent
+dual pair $(A, B, \ev, \coev, \al, \be)$ is essentially uniquely determined by
+$A$, which must be dualizable, i.e., have a dual in $h\calC$. Similarly, one
+can deal with the cusp flip relatins: if we have all the data as in the
+definition of a fully coherent  dual pair, but without the cusp flip relation,
+then we can make it satisfy the cusp flip relations by  modifying one of the
+counits and keeping the rest of the data intact (see
+\cite[Theorem 3.16]{pstragowski}). Thus, we get the following statement.
 
 \begin{theorem}\label{t:2d-etqft-classification2}
   An extended 2d TQFT $Z\colon \Bord_2\to \calC$ is equivalent to the
   following data:
   \begin{itemize}
-    \item A dualizable object $A=Z(\bullet^+)$ in $\calC$. We denote by
-    $A^*$ the dual object and by $\ev, \coev$ the corresponding evaluation
-    and coevaluation morphisms
-    \textup{(}as discussed before, they are essentially unique\textup{)}.
-    \item Adjunction data for $\ev\dashv \coev$.
+    \item A fully dualizable object $A=Z(\bullet^+)$ in $\calC$. We denote by
+    ${}^*A$ the dual object and by $\ev, \coev$ the corresponding evaluation and
+    coevaluation morphisms \textup{(}as discussed before, they are essentially
+    unique\textup{)}.
+    \item Adjunction data for $\ev\dashv \tcoev$.
   \end{itemize}
-  such that in addition, $\ev$ is also the right adjoint of $\coev$:
-   $\coev \dashv \ev$.
+  such that in addition, $\ev$ is also the right adjoint of $\tcoev$:
+   $\tcoev \dashv \ev$.
 \end{theorem}
 
-Note that the adjunction unit and counit for $\coev \dashv \ev$ are not
-part of the required data: we just need to know that they exist.
+Note that the adjunction unit and counit for $\tcoev \dashv \ev$ are not part
+of the required data: we just need to know that they exist (and then the cusp
+flip relation can be used to choose them uniquely).
+
+Recalling the definition of a Calabi--Yau object (\deref{d:calabi-yau}), we
+see that we can rewrite this theorem even more compactly.
+
+\begin{theorem}\label{t:2d-etqft-classification3}
+  An extended 2d TQFT $Z\colon \Bord_2\to \calC$ is equivalent to a choice of
+  a Calabi--Yau object $A=Z(\bullet^+)$ in $\calC$.
+\end{theorem}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Extended TQFTs with values in $\Alg$}\label{s:extended-alg}
 
-As a special case of the general theory above, let us describe the 2d
-extended TQFTs with values in the 2-category $\Alg$ defined in
-\exref{x:alg}. Recall that objects of that category are associative
-algebras over $\kk$, and 1-morphisms are bimodules; monoidal structure is
-given by the usual tensor product of algebras.
+As a special case of the general theory above, let us describe the 2d extended
+TQFTs with values in the 2-category $\Alg$ defined in \exref{x:alg}. Recall that
+objects of this 2-category are associative algebras over $\kk$, and 1-morphisms
+are bimodules; monoidal structure is given by the usual tensor product of
+algebras.
 
 For simplicity, in the remainder of this section we assume that the ground
 field $\kk$ has characteristic zero.
@@ -741,15 +880,15 @@ extended 2d TQFT $Z\colon \Bord_2\to \calC$, we need the following data:
   \item A coherent dual pair $(A,B, \ev, \coev, \al, \be)$, where
   $A=Z(\bullet^+)$
 
-  \item Adjunction data for $\ev\dashv \coev$, $\coev\dashv \ev$, i.e.,
+  \item Adjunction data for $\ev\dashv \tcoev$, $\tcoev\dashv \ev$, i.e.,
   2-morphisms
   \begin{align*}
-    \eps_+ & = Z(\tinycup)\colon \ev\circ \coev \to 1_{\one}\\
+    \eps_+ & = Z(\tinycup)\colon \ev\circ \tcoev \to 1_{\one}\\
     \eta_+ &= Z\bigl(\tinyrevsaddle \,\bigr)\colon
-    1_{A\otimes B} \to \coev\circ \ev \\
+    1_{A\otimes B} \to \tcoev\circ \ev \\
     \eps_- & = Z\bigl(\tinysaddle\, \bigr)\colon
-    \coev\circ \ev \to 1_{A\otimes B}\\
-    \eta_- & = Z(\tinycap)\colon   1_\one \to \ev\circ \coev
+    \tcoev\circ \ev \to 1_{A\otimes B}\\
+    \eta_- & = Z(\tinycap)\colon   1_\one \to \ev\circ \tcoev
   \end{align*}
   which must satisfy the adjunction relations \eqref{e:adjunction} and an
   additional compatibility relation, the cusp flip relation.
@@ -763,19 +902,19 @@ In this case, by the results of \seref{s:alg-duals}, any algebra $A$ has a dual,
 the opposite algebra $B=A^\op$, with evaluation and coevaluation given by
 \begin{align*}
   \ev &= A_{A\otimes A^\op} \colon A\otimes A^\op\to \kk\\
-  \coev &= {}_{A\otimes A^\op} A \colon \kk \to A\otimes A^\op.
+  \coev &= {}_{A^\op\otimes A} A \colon \kk \to A^\op\otimes A.
 \end{align*}
 This implies that for such a TQFT, we have
 $$
-Z(S^1)=A\otimes_{A^e} A =A/[A,A]
+Z(S^1)=A\otimes_{A^e} A =A/[A,A].
 $$
 
 Moreover, in \seref{s:ssfrob} we discussed the data needed to define adjunctions
-$\ev\dashv\coev$, $\coev\dashv\ev$. In particular, it was shown that the data of
-adjunction $\ev_A\dashv\coev_A$ is equivalent to defining on $A$ a structure of
-a symmetric Frobenius algebra (thus, $A$ must be finite-dimensional). Therefore,
-an extended 2d TQFT defines on $A$ a structure of a symmetric Frobenius algebra,
-with counit
+$\ev\dashv\tcoev$, $\tcoev\dashv\ev$. In particular, it was shown that the data
+of adjunction $\ev_A\dashv\tcoev_A$ is equivalent to defining on $A$ a structure
+of a symmetric Frobenius algebra (thus, $A$ must be finite-dimensional).
+Therefore, an extended 2d TQFT defines on $A$ a structure of a symmetric
+Frobenius algebra, with counit
 $$
 \eps_+ = Z(\tinycup)\colon A/[A,A]\to \kk.
 $$
@@ -812,9 +951,9 @@ Similarly,
           \to   {}_{A_1} A_{A_3}\otimes {}_{A_4}A_{A_2}\\
   \eta_-  &= Z(\tinycap)\colon \kk\to A/[A,A]
 \end{align*}
-define a separability idempotent $E=\sum \tilde x_i C \tilde x^i\in A\otimes A$
-where $\tilde x_i\otimes \tilde x^i=\eps_-(1\otimes 1)$, and $C=\eta_-(1)$,
-see \thref{t:adjunction-frob3}.
+define a separability idempotent $E=\sum \tilde x_i C \otimes \tilde x^i\in
+A\otimes A$ where $\tilde x_i\otimes \tilde x^i=\eps_-(1\otimes 1)$, and
+$C=\eta_-(1)$, see \thref{t:adjunction-frob3}.
 
 We can now explain the role of the cusp flip relation.
 \begin{lemma}\label{l:cusp-flip}
@@ -879,8 +1018,8 @@ counit, etc.
   $A$; let $V=Z(S^1)=A/[A,A]$. Then $Z$ defines the following structure of
   a commutative Frobenius algebra on $V$:
   \begin{itemize}
-    \item Unit: $[w^{-1}]\in V$ \textup{(}here and below, for $a\in A$ we denote by
-        $[a]$ its class in $V=A/[A,A]$\textup{)}.
+    \item Unit: $[w^{-1}]\in V$ \textup{(}here and below, for $a\in A$ we denote
+        by $[a]$ its class in $V=A/[A,A]$\textup{)}.
     \item Multiplication: $[a]\cdot [b]=\sum [ax_ibx^i]$.
     \item Counit: $\eps([a])=\eps (a)$, where $\eps$ is the counit in $A$.
   \end{itemize}
@@ -890,15 +1029,16 @@ Alternatively, we can identify $Z(S^1)=z(A)$, using the isomorphism
 \begin{equation}\label{e:zA}
   \begin{aligned}
     A/[A,A]&\to z(A)\\
-     [a]&\mapsto \sum x_iax^i.
+     [a]&\mapsto \sum x_iax^i
    \end{aligned}
 \end{equation}
+(see \coref{c:euler3}).
 
 Then \thref{t:centerTQFT} can be rewritten as follows.
 \begin{theorem} \label{t:centerTQFT2}
-  Under the identification $Z(S^1)\simeq z(A)$ given by \eqref{e:zA},
-  the unit and multiplication on $z(A)$ defined by the TQFT $Z$ coincide with the unit and
-  multiplication inherited from $A$, and the counit is given by
+  Under the identification $Z(S^1)\simeq z(A)$ given by \eqref{e:zA}, the unit
+  and multiplication on $z(A)$ defined by the TQFT $Z$ coincide with the unit
+  and multiplication inherited from $A$, and the counit is given by
   $$
     \eps_{z(A)} (c)=\eps_A(w^{-1}c), \qquad c\in z(A)\subset A.
   $$
@@ -908,8 +1048,8 @@ Then \thref{t:centerTQFT} can be rewritten as follows.
 Note, however, that if $A$ is separable ($=$semisimple), then $z(A)$ is
 also semisimple. Thus, we get the following corollary.
 \begin{corollary}
-  A \textup{(}non-extended\textup{)} 2d TQFT can be extended if and only if the algebra $Z(S^1)$
-  is semisimple.
+  A \textup{(}non-extended\textup{)} 2d TQFT can be extended if and only if the
+  algebra $Z(S^1)$ is semisimple.
 \end{corollary}
 In particular, the TQFT defined by the commutative
 Frobenius algebra $\C[x]/(x^{n+1})$, described in \exref{x:frobenius1},

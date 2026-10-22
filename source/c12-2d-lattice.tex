@@ -7,13 +7,13 @@ on triangulating a manifold (or, more generally, choosing a PLCW decomposition,
 as described in the previous chapter). In this approach, an invariant of a
 closed 2-manifold is defined by a suitable sum over all ways of ``coloring''
 cells of a given PLCW decomposition (we will explain it in more detail below).
-In physics, such a sum is usually referred to as ``state sum''; it should be
+In physics, such a sum is usually referred to as a ``state sum''; it should be
 considered a discretized analog of the path integral.
 
 In the special case of DW theory, this approach is known as ``lattice gauge
-theory'' and has been extensively studied by physicists. Generalization of
+theory'' and has been extensively studied by physicists. The generalization of
 this to an arbitrary separable symmetric Frobenius algebra was suggested in
-\ocite{fhk}. See also \ocite{oeckl}. Generalization to arbitrary symmetric
+\ocite{fhk}. See also \ocite{oeckl}. The generalization to arbitrary symmetric
 monoidal 2-categories is discussed in \ocite{davidovich}.
 
 Throughout this chapter, we fix a separable symmetric Frobenius algebra
@@ -92,11 +92,11 @@ get an element
 \end{equation}
 
 \subsubsection*{\textbf{Algebraic data determined by vertices}}
-Since $A$ is a separable Frobenius algebra, we have an invertible Euler element
-$w=\sum x_ix^i\in z(A)$ (see \thref{t:separable-frobenius}). Choose now, for
-every vertex $v\in K_0$ of the PLCW decomposition, an oriented edge $r(v)$
-incident to $v$ ($v$ can be either the head or the tail of $r(v)$). Let the
-operator
+Since $A$ is a separable symmetric Frobenius algebra, we have an invertible
+Euler element $w=\sum x_ix^i\in z(A)$ (see \thref{t:separable-frobenius}).
+Choose now, for every vertex $v\in K_0$ of the PLCW decomposition, an oriented
+edge $r(v)$ incident to $v$ ($v$ can be either the head or the tail of $r(v)$).
+Let the operator
 \begin{equation}\label{e:wv}
   w^{-1}_v\colon A^E\to A^E
 \end{equation}
@@ -149,10 +149,10 @@ denote by $r_1$ and thus is well-defined.
   to think of $F$ as a cobordism from $\ov{\del F}$ to the empty set.
 \end{remark}
 
-Since $M$ is a manifold, every unoriented edge appears twice as a boundary
-edge of a 2-cell, and every oriented edge appears once as part of $\del F$.
-Thus, by taking the tensor product of $\eps_F$ over all 2-cells $F$, we
-get a linear map
+Since $M$ is a manifold, every unoriented edge appears twice as a boundary edge
+of a 2-cell, and every oriented edge appears once as part of $\ov{\del F}$.
+Thus, by taking the tensor product of $\eps_F$ over all 2-cells $F$, we get a
+linear map
 $$
   \eps_M = \bigotimes_F \eps_F \colon A^E\to \kk.
 $$
@@ -170,9 +170,9 @@ where $e_M$ is defined by \eqref{e:eM} and $w_v$ is defined by \eqref{e:wv}.
   Let $M$ be a closed oriented 2-manifold with PLCW decomposition $K$. Let
   $Z_A(M,K)$ be defined by \eqref{e:fhk-state-sum}.
   \begin{enumerate}
-    \item So defined $Z_A(M,K)$ does not depend on the choice of an edge $r(v)$
-      used to define $w^{-1}_v$.
-    \item So defined $Z_A(M,K)$ does not depend on the choice of cell
+    \item The so-defined $Z_A(M,K)$ does not depend on the choice of an edge
+      $r(v)$ used to define $w^{-1}_v$.
+    \item The so-defined $Z_A(M,K)$ does not depend on the choice of cell
       decomposition $K$.
   \end{enumerate}
 \end{theorem}
@@ -293,7 +293,7 @@ can easily turn it into a fully extended TQFT.
 Namely, we define
 $$
 Z_A(\bullet^+)=A, \qquad
-Z_A(\bullet^-)=A^\op
+Z_A(\bullet^-)=A^\op.
 $$
 
 For an oriented 1-manifold $N$ (possibly with boundary), we choose a cell
@@ -307,7 +307,8 @@ $$
   (\dots \otimes a' x\otimes a'' \otimes \dots)
 - (\dots\otimes a'\otimes xa''\otimes \dots ), \qquad x\in A
 $$
-where $a', a''$ are elements in the copies of $A$ assigned to the two edges meeting at $v$ as in the figure below.
+where $a', a''$ are elements in the copies of $A$ assigned to the two edges
+meeting at $v$ as in the figure below.
 
 \begin{center}
 \begin{tikzpicture}
@@ -349,12 +350,12 @@ M}$).
 
 Let us modify \eqref{e:fhk-state-sum} and define
 \begin{equation}\label{e:fhk-state-sum2}
-  Z_A(M,K)= \Bigl(\bigotimes_F \< \, \>_F\Bigr)
+  Z_A(M,K)= \Bigl(\bigotimes_F \eps_F\Bigr)
   \Bigl(\prod_v(w^{-1}_v) \Bigr)e_M\colon A^{\otimes E_N}\to \kk.
 \end{equation}
-(note that $e_M\in A^{\otimes E_{\mathrm{bulk}}}$, and $\bigotimes_F \< \, \>_F$ is
-a map $A^{\otimes E_{\mathrm{bulk}}\sqcup E_N}\to \kk$). Note that we only take the
-product $\prod_v w^{-1}_v$ over \emph{internal} vertices of $K$ and do
+(note that $e_M\in A^{\otimes E_{\mathrm{bulk}}}$, and $\bigotimes_F \eps_F$
+is a map $A^{\otimes E_{\mathrm{bulk}}\sqcup E_N}\to \kk$). Note that we only
+take the product $\prod_v w^{-1}_v$ over \emph{internal} vertices of $K$ and do
 not include the vertices on the boundary.
 
 \begin{theorem}\label{t:fhk2}
@@ -371,7 +372,7 @@ not include the vertices on the boundary.
     \begin{equation}\label{e:fhk-pairing}
       Z_A(N\times I)\colon Z_A(N)\otimes Z_A(\ov{N})\to \kk
     \end{equation}
-    defined by \eqref{e:fhk-state-sum2}, is a non-degenerate bilinear pairing.
+    defined by \eqref{e:fhk-state-sum2} is a non-degenerate bilinear pairing.
   \end{enumerate}
 \end{theorem}
 \begin{proof}
@@ -380,8 +381,8 @@ not include the vertices on the boundary.
 
   For the last part, it suffices to consider $M=S^1\times I$ considered as a
   cobordism $S^1\sqcup S^1\to \varnothing$. In this case, taking the cell
-  decomposition of the cylinder obtained by gluing two opposite sides of
-  rectangle together, we see that the corresponding map $Z(M)$ is given by
+  decomposition of the cylinder obtained by gluing two opposite sides of a
+  rectangle together, we see that the corresponding map $Z_A(M)$ is given by
   \begin{align*}
     Z_A(M)\colon V\otimes V &\to \kk, \qquad V=A/[A,A]\\
     [a_1]\otimes [a_2]&\mapsto \eps(\sum a_1 x_i a_2x^i)
@@ -412,8 +413,8 @@ where $\<\, , \,\>$ is the pairing \eqref{e:fhk-pairing}.
 
 \begin{example}\label{x:lattice-disk}
   Let $D$ be a disk considered as a cobordism $S^1\to\varnothing$. Then
-  $Z_A\colon A/[A,A]\to \kk$ is given by the counit of the Frobenius algebra:
-  $Z_A(x)=\eps(x)$.
+  $Z_A(D)\colon A/[A,A]\to \kk$ is given by the counit of the Frobenius algebra:
+  $Z_A(D)([x])=\eps(x)$.
 \end{example}
 %\begin{example}\label{x:lattice-cylinder}
 %  Let $M=S^1\times I$ be the cylinder considered as a cobordism
@@ -426,10 +427,10 @@ where $\<\, , \,\>$ is the pairing \eqref{e:fhk-pairing}.
 %  $$
 %\end{example}
 \begin{exercise}\label{ec:lattice-pants}
-  Show that $Z_A(\tinycopants)\colon V\otimes V\to V$, where $V=Z_A(S^1)=A/[A,A]$,
-  is given by
+  Show that $Z_A(\tinycopants)\colon V\otimes V\to V$, where
+  $V=Z_A(S^1)=A/[A,A]$, is given by
   $$
-    Z_A([a]\otimes[b])=\sum [a x_i b x^i].
+    [a]\otimes[b]\mapsto\sum [a x_i b x^i].
   $$
 \end{exercise}
 
@@ -438,10 +439,10 @@ the (non-extended) TQFT constructed using Morse decompositions of cobordisms,
 we see that these two descriptions match.
 
 
-Finally, let us define an $Z_A$ as an extended TQFT. We have already defined
-$Z$ for 0-dimensional manifolds and 1d cobordisms; thus, to complete the story,
-we need to define $Z_A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners
-(see \deref{d:2-cobordism}).
+Finally, let us define $Z_A$ as an extended TQFT. We have already defined $Z_A$
+for 0-dimensional manifolds and 1d cobordisms; thus, to complete the story, we
+need to define $Z_A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners (see
+\deref{d:2-cobordism}).
 
 \begin{center}
 \begin{tikzpicture}[thick, scale = 2]
@@ -470,8 +471,8 @@ we need to define $Z_A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners
   % left
   \draw (-0.5, 2.8) -- (-0.5, 2) (-0.6, 3) -- (-0.6, 2.2);
   \filldraw (-1, 2.4) circle (1pt) (-1.1, 2.6) circle (1pt);
-  \node at (-1.5, 2.5) {$Y_0$};
-  \node at (-0.5,1.75) {$Y_0 \times I$};
+  \node at (-1.5, 2.5) {$Y_1$};
+  \node at (-0.5,1.75) {$Y_1 \times I$};
   \node at (-0.25, 2.5) {$\rightarrow$};
   \draw [->] (-1.05, 2.75) to [out=90, in = 180] (-0.5, 3.4);
   \draw [->] (-1.05, 2.25) to [out=270, in = 180] (-0.5, 1.35);
@@ -479,8 +480,8 @@ we need to define $Z_A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners
   % right
   \draw (1.6, 2.8) -- (1.6, 2) (1.5, 3) -- (1.5, 2.2);
   \filldraw (2.1, 2.4) circle (1pt) (2, 2.6) circle (1pt);
-  \node at (2.5, 2.5) {$Y_1$};
-  \node at (1.5,1.75) {$Y_1 \times I$};
+  \node at (2.5, 2.5) {$Y_0$};
+  \node at (1.5,1.75) {$Y_0 \times I$};
   \node at (1.25, 2.5) {$\leftarrow$};
   \draw [->] (2.05, 2.75) to [out=90, in=0] (1.5,3.4);
   \draw [->] (2.05, 2.25) to [out=270, in=0] (1.5,1.35);
@@ -488,9 +489,9 @@ we need to define $Z_A(M)$ for a 2-cobordism, i.e., a 2-manifold with corners
 \end{center}
 
 
-To do that, note that in this case, boundary $\del M$ consists of 3 pieces
-(possibly disconnected): $W_0$ (top), $W_1$ (bottom), and ``vertical'' boundary
-$Y\times I$, where $Y=Y_0\sqcup Y_1$.
+To do that, note that in this case, the boundary $\del M$ consists of three
+pieces (possibly disconnected): $W_0$ (top), $W_1$ (bottom), and the
+``vertical'' boundary $Y\times I$, where $Y=Y_0\sqcup Y_1$.
 
 Choosing a cell decomposition $K$ of $M$ such that each corner is a vertex of
 that decomposition and using again the formula \eqref{e:fhk-state-sum2}, we can
@@ -502,31 +503,46 @@ $$
 where $E_\ttop$, $E_\bbot$, $E_v$ are oriented edges at top, bottom, and
 vertical parts of the boundary respectively.
 
-Now, for each vertical edge $e\in E_v$, take vector $1\in A_e$. This
-defines a vector $1_v\in A^{\otimes E_v}$. Define
+Now, for each vertical edge $e\in E_v$, take the vector $1\in A_e$. This defines
+a vector $1_v\in A^{\otimes E_v}$. Define
 \begin{equation}\label{e:fhk-state-sum4}
   \begin{aligned}
     Z_A(M,K)\colon A^{\otimes E_\ttop}\otimes A^{\otimes E_\bbot}&\to \kk\\
     Z_A(M,K) (a_\ttop\otimes a_\bbot)&=
-            \tilde Z_A(a_\ttop\otimes a_\bbot \otimes 1_v).
+            \tilde Z_A(M,K)(a_\ttop\otimes a_\bbot \otimes 1_v).
   \end{aligned}
 \end{equation}
 
-FIXME
+\begin{theorem}\label{t:latticeTQFT2}
+  \par\noindent
+  \begin{enumerate}
+    \item The linear map \eqref{e:fhk-state-sum4} descends to a map
+      $Z_A(W_0)\otimes Z_A(\ov{W_1})\to \kk$, which does not depend on the
+      choice of the cell decomposition $K$.
+    \item Identifying $Z_A(\ov{W_1})\simeq Z_A(W_1)^*$ by the non-degenerate
+      pairing given by $W_1\times I$ \textup{(}compare with
+      \eqref{e:fhk-pairing}\textup{)}, we get, as in \eqref{e:fhk-state-sum3}, a
+      morphism of bimodules $Z_A(M)\colon Z_A(W_0)\to Z_A(W_1)$.
+    \item Together with the values of $Z_A$ on 0-dimensional and 1-dimensional
+      manifolds defined above, this gives an extended 2d TQFT
+      $Z_A\colon \Bord_2\to\Alg$ with $Z_A(\bullet^+)=A$.
+  \end{enumerate}
+\end{theorem}
+As with \thref{t:fhk2}, the proof is a straightforward modification of the proof
+of \thref{t:fhk1}, and we leave it to the reader.
 
-% we get the following result.
-%\begin{theorem}\label{t:latticeTQFT2}
-% For a separable symmetric Frobenius algebra $A$,
-% the \textup{(}non-extended\textup{)} TQFT defined by state-sum formulas
-% \eqref{e:fhk-state-sum2}, \eqref{e:fhk-state-sum3} coincides with the
-% \textup{(}non-extended\textup{)} TQFT defined in \chref{c:2d-extended}.
-%\end{theorem}
+By \exref{x:lattice-disk}, $Z_A$ assigns to the disk, considered as a cobordism
+$S^1\to\varnothing$, the counit $\eps$ of $A$. Thus, by
+\thref{t:ext-tqft-frob3}, $Z_A$ is the extended TQFT corresponding to the
+separable symmetric Frobenius algebra $A$; in other words, it is equivalent to
+the extended TQFT constructed in \chref{c:2d-extended}.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Finite group gauge theory as lattice theory}\label{s:lattice-gauge}
 Let us consider a special example, which we have already discussed using a
 different approach in \exref{x:DW-extended}, namely when the algebra $A=\kk[G]$
-is the group algebra of a finite group $G$ and Frobenius structure is given by
+is the group algebra of a finite group $G$ and the Frobenius structure is given
+by
 $$
   \eps(g)=\de_{g,1} = \frac{1}{|G|}\tr_R(g), \qquad g\in G,
 $$
@@ -545,14 +561,14 @@ $$
                0, & \text{otherwise}
                    \end{cases}
 $$
-Thus, one easily sees that for a closed 2-manifold $M$
-the state-sum \eqref{e:fhk-state-sum} becomes
+Thus, one easily sees that for a closed 2-manifold $M$ the state sum
+\eqref{e:fhk-state-sum} becomes
 $$
   Z_A(M,K)=\frac{1}{|G|^V} \sum_{c} 1
 $$
-where $V$ is the number of vertices of $K$ and  the sum is over all
-``colorings'' of edges, i.e., ways of assigning a group element $g_r$ to each
-oriented edge $r$ so that for two opposite orientations of the same edge,
+where $V$ is the number of vertices of $K$ and the sum is over all ``colorings''
+of edges, i.e., ways of assigning a group element $g_r$ to each oriented edge
+$r$ so that for two opposite orientations of the same edge,
 $g_{r'}=g_{r''}^{-1}$ and such that the product of colors over the boundary of
 any 2-cell is equal to 1.
 

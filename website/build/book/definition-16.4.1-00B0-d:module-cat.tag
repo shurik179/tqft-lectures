@@ -3,7 +3,7 @@
   <div class="equation">
   \[  \otimes \colon \mathcal{C}\times \mathcal{M}\to \mathcal{M} \]
 </div>
-  <p> which is right exact in $\mathcal{C}$ argument, and with functorial isomorphisms </p>
+  <p> which is right exact in the $\mathcal{C}$ argument, and with functorial isomorphisms </p>
   <div class="equation">
   \begin{align*} & (c_1\otimes c_2)\otimes m \simeq c_1 \otimes (c_2\otimes m)\\ &  \mathbf{1}\otimes m \simeq m \end{align*}
 </div>

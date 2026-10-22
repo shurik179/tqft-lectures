@@ -28,7 +28,7 @@ Let $e$ be a 1-cell which is regular and which is adjacent to exactly two distin
 </dd>
   <dt>M3: removing a 2-cell</dt>
   <dd><p>
-Let $c$ be a 2-cell which is regular and which is adjacent to exactly two distinct 3-cells $F_1, F_2$ as shown in the figure below. Then the move M2 removes the 2-cell $c$ and replaces the cells $F_1,F_2$ with a single cell $F$. 
+Let $c$ be a 2-cell which is regular and which is adjacent to exactly two distinct 3-cells $B_1, B_2$ as shown in the figure below. Then the move M2 removes the 2-cell $c$ and replaces the cells $B_1,B_2$ with a single cell $B$. 
 </p>
 <figure class="figure">
   <div class="centered"><img class="includegraphics" src="/static/figures/c19-eqfig04.svg" /></div>
@@ -56,24 +56,24 @@ Thus, it suffices to prove invariance under M1 in this special case. Drawing the
 </p>
 <div class="centered"><img class="includegraphics" src="/static/figures/c19-eqfig06.svg" /></div>
 <p>
- Note the normalizing factor $\frac{1}{\mathcal{D}^2}$ which comes from the fact that we are removing a vertex. 
+ Note the normalizing factor $\frac{1}{\dim (\mathcal{C})}$ which comes from the fact that we are removing a vertex. 
 </p>
 <p>
 Using semisimplicity of $\mathbb {C}$, it is easy to see that it suffices to show this equality in the special case when $V=V_1\otimes \dots \otimes V_ n$ is simple: 
 </p>
 <div class="centered"><img class="includegraphics" src="/static/figures/c19-eqfig07.svg" /></div>
 <p>
-By Lemma&#160;<a href="/tag/" data-tag="">None</a>, the right-hand side is equal to $\operatorname{coev}_ V\colon \mathbf{1}\to V\otimes V^*$. Since $\operatorname{Hom}(\mathbf{1}, V\otimes V^*)$ is one-dimensional, the left-hand side is also a multiple of $\operatorname{coev}_ V$. Composing it with the evaluation morphism $\operatorname{ev}_ V$, we get 
+By Lemma&#160;<a href="/tag/" data-tag="">None</a>, the right-hand side is equal to $\mathrm{coev}_ V\colon \mathbf{1}\to V\otimes V^*$. Since $\operatorname{Hom}(\mathbf{1}, V\otimes V^*)$ is one-dimensional, the left-hand side is also a multiple of $\mathrm{coev}_ V$. Composing it with the evaluation morphism $\mathrm{ev}_ V$, we get 
 </p>
 <div class="equation">
   \begin{align*} & \frac{1}{\dim (\mathcal{C})}\sum _{j,k}d_ jd_ kN_{1}^{Vjk} = \frac{1}{\dim (\mathcal{C})}\sum _{j,k}N_{k^*}^{Vj}d_ kd_ j\\ & \quad =\frac{1}{\dim (\mathcal{C})}\sum _{j}\Bigl (\sum _{k}N_{k^*}^{Vj}d_ k\Bigr )d_ j= \frac{1}{\dim (\mathcal{C})}\sum _{j}(d_{V}d_ j)d_ j=d_ V, \end{align*}
 </div>
 <p>
- which proves that the left-hand side is equal to $\operatorname{coev}_ V$. 
+ which proves that the left-hand side is equal to $\mathrm{coev}_ V$. 
 </p>
 <h3 id="a0000000003" class="tex-subsection"><span data-tag="">None</span> Invariance under M2</h3>
 <p>
- The invariance under M2 is seen as follows. By definition, the edge being removed is incident to exactly two faces $c_1, c_2$. Each face bounds the same two 3-cells $F_1, F_2$. In Figure&#160;<a href="/tag/00HA" data-tag="00HA">19.4.5</a>, we draw the dual graphs. In each of the summands we have two graphs corresponding to cells $F_1, F_2$, separated by a dot. The equality follows immediately from the fact that if $\varphi _\alpha ,\varphi ^\alpha $ and $\psi _\beta ,\psi ^\beta $ are dual bases, then so are $\varphi _\alpha \underset {\scriptstyle X_ i}{\bullet }\psi _\beta $, $\psi ^\beta \underset {\scriptstyle X_ i^*}{\bullet }\varphi ^\alpha $ (cf. Corollary&#160;<a href="/tag/" data-tag="">None</a>). 
+ The invariance under M2 is seen as follows. By definition, the edge being removed is incident to exactly two faces $c_1, c_2$. Each face bounds the same two 3-cells $B_1, B_2$. In Figure&#160;<a href="/tag/00HA" data-tag="00HA">19.4.5</a>, we draw the dual graphs. In each of the summands we have two graphs corresponding to cells $B_1, B_2$, separated by a dot. The equality follows immediately from the fact that if $\varphi _\alpha ,\varphi ^\alpha $ and $\psi _\beta ,\psi ^\beta $ are dual bases, then so are $\varphi _\alpha \underset {\scriptstyle X_ i}{\bullet }\psi _\beta $, $\psi ^\beta \underset {\scriptstyle X_ i^*}{\bullet }\varphi ^\alpha $ (cf. Corollary&#160;<a href="/tag/" data-tag="">None</a>). 
 </p>
 <figure class="figure">
   <div class="centered"><img class="includegraphics" src="/static/figures/c19-eqfig08.svg" /></div>
@@ -83,5 +83,5 @@ By Lemma&#160;<a href="/tag/" data-tag="">None</a>, the right-hand side is equal
 </figure>
 <h3 id="a0000000002" class="tex-subsection"><span data-tag="">None</span> Invariance under M3</h3>
 <p>
- Finally, we consider M3. In this case the invaraince immediately follows from Lemma&#160;<a href="/tag/" data-tag="">None</a>, whith two subgraphs corresponding to two 3-cells separated by the 2-cell being removed. 
+ Finally, we consider M3. In this case the invariance immediately follows from Lemma&#160;<a href="/tag/" data-tag="">None</a>, whith two subgraphs corresponding to two 3-cells separated by the 2-cell being removed. 
 </p>

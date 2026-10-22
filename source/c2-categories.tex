@@ -143,8 +143,8 @@ famous Schur's lemma in representation theory.
   \begin{enumerate}
     \item If $X,Y\in \calA$ are simple objects, then any morphism
       $f\colon X\to Y$ is either zero or invertible.
-    \item If $\kk$ is algebraically closed, then for any non-zero
-      simple $X\in \calA$, $\Hom_\calA(X,X)=\kk$.
+    \item If $\kk$ is algebraically closed, then for any non-zero simple
+      $X\in \calA$ we have $\Hom_\calA(X,X)=\kk$.
   \end{enumerate}
 \end{lemma}
 As with the usual Schur's lemma, part 1 is trivial, and part 2 is immediate
@@ -183,8 +183,8 @@ we get the definition of a group).
 \end{theorem}
 It may seem obvious, but in fact it is not quite trivial; essentially it is the
 statement that if we construct a graph whose vertices correspond to different
-expressions written above, and edges to applications of the associativity and
-unit relations, then this graph is connected.
+expressions written above, and edges correspond to applications of the
+associativity and unit relations, then this graph is connected.
 
 If we only include $a_1, \dots, a_n$ but no 1's, then such expressions are
 naturally described by planar binary trees. For example, the bracketings $((a_1
@@ -243,6 +243,9 @@ a_2)a_3) a_4$ and $(a_1 a_2)(a_3 a_4)$ correspond to the trees below:
     \draw (1234)--(root);
   \end{tikzpicture}
 \end{center}
+In particular, this implies that the number of such bracketings is given by the
+famous Catalan numbers.
+
 Adding ones requires a minor modification, adding appropriately
 colored leaves to the tree.
 
@@ -290,14 +293,16 @@ conditions, as suggested by Convention~\ref{conv:canonical}.
   \begin{enumerate}
     \item Triangle axiom: for any $A,B\in \calC$, the diagram below commutes
       \begin{equation}\label{e:triangle}
-        \begin{tikzcd}[column sep=5mm, row sep=large]
-          (A\otimes \one)\otimes B
-          \arrow[rr,"\alpha_{A,\one,B}"]
-          \arrow[dr,"r_A\otimes \mathrm{id}_B"']
-          && A\otimes(\one\otimes B)
-          \arrow[dl,"\mathrm{id}_A\otimes l_B"] \\
-          & A\otimes B &
-        \end{tikzcd}
+        \begin{tikzpicture}[vcenter]
+          \node (a) at (-2.5,0) {$(A\otimes \one)\otimes B$};
+          \node (b) at (2.5,0) {$A\otimes(\one\otimes B)$};
+          \node (c) at (0,-1.2) {$A\otimes B$};
+          \draw[->] (a) -- node[above, scale=0.7] {$\alpha_{A,\one,B}$} (b);
+          \draw[->] (a) -- node[below left, scale=0.7]
+                {$r_A\otimes \mathrm{id}_B$} (c);
+          \draw[->] (b) -- node[below right, scale=0.7]
+                {$\mathrm{id}_A\otimes l_B$} (c);
+        \end{tikzpicture}
       \end{equation}
     \item Pentagon axiom: for any $A,B,C,D \in \calC$, the diagram below
       commutes
@@ -322,20 +327,6 @@ conditions, as suggested by Convention~\ref{conv:canonical}.
       \end{equation}
       (all arrows are given by the associativity isomorphism $\al$, tensored
       with identity morphisms where necessary.)
-%      \begin{equation}\label{e:pentagon}
-%        \begin{tikzcd}[column sep=huge,row sep=large]
-%          ((A\otimes B)\otimes C)\otimes D
-%          \arrow[r,"\alpha_{A,B,C}\otimes \mathrm{id}_D"]
-%          \arrow[d,"\alpha_{A\otimes B,C,D}"']
-%          & (A\otimes (B\otimes C))\otimes D
-%          \arrow[r,"\alpha_{A,B\otimes C,D}"]
-%          & A\otimes((B\otimes C)\otimes D)
-%          \arrow[d,"\mathrm{id}_A\otimes \alpha_{B,C,D}"] \\
-%          (A\otimes B)\otimes(C\otimes D)
-%          \arrow[rr,"\alpha_{A,B,C\otimes D}"']
-%          && A\otimes(B\otimes(C\otimes D))
-%        \end{tikzcd}
-%      \end{equation}
 
   \end{enumerate}
 \end{definition}
@@ -522,7 +513,20 @@ is connected.
   2.6}).
 \end{exercise}
 
-
+\begin{remark}\label{r:fusion}
+  If $\calA$ is a semisimple locally finite $\kk$-linear monoidal category, with
+  simple objects $X_i$, $i\in I$, then tensor product allows us to define
+  structure constants $N_{ij}^k$ by
+  $$
+    X_i \otimes X_j \simeq \bigoplus_k N_{ij}^k X_k
+  $$
+  (in physics, these formulas are sometimes called \emph{fusion
+  rules}\index{fusion rules}). However, as \ecref{ec:twisted-group-cat} shows,
+  fusion coefficients $N_{ij}^k$ are not enough to define the monoidal structure
+  on $\calA$. Indeed, for $\vect_G^\om$ the fusion coefficients are the same as
+  for $\vect_G$, but in general, these two categories are not monoidally
+  equivalent.
+\end{remark}
 
 We can restate Mac Lane's coherence theorem as follows.
 \begin{theorem}\label{t:strictify}
@@ -546,14 +550,14 @@ We can restate Mac Lane's coherence theorem as follows.
     \node[label=above:$A_1$] (A1) at (-0.7,1){};
     \node[label=above:$A_2$]  (A2) at (0,1){};
     \node[label=above:$A_3$]  (A3) at (0.7,1){};
-    \draw (A1)-- (A1|-ph.north);
-    \draw (A2)-- (A2|-ph.north);
-    \draw (A3)-- (A3|-ph.north);
+    \draw[object] (A1)-- (A1|-ph.north);
+    \draw[object] (A2)-- (A2|-ph.north);
+    \draw[object] (A3)-- (A3|-ph.north);
     %% bottom
     \node[label=below:$B_1$] (B1) at (-0.4,-1){};
     \node[label=below:$B_2$]  (B2) at (0.4,-1){};
-    \draw (B1)-- (B1|-ph.south);
-    \draw (B2)-- (B2|-ph.south);
+    \draw[object] (B1)-- (B1|-ph.south);
+    \draw[object] (B2)-- (B2|-ph.south);
     %% eqn
     \node[right] at (2,0) {$\ph\colon A_1\otimes A_2\otimes A_3\to B_1\otimes
     B_2$};
@@ -562,6 +566,11 @@ We can restate Mac Lane's coherence theorem as follows.
   \label{f:graphical-morphism}
 \end{figure}
 \end{convention}
+
+Note that at the moment, these diagrams are just for illustration purposes, to
+make it easier to follow algebraic proofs. We will later discuss that in fact,
+one can prove algebraic results by manipulating diagrams; see
+\seref{s:graphical}.
 
 
 
@@ -588,34 +597,36 @@ arbitrary monoidal categories.
   $$
   and which satisfies the hexagon axiom:
   \begin{equation}\label{e:hexagon1}
-    \begin{tikzcd}[column sep=huge, row sep=large]
-      (A\otimes B)\otimes C
-      \arrow[r,"\alpha_{A,B,C}"]
-      \arrow[d,"c_{A,B}\otimes \mathrm{id}_C"']
-      & A\otimes(B\otimes C)
-      \arrow[r,"c_{A,B\otimes C}"]
-      & (B\otimes C)\otimes A
-      \arrow[d,"\alpha_{B,C,A}"] \\
-      (B\otimes A)\otimes C
-      \arrow[r,"\alpha_{B,A,C}"']
-      & B\otimes(A\otimes C)
-      \arrow[r,"\mathrm{id}_B\otimes c_{A,C}"']
-      & B\otimes(C\otimes A)
-    \end{tikzcd}
+    \begin{tikzpicture}[vcenter]
+      \node (a1) at (-4,0) {$(A\otimes B)\otimes C$};
+      \node (a2) at (0,0) {$A\otimes(B\otimes C)$};
+      \node (a3) at (4,0) {$(B\otimes C)\otimes A$};
+      \node (b1) at (-4,-1.6) {$(B\otimes A)\otimes C$};
+      \node (b2) at (0,-1.6) {$B\otimes(A\otimes C)$};
+      \node (b3) at (4,-1.6) {$B\otimes(C\otimes A)$};
+      \draw[->] (a1) -- node[above, scale=0.7] {$\alpha_{A,B,C}$} (a2);
+      \draw[->] (a2) -- node[above, scale=0.7] {$c_{A,B\otimes C}$} (a3);
+      \draw[->] (a1) -- node[left, scale=0.7]
+            {$c_{A,B}\otimes \mathrm{id}_C$} (b1);
+      \draw[->] (a3) -- node[right, scale=0.7] {$\alpha_{B,C,A}$} (b3);
+      \draw[->] (b1) -- node[below, scale=0.7] {$\alpha_{B,A,C}$} (b2);
+      \draw[->] (b2) -- node[below, scale=0.7]
+            {$\mathrm{id}_B\otimes c_{A,C}$} (b3);
+    \end{tikzpicture}
   \end{equation}
 \end{definition}
 The hexagon axiom looks complicated; to make it easier to understand, one
 can drop all associativity isomorphisms, replacing the hexagon axiom with the
 following diagram:
 \begin{equation}\label{e:hexagon3}
-  \begin{tikzcd}[column sep=5mm, row sep=large]
-    A\otimes B\otimes C
-    \arrow[rr,"c_{A, B\otimes C}"]
-    \arrow[dr,"c_{A,B}"']
-    && B\otimes C\otimes A\\
-    & B\otimes A\otimes C
-    \arrow[ur,"c_{A,C}"]  &
-  \end{tikzcd}
+  \begin{tikzpicture}[vcenter]
+    \node (a) at (-2.5,0) {$A\otimes B\otimes C$};
+    \node (b) at (2.5,0) {$B\otimes C\otimes A$};
+    \node (c) at (0,-1.5) {$B\otimes A\otimes C$};
+    \draw[->] (a) -- node[above, scale=0.7] {$c_{A, B\otimes C}$} (b);
+    \draw[->] (a) -- node[below left, scale=0.7] {$c_{A,B}$} (c);
+    \draw[->] (c) -- node[above left, scale=0.7] {$c_{A,C}$} (b);
+  \end{tikzpicture}
 \end{equation}
 
 \begin{example}\label{x:symmetric-monoidal-cats}\par\noindent
@@ -757,7 +768,7 @@ Then the rigidity equations \eqref{e:rigidity} are illustrated by
     \pic at (A) {rigidity};
     \node at (1.5, -1) {$=$};
     \node[label=above:$A$] (A2) at (2,0){};
-    \draw (A2)-- +(0,-2);
+    \draw[object] (A2)-- +(0,-2);
   \end{tikzpicture}
   \qquad\qquad
   \begin{tikzpicture}[vcenter]
@@ -765,7 +776,7 @@ Then the rigidity equations \eqref{e:rigidity} are illustrated by
     \pic[x=-1cm] at (B) {rigidity};
     \node at (0.5, -1) {$=$};
     \node[label=above:$B$] (B2) at (1,0){};
-    \draw (B2)-- +(0,-2);
+    \draw[object] (B2)-- +(0,-2);
   \end{tikzpicture}
 \end{equation}
 
@@ -789,8 +800,8 @@ The following example provides the motivation for this definition.
   requiring that for any $v\in V, f\in V^*$, we have
   \begin{equation}
    \begin{aligned}
-    \sum \<v^i, v\>v_i &= v\\
-    \sum \<f, v_i\>v^i &= f
+    \sum \<v^i, v\>v_i &= v,\\
+    \sum \<f, v_i\>v^i &= f.
    \end{aligned}
   \end{equation}
 \end{example}
@@ -798,19 +809,26 @@ The following example provides the motivation for this definition.
 \begin{lemma}\label{l:rigidity_vect}
   A vector space $V$, considered as an object in the monoidal category $\vect$,
   has a left dual if and only if it is finite-dimensional. In this case, the
-  left dual is given by $V^*$, with evaluation and coevaluation defined as in
-  \exref{x:dual-vector}.
+  left dual is given by the dual vector space $V^*$, with evaluation and
+  coevaluation defined as in \exref{x:dual-vector}.
 \end{lemma}
+Indeed, if $V$ has a left dual $W$, introduce $v_i\in V$, $w_i \in W$ by
+$\coev(1)=\sum v_i \otimes w_i \in V\otimes W$. Note that it must be a finite
+sum, by the definition of tensor product. Thus, the rigidity equation
+$\sum \<w_i, v\>v_i = v$, where $\<\, , \,\>$ is the evaluation map
+$\ev\colon W\otimes V\to \kk$, implies that $V$ is finite-dimensional.
+Conversely, if $V$ is finite-dimensional, then \exref{x:dual-vector} shows that
+it has a dual.
 
 We now return to dual objects in arbitrary monoidal categories.
 
 It turns out that the right dual, if it exists, is unique up to a unique
 isomorphism.
 \begin{theorem}\label{t:dual_unique1}
-  Let $(A, B, \ev, \coev)$ and $(A,B', \ev', \coev')$ be two dual pairs with
-  the same $A$. Then there exists a unique morphism $\ph\colon B\to B'$ such
-  that $\ev = \ev' \circ (1_A\otimes \ph)$, $\coev' =(\ph\otimes 1_A) \coev$.
-  Moreover, $\ph$ is invertible. 
+  Let $(A, B, \ev, \coev)$ and $(A,B', \ev', \coev')$ be two dual pairs with the
+  same $A$. Then there exists a unique morphism $\ph\colon B\to B'$ such that
+  $\ev = \ev' \circ (1_A\otimes \ph)$, $\coev' =(\ph\otimes 1_A) \coev$.
+  Moreover, $\ph$ is invertible.
 \end{theorem}
 The proof is a standard snake-diagram argument: the required $\ph$ is given by
 the composition
@@ -832,8 +850,6 @@ and coevaluation morphisms become
   \end{aligned}
 \end{equation}
 
-Clearly, in a symmetric monoidal
-category, the left dual is also a right dual.
 
 \begin{definition}\label{d:rigid}
   An object $A$ in a monoidal category $\calC$ is
@@ -843,6 +859,16 @@ category, the left dual is also a right dual.
   A monoidal category is \emph{rigid}\index{monoidal category!rigid}
   if every object is rigid.
 \end{definition}
+
+\begin{remark}\label{r:left-right-duals}
+  Note that in general, even if an object $A$ has both left and right duals,
+  there is no reason to expect that they are equal (or even isomorphic). A
+  notable exception is the case of symmetric monoidal categories, where one has
+  a canonical isomorphism between left and right duals. More generally,
+  categories with an isomorphism between left and right duals are called
+  \emph{pivotal}; we will study them in detail later (see \deref{d:pivotal},
+  \chref{c:spherical}).
+\end{remark}
 
 \begin{example}\label{x:vector-rigid}
   By \leref{l:rigidity_vect}, a vector space $V$ is rigid as an object of
@@ -872,10 +898,10 @@ category, the left dual is also a right dual.
     \begin{tikzpicture}[vcenter]
       \node at (-1.2,0) {$f^*=$};
       \node[morphism_sq] (f) at (0,0) {$f$};
-      \draw(f.north)-- +(0, 0.25) arc (180:0:0.25) -- +(0, -1.5) coordinate
-      (X*);
-      \draw(f.south)-- +(0, -0.25) arc (0:-180:0.25) -- +(0, 1.5) coordinate
-      (Y*);
+      \draw[object](f.north)-- +(0, 0.25) arc (180:0:0.25)
+           -- +(0, -1.5) coordinate (X*);
+      \draw[object](f.south)-- +(0, -0.25) arc (0:-180:0.25)
+           -- +(0, 1.5) coordinate (Y*);
       \node[above] at (Y*) {$Y^*$};
       \node[below] at (X*) {$X^*$};
     \end{tikzpicture}

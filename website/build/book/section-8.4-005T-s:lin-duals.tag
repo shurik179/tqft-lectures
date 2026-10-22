@@ -1,12 +1,12 @@
 <h2 id="s:lin-duals" class="tex-section"><span data-tag="005T">8.4</span> Duality in $\mathbf{Lin}$</h2>
 <p>
- As the simplest example of duality in a 2-category, let us consider the 2-category $\mathbf{Lin}$ of locally finite $\mathbf{k}$-linear categories, introduced in Section&#160;<a href="/tag/004W" data-tag="004W">7.4</a>. Recall that objects of that category are $\mathbf{k}$-linear abelian categories such that all $\operatorname{Hom}$ spaces are finite-dimensional and every object has finite length. This 2-category has a natural symmetric monoidal structure, given by Deligne's product $\boxtimes $. 
+ As the simplest example of duality in a 2-category, let us consider the 2-category $\mathbf{Lin}$ of locally finite $\mathbf{k}$-linear categories, introduced in Section&#160;<a href="/tag/004W" data-tag="004W">7.4</a>. Recall that objects of this 2-category are $\mathbf{k}$-linear abelian categories such that all $\operatorname{Hom}$ spaces are finite-dimensional and every object has finite length. This 2-category has a natural symmetric monoidal structure, given by Deligne's product $\boxtimes $. 
 </p>
 <p>
 Let us now analyze which objects of $\mathbf{Lin}$ are rigid, i.e., for which categories $\mathcal{C}$ there exist a category $\mathcal{D}$ and functors 
 </p>
 <div class="equation">
-  \begin{align*}  \eta & \colon \mathbf{Vec_ f}\to \mathcal{D}\boxtimes \mathcal{C}\\  \epsilon & \colon \mathcal{C}\boxtimes \mathcal{D}\to \mathbf{Vec_ f}\end{align*}
+  \begin{align*}  \eta & \colon \mathbf{Vec_ f}\to \mathcal{D}\boxtimes \mathcal{C}\\  \varepsilon & \colon \mathcal{C}\boxtimes \mathcal{D}\to \mathbf{Vec_ f}\end{align*}
 </div>
 <p>
  satisfying the rigidity axioms. Clearly, defining the functor $\eta $ is equivalent to choosing an object 
@@ -45,24 +45,24 @@ Let us now analyze which objects of $\mathbf{Lin}$ are rigid, i.e., for which ca
       <strong>Proof.</strong>
       Our proof follows <span class="cite">[<a href="/bibliography/bdspv">BDSPV2015</a>, <span class="postnote">Section A.6</span>]</span>, where the proof is attributed to André Henriques. (Note that they work in greater generality: they do not require the category to be abelian, instead imposing a weaker condition of Cauchy completeness.) 
     <p>
-      First, finiteness easily follows from the observation that by (<a href="/tag/005U" data-tag="005U">8.4.1</a>), any $X\in \mathcal{C}$ is a subobject in a finite direct sum of copies of $X_1, \dots , X_ k$. Thus, the only simple objects that can appear in the Jordan–Hölder series for $X$ are those simple objects that appear in the Jordan–Hölder series for one of the $X_ i$; which implies that there are only finitely many of them. 
+      First, finiteness easily follows from the observation that by (<a href="/tag/005U" data-tag="005U">8.4.1</a>), any $X\in \mathcal{C}$ is a subobject in a finite direct sum of copies of $X_1, \dots , X_ k$ (similar to the proof that a rigid object of $\mathbf{Vec}$ must be finite-dimensional, see Lemma&#160;<a href="/tag/001D" data-tag="001D">2.5.1</a>). Thus, the only simple objects that can appear in the Jordan–Hölder series for $X$ are those simple objects that appear in the Jordan–Hölder series for one of the $X_ i$; this implies that there are only finitely many of them. 
     <p>
       To prove semisimplicity, let $0\to A_1\to A_2\to A_3\to 0$ be a short exact sequence in $\mathcal{C}$. Using (<a href="/tag/005U" data-tag="005U">8.4.1</a>), we can rewrite it as a short exact sequence 
     <p>
       <div class="equation">
-  \[  0 \to \bigoplus \varepsilon (Y_ i, A_1)\otimes X_ i \to \bigoplus \varepsilon (Y_ i, A_2)\otimes X_ i \to \bigoplus \varepsilon (Y_ i, A_3)\otimes X_ i \to 0.  \]
+  \[  0 \to \bigoplus \varepsilon (A_1, Y_ i)\otimes X_ i \to \bigoplus \varepsilon (A_2, Y_ i)\otimes X_ i \to \bigoplus \varepsilon (A_3, Y_ i)\otimes X_ i \to 0.  \]
 </div>
     <p>
        Since a direct sum of complexes is exact if and only if each summand is exact, this implies that each complex 
     <p>
       <div class="equation">
-  \[  K_ i = \Bigl ( 0 \to \varepsilon (Y_ i, A_1)\otimes X_ i \to \varepsilon (Y_ i, A_2)\otimes X_ i \to \varepsilon (Y_ i, A_3)\otimes X_ i \to 0 \Bigr )  \]
+  \[  K_ i = \Bigl ( 0 \to \varepsilon (A_1, Y_ i)\otimes X_ i \to \varepsilon (A_2, Y_ i)\otimes X_ i \to \varepsilon (A_3, Y_ i)\otimes X_ i \to 0 \Bigr )  \]
 </div>
     <p>
        is exact. This in turn is equivalent to the requirement that the complex of vector spaces 
     <p>
       <div class="equation">
-  \[  0 \to \varepsilon (Y_ i, A_1) \to \varepsilon (Y_ i, A_2) \to \varepsilon (Y_ i, A_3) \to 0  \]
+  \[  0 \to \varepsilon (A_1, Y_ i) \to \varepsilon (A_2, Y_ i) \to \varepsilon (A_3, Y_ i) \to 0  \]
 </div>
     <p>
        is exact. But each short exact sequence of vector spaces splits; thus, each short exact sequence $K_ i$ splits, which implies that the original short exact sequence $0\to A_1\to A_2\to A_3\to 0$ also splits. Thus, $\mathcal{C}$ is semisimple. 
@@ -76,7 +76,7 @@ After establishing duality for objects of $\mathbf{Lin}$, we can turn to establi
 </p>
 <p>
 <article class="env-definition" id="005W">
-  <p><a class="environment-identifier" href="/tag/005W">Definition <span data-tag="005W">8.4.1</span>.</a> A locally finite $\mathbf{k}$-linear category $\mathcal{A}$ is called <em>finite</em> if it satisfies the following additional conditions </p>
+  <p><a class="environment-identifier" href="/tag/005W">Definition <span data-tag="005W">8.4.1</span>.</a> A locally finite $\mathbf{k}$-linear category $\mathcal{A}$ is called <em>finite</em> if it satisfies the following additional conditions: </p>
   <p><ul>
   <li><p>
 The set of isomorphism classes of simple objects in $\mathcal{A}$ is finite. 
@@ -100,7 +100,7 @@ There are enough projective objects.
 </p>
 <p>
 <article class="env-exercise" id="005Z">
-  <p><a class="environment-identifier" href="/tag/005Z">Exercise <span data-tag="005Z">8.4.1</span>.</a> Under the assumptions of Corollary&#160;<a href="/tag/005Y" data-tag="005Y">8.4.3</a>, let $X_ i$, $i=1, \dots , n$ be simple objects of $\mathcal{C}$ and $Y_ j, j=1, \dots , m$ be simple objects of $\mathcal{D}$. </p>
+  <p><a class="environment-identifier" href="/tag/005Z">Exercise <span data-tag="005Z">8.4.1</span>.</a> Under the assumptions of Corollary&#160;<a href="/tag/005Y" data-tag="005Y">8.4.3</a>, let $X_ i$, $i=1, \dots , n$, be the simple objects of $\mathcal{C}$ and $Y_ j$, $j=1, \dots , m$, the simple objects of $\mathcal{D}$ (up to isomorphism). </p>
   <p><ol>
   <li><p>
 Show that the category of functors $\operatorname{Fun}(\mathcal{C}, \mathcal{D})$ is naturally equivalent to the category whose objects are $m\times n$ matrices of finite-dimensional vector spaces. (Hint: it suffices to consider functors $\mathbf{Vec_ f}\to \mathbf{Vec_ f}$). 

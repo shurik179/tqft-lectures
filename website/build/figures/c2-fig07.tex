@@ -1,12 +1,12 @@
 \documentclass[border=3pt]{standalone}
 \input{figpre.tex}
 \begin{document}
-\begin{tikzcd}[column sep=5mm, row sep=large]
-    A\otimes B\otimes C
-    \arrow[rr,"c_{A, B\otimes C}"]
-    \arrow[dr,"c_{A,B}"']
-    && B\otimes C\otimes A\\
-    & B\otimes A\otimes C
-    \arrow[ur,"c_{A,C}"]  &
-  \end{tikzcd}
+\begin{tikzpicture}[vcenter]
+    \node (a) at (-2.5,0) {$A\otimes B\otimes C$};
+    \node (b) at (2.5,0) {$B\otimes C\otimes A$};
+    \node (c) at (0,-1.5) {$B\otimes A\otimes C$};
+    \draw[->] (a) -- node[above, scale=0.7] {$c_{A, B\otimes C}$} (b);
+    \draw[->] (a) -- node[below left, scale=0.7] {$c_{A,B}$} (c);
+    \draw[->] (c) -- node[above left, scale=0.7] {$c_{A,C}$} (b);
+  \end{tikzpicture}
 \end{document}

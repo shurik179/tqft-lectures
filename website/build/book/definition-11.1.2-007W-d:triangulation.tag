@@ -5,7 +5,7 @@
 Any face of a simplex $\sigma \in S$ is again a simplex in $S$. 
 </p>
 </li><li><p>
-The intersection of any two simplices from $S$ is a face of each of them. 
+The intersection of any two simplices from $S$ is either empty or a face of each of them. 
 </p>
 </li>
 </ol></p>

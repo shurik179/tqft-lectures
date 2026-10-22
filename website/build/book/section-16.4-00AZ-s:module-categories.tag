@@ -8,13 +8,13 @@
   <div class="equation">
   \[  \otimes \colon \mathcal{C}\times \mathcal{M}\to \mathcal{M} \]
 </div>
-  <p> which is right exact in $\mathcal{C}$ argument, and with functorial isomorphisms </p>
+  <p> which is right exact in the $\mathcal{C}$ argument, and with functorial isomorphisms </p>
   <div class="equation">
   \begin{align*} & (c_1\otimes c_2)\otimes m \simeq c_1 \otimes (c_2\otimes m)\\ &  \mathbf{1}\otimes m \simeq m \end{align*}
 </div>
   <p> which satisfy the obvious pentagon and unit axioms. </p>
-</article> Note that in many references (e.g., <span class="cite">[<a href="/bibliography/dsps-balanced">DSPS2019</a>]</span>), condition that $\otimes $ is right exact is not part of the definition. However, this condition is necessary for most of what follows, so if we do not include it as part of the definition, we would need to add it as an additional assumption in our theorems. <article class="env-theorem" id="00B1">
-  <p><a class="environment-identifier" href="/tag/00B1">Theorem <span data-tag="00B1">16.4.1</span>.</a> Let $\mathcal{M}$ be a finite module category over a finite tensor category $\mathcal{C}$. Then the action functor $\mathcal{C}\otimes \mathcal{M}\to \mathcal{M}$ is exact in $\mathcal{C}$ and also exact in $\mathcal{M}$. </p>
+</article> Note that in many references (e.g., <span class="cite">[<a href="/bibliography/dsps-balanced">DSPS2019</a>]</span>), the condition that $\otimes $ is right exact is not part of the definition. However, this condition is necessary for most of what follows, so if we do not include it as part of the definition, we would need to add it as an additional assumption in our theorems. <article class="env-theorem" id="00B1">
+  <p><a class="environment-identifier" href="/tag/00B1">Theorem <span data-tag="00B1">16.4.1</span>.</a> Let $\mathcal{M}$ be a finite module category over a finite tensor category $\mathcal{C}$. Then the action functor $\mathcal{C}\times \mathcal{M}\to \mathcal{M}$ is exact in $\mathcal{C}$ and also exact in $\mathcal{M}$. </p>
 </article> We refer the reader to <span class="cite">[<a href="/bibliography/dsps-balanced">DSPS2019</a>, <span class="postnote">Corollary 2.26</span>]</span> for the proof. 
 </p>
 <p>
@@ -33,7 +33,7 @@ In a similar way, one defines the notion of a <em>right</em> module category and
 </p>
 <p>
 <article class="env-example" id="00B3">
-  <p><a class="environment-identifier" href="/tag/00B3">Example <span data-tag="00B3">16.4.2</span>.</a> Any finite linear category has a natural structure of a module category over $\mathbf{Vec_ f}$. </p>
+  <p><a class="environment-identifier" href="/tag/00B3">Example <span data-tag="00B3">16.4.2</span>.</a> Any finite linear category has a natural structure of a module category over $\mathbf{Vec_ f}$ (see discussion at the end of Section&#160;<a href="/tag/004W" data-tag="004W">7.4</a>). </p>
 </article> 
 </p>
 <p>
@@ -43,8 +43,8 @@ In a similar way, one defines the notion of a <em>right</em> module category and
 </p>
 <p>
 <article class="env-example" id="00B5">
-  <p><a class="environment-identifier" href="/tag/00B5">Example <span data-tag="00B5">16.4.4</span>.</a> Let $A$ be an algebra in $\mathcal{C}$, i.e., an object $A\in \mathcal{C}$ together with morphisms $m\colon A\otimes A\to A$, $i\colon \mathbf{1}\to A$ satisfying obvious associativity and unit axioms (see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.8</span>]</span>). A right $A$-module is an object $M\in \mathcal{C}$ together with the action morphism $M\otimes A\to M$, again satisfying obvious axioms. We denote by $\mathbf{Mod}_\mathcal{C}(A)$ the category of right modules over $A$, with the obvious morphisms between them. Then the category $\mathbf{Mod}_\mathcal{C}(A)$ is a finite module category over $\mathcal{C}$. Moreover, it can be shown (see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Corollary 7.10.5</span>]</span>) that every finite $\mathcal{C}$ module category can be obtained in this way. For $\mathcal{C}=\mathbf{Vec_ f}$, this is exactly the statement given in Example&#160;<a href="/tag/00AP" data-tag="00AP">16.2.1</a>. </p>
-  <p>This construction allows one to reduce the study of module categories over $\mathcal{C}$ (which in general are difficult to describe) to the study of modules over an algebra, which is a much more explicit question. This is one of the main tools used to prove results about module categories; proofs of most theorems below are based on this approach. However, since we skip most proofs, we will not go into more details about algebras in categories. </p>
+  <p><a class="environment-identifier" href="/tag/00B5">Example <span data-tag="00B5">16.4.4</span>.</a> Let $A$ be an algebra in $\mathcal{C}$, i.e., an object $A\in \mathcal{C}$ together with morphisms $m\colon A\otimes A\to A$, $i\colon \mathbf{1}\to A$ satisfying obvious associativity and unit axioms (see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.8</span>]</span>). A right $A$-module is an object $M\in \mathcal{C}$ together with the action morphism $M\otimes A\to M$, again satisfying obvious axioms. We denote by $\mathbf{Mod}_\mathcal{C}(A)$ the category of right modules over $A$, with the obvious morphisms between them. Then the category $\mathbf{Mod}_\mathcal{C}(A)$ is a finite module category over $\mathcal{C}$. Moreover, it can be shown (see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Corollary 7.10.5</span>]</span>) that every finite $\mathcal{C}$-module category can be obtained in this way. For $\mathcal{C}=\mathbf{Vec_ f}$, this is exactly the statement given in Example&#160;<a href="/tag/00AP" data-tag="00AP">16.2.1</a>. </p>
+  <p>This construction allows one to reduce the study of module categories over $\mathcal{C}$ (which in general are difficult to describe) to the study of modules over an algebra, which usually makes it much easier. This is one of the main tools used to prove results about module categories; proofs of most theorems below are based on this approach. However, since we skip most proofs, we will not go into more details about algebras in categories. </p>
 </article> 
 </p>
 <p>
@@ -53,7 +53,7 @@ In a similar way, one defines the notion of a <em>right</em> module category and
   <div class="equation">
   \[  J\colon F(c\otimes m)\xrightarrow {\sim }c\otimes F(m)  \]
 </div>
-  <p> satisfying the obvious pentagon and triangle relations. Unless explicitly stated otherwise, we will always assume that $F$ is right exact; we will denote the set of all right exact module functors $\mathcal{M}\to \mathcal{N}$ by </p>
+  <p> satisfying the obvious pentagon relations. Unless explicitly stated otherwise, we will always assume that $F$ is right exact; we will denote the set of all right exact module functors $\mathcal{M}\to \mathcal{N}$ by </p>
   <div class="equation">
   \[  \operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{N})=\text{right exact module functors }\mathcal{M}\to \mathcal{N}.  \]
 </div>
@@ -68,7 +68,7 @@ In a similar way one defines module functors for right module categories and bim
 <p>
 <article class="env-theorem" id="00B7">
   <p><a class="environment-identifier" href="/tag/00B7">Theorem <span data-tag="00B7">16.4.2</span>.</a> Let $\mathcal{M}$, $\mathcal{N}$ be finite module categories over a finite tensor category $\mathcal{C}$. Then the category $\operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{N})$ is a finite $\mathbf{k}$-linear category. </p>
-  <p>If, in addition, $\mathcal{C}, \mathcal{M}_1, \mathcal{M}_2$ are semisimple, then $\operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{N})$ is also semisimple. </p>
+  <p>If, in addition, $\mathcal{C}, \mathcal{M}, \mathcal{N}$ are semisimple, then $\operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{N})$ is also semisimple. </p>
 </article> Proof of the first part can be found in <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Proposition 7.11.6</span>]</span>. (Note that in the book, they did not spell out exact requirements on the module categories; however, if you read the proof, you will see that it works for any finite module categories). 
 </p>
 <p>
@@ -81,7 +81,7 @@ The second part is <span class="cite">[<a href="/bibliography/eno">ENO2005</a>, 
   \[  \mathcal{M}^\vee = \operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{C}).  \]
 </div>
   <p> This category is naturally a finite $\mathcal{D}$-$\mathcal{C}$ bimodule category (compare with Exercise&#160;<a href="/tag/003J" data-tag="003J">5.2.1</a>). </p>
-  <p>In a similar way, we can define category </p>
+  <p>In a similar way, we can define the category </p>
   <div class="equation">
   \[  {}^\vee \mathcal{M}= \operatorname{Fun}_{\mathcal{D}^{\mathrm{mp}}}(\mathcal{M}, \mathcal{D})  \]
 </div>
@@ -90,6 +90,6 @@ The second part is <span class="cite">[<a href="/bibliography/eno">ENO2005</a>, 
 </p>
 <p>
 <article class="env-lemma" id="00B9">
-  <p><a class="environment-identifier" href="/tag/00B9">Lemma <span data-tag="00B9">16.4.3</span>.</a> Let $\mathcal{C}$, $\mathcal{D}$ be finite tensor categories. The 2-category of finite $\mathcal{C}$-$\mathcal{D}$ bimodule categories is equivalent to the 2-category of finite $(\mathcal{C}\boxtimes \mathcal{D}^{{\mathrm{mp}}})$ module categories. In particular, 2-category of left $\mathcal{C}$-module categories is equivalent to the 2-category of right $\mathcal{C}^{\mathrm{mp}}$-module categories. </p>
+  <p><a class="environment-identifier" href="/tag/00B9">Lemma <span data-tag="00B9">16.4.3</span>.</a> Let $\mathcal{C}$, $\mathcal{D}$ be finite tensor categories. The 2-category of finite $\mathcal{C}$-$\mathcal{D}$ bimodule categories is equivalent to the 2-category of finite $(\mathcal{C}\boxtimes \mathcal{D}^{{\mathrm{mp}}})$-module categories. In particular, the 2-category of left $\mathcal{C}$-module categories is equivalent to the 2-category of right $\mathcal{C}^{\mathrm{mp}}$-module categories. </p>
 </article> 
 </p>

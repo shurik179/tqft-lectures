@@ -5,7 +5,7 @@
 Objects $A, B\in \mathcal{C}$. 
 </p>
 </li><li><p>
-1-morphisms $\operatorname{ev}\colon A\otimes B\to \mathbf{1}$, $\operatorname{coev}\colon \mathbf{1}\to B\otimes A$. 
+1-morphisms $\mathrm{ev}\colon A\otimes B\to \mathbf{1}$, $\mathrm{coev}\colon \mathbf{1}\to B\otimes A$. 
 </p>
 </li><li><p>
 Invertible 2-morphisms $\alpha \colon z_ A\to 1_{A}$, $\beta \colon z_ B\to 1_{B}$, where $z_ A$, $z_ B$ are defined by (<a href="/tag/005G" data-tag="005G">8.2.1</a>). 

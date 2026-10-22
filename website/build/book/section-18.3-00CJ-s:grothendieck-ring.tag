@@ -23,10 +23,11 @@ Since $\mathcal{C}$ is a fusion category, $\mathbf{Gr}(\mathcal{C})$ has an addi
   \[  [X_ i][X_ j]=\sum _ k N_{ij}^ k [X_ k]  \]
 </div>
 <p>
- (these constants are sometimes called the <em>Clebsch–Gordan coefficients</em>). One can also turn the ring $\mathbf{Gr}(\mathcal{C})$ into an algebra over $\mathbf{k}$ by defining 
+ (these constants are sometimes called the <em>fusion coefficients</em>). One can also turn the ring $\mathbf{Gr}(\mathcal{C})$ into an algebra over $\mathbf{k}$ by defining 
 </p>
-<div class="equation">
-  \[  \mathbf{Gr}_\mathbf{k}(\mathcal{C})=\mathbf{Gr}(\mathcal{C})\otimes _\mathbb {Z}\mathbf{k},  \]
+<div class="equation" id="00JU">
+    <span class="equation-label"><a href="/tag/00JU" data-tag="00JU">18.3.1</a></span>
+    <div>\begin{equation} \label{e:verlinde} \mathbf{Gr}_\mathbf{k}(\mathcal{C})=\mathbf{Gr}(\mathcal{C})\otimes _\mathbb {Z}\mathbf{k}, \end{equation}</div>
 </div>
 <p>
  in other words, replacing the abelian group with basis $[X_ i]$ by a vector space over $\mathbf{k}$ with the same basis; in physics, this algebra is sometimes called the <em>Verlinde algebra</em> of $\mathcal{C}$. 
@@ -43,8 +44,8 @@ Since $\mathcal{C}$ is a fusion category, $\mathbf{Gr}(\mathcal{C})$ has an addi
 <article class="env-exercise" id="00CM">
   <p><a class="environment-identifier" href="/tag/00CM">Exercise <span data-tag="00CM">18.3.2</span>.</a> Let $\mathcal{C}$ be a spherical fusion category. Let $\mathbf{d}\in \mathbf{Gr}_\mathbf{k}(\mathcal{C})$ be defined by </p>
   <div class="equation" id="00CN">
-    <span class="equation-label"><a href="/tag/00CN" data-tag="00CN">18.3.1</a></span>
-    <div>\begin{equation} \label{d:dd} \mathbf{d}= \sum _{X\in \mathcal{O}(\mathcal{C})}d_ X [X]. \end{equation}</div>
+    <span class="equation-label"><a href="/tag/00CN" data-tag="00CN">18.3.2</a></span>
+    <div>\begin{equation} \label{e:dd} \mathbf{d}= \sum _{X\in \mathcal{O}(\mathcal{C})}d_ X [X]. \end{equation}</div>
 </div>
   <p> Prove that then, for any $y \in \mathbf{Gr}_\mathbf{k}(\mathcal{C})$, we have </p>
   <div class="equation">

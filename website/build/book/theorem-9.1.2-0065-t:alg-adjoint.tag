@@ -5,7 +5,7 @@
 $M$ has a right adjoint. 
 </p>
 </li><li><p>
-There exists an $A$-$B$-bimodule $N$, an element $e=\sum _{i=1}^ k n_ i\otimes m_ i\in N\otimes M$, and a morphism of $B$-bimodules $(\,  ,\, )\colon M\otimes _ A N\to B$ such that $e$ is central: for any $x\in A$, 
+There exists an $A$-$B$-bimodule $N$, an element $e=\sum _{i=1}^ k n_ i\otimes m_ i\in N\otimes _ B M$, and a morphism of $B$-bimodules $(\,  ,\, )\colon M\otimes _ A N\to B$ such that $e$ is central: for any $x\in A$, 
 </p>
 <div class="equation">
   \[  \sum (xn_ i)\otimes m_ i=\sum n_ i\otimes (m_ i x)  \]

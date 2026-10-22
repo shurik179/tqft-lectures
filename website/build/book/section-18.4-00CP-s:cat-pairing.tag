@@ -3,7 +3,7 @@
  Our next goal is to show that for spherical fusion categories, we can repeat many of the same constructions we did for Frobenius algebras. We begin with the most fundamental one, the Frobenius pairing. 
 </p>
 <p>
-Recall that for a symmetric Frobenius algebra $A$, we have a counit $\varepsilon \colon A\to \mathbf{k}$ which gives rise to non-degenerate symmetric bilinear pairing $(a,b)=\operatorname{tr}(ab)$. More generally, for any $n\ge 1$ we defined the map 
+Recall that for a symmetric Frobenius algebra $A$, we have a counit $\varepsilon \colon A\to \mathbf{k}$ which gives rise to a non-degenerate symmetric bilinear pairing $(a,b)=\varepsilon (ab)$. More generally, for any $n\ge 1$ we defined the map 
 </p>
 <div class="equation">
   \begin{align*}  A^{\otimes n}& \to \mathbf{k}\\  a_1\otimes \dots \otimes a_ n & \mapsto \varepsilon (a_1\dots a_ n) \end{align*}
@@ -12,8 +12,8 @@ Recall that for a symmetric Frobenius algebra $A$, we have a counit $\varepsilon
  which was invariant under cyclic permutation of arguments. 
 </p>
 <p>
-It is easy to define an analog of this for spherical categories. <article class="env-definition" id="">
-  <p><a class="environment-identifier" href="/tag/">Definition <span data-tag="">18.4.1</span>.</a>Let $\mathcal{C}$ be a spherical fusion category. We define the functor $\mathcal{C}^{\boxtimes n}\to \mathbf{Vec_ f}$ by </p>
+It is easy to define an analog of this for spherical categories. <article class="env-definition" id="00JW">
+  <p><a class="environment-identifier" href="/tag/00JW">Definition <span data-tag="00JW">18.4.1</span>.</a> Let $\mathcal{C}$ be a spherical fusion category. We define the functor $\mathcal{C}^{\boxtimes n}\to \mathbf{Vec_ f}$ by </p>
   <div class="equation">
   \[  \langle A_1\boxtimes \dots \boxtimes A_ n\rangle = \operatorname{Hom}(\mathbf{1}, A_1\otimes \dots \otimes A_ n).  \]
 </div>
@@ -56,14 +56,14 @@ For $\varphi \in \langle A_1\boxtimes \dots \boxtimes A_ m, X\rangle $, $\psi \i
 </p>
 <div class="equation" id="00CT">
     <span class="equation-label"><a href="/tag/00CT" data-tag="00CT">18.4.3</a></span>
-    <div>\begin{equation} \label{e:composition} \varphi \underset {\scriptstyle X}{\circ } \psi =(1\otimes \operatorname{ev}_ X\otimes 1)\varphi \otimes \psi \in \langle A_1, \dots , A_ m, B_1, \dots , B_ n\rangle . \end{equation}</div>
+    <div>\begin{equation} \label{e:composition} \varphi \underset {\scriptstyle X}{\circ } \psi =(1\otimes \mathrm{ev}_{X^*}\otimes 1)(\varphi \otimes \psi )\in \langle A_1, \dots , A_ m, B_1, \dots , B_ n\rangle . \end{equation}</div>
 </div>
 <p>
  In particular, taking direct sum over all simple $X$, we get a morphism 
 </p>
 <div class="equation" id="00CU">
     <span class="equation-label"><a href="/tag/00CU" data-tag="00CU">18.4.4</a></span>
-    <div>\begin{equation} \label{e:contraction} \bigoplus _{X\in \mathcal{O}(\mathcal{C})}\langle A_1, \dots , A_ m, X\rangle \otimes \langle X^*, B_1, \dots , B_ n\rangle  \simeq \langle A_1, \dots , A_ m, B_1, \dots , B_ n\rangle  \end{equation}</div>
+    <div>\begin{equation} \label{e:contraction} \bigoplus _{X\in \mathcal{O}(\mathcal{C})}\langle A_1, \dots , A_ m, X\rangle \otimes \langle X^*, B_1, \dots , B_ n\rangle  \to \langle A_1, \dots , A_ m, B_1, \dots , B_ n\rangle  \end{equation}</div>
 </div>
 <p>
 <article class="env-lemma" id="00CV">
@@ -81,7 +81,7 @@ Note that for any objects $A,B\in \operatorname{Obj}\mathcal{C}$, we have a non-
 </p>
 <div class="equation" id="00CW">
     <span class="equation-label"><a href="/tag/00CW" data-tag="00CW">18.4.5</a></span>
-    <div>\begin{equation} \label{e:pairing} (\varphi , \varphi ')=(\mathbf{1}\xrightarrow {\operatorname{coev}_ A}A\otimes A^*\xrightarrow {\varphi \otimes \varphi '} B\otimes B^*\xrightarrow {\operatorname{ev}_ B}\mathbf{1}). \end{equation}</div>
+    <div>\begin{equation} \label{e:pairing} (\varphi , \varphi ')=(\mathbf{1}\xrightarrow {\mathrm{coev}_ A}A\otimes A^*\xrightarrow {\varphi \otimes \varphi '} B\otimes B^*\xrightarrow {\mathrm{ev}_{B^*}}\mathbf{1}). \end{equation}</div>
 </div>
 <p>
  In particular, this gives us a non-degenerate pairing 
@@ -102,7 +102,7 @@ Note that for any objects $A,B\in \operatorname{Obj}\mathcal{C}$, we have a non-
 </div>
   <p> by </p>
   <div class="equation">
-  \[  (\mathbf{1}\xrightarrow {\operatorname{coev}_ A}A\otimes A^*\xrightarrow {\varphi \otimes \varphi '}X\otimes X^*) = (\varphi , \psi )_ X \cdot \operatorname{coev}_ X  \]
+  \[  (\mathbf{1}\xrightarrow {\mathrm{coev}_ A}A\otimes A^*\xrightarrow {\varphi \otimes \psi }X\otimes X^*) = (\varphi , \psi )_ X \cdot \mathrm{coev}_ X  \]
 </div>
   <p> (note that since $X$ is simple, Schur's lemma implies that the space $\operatorname{Hom}_\mathcal{C}(\mathbf{1}, X\otimes X^*)$ is one-dimensional). In the pivotal case, this differs from the pairing (<a href="/tag/00CW" data-tag="00CW">18.4.5</a>) by a factor of $\dim X$: for $\varphi \in \operatorname{Hom}(A,X)$, $\psi \in \operatorname{Hom}(A^*,X^*)$, we have $(\varphi ,\psi )_ X=\frac{1}{\dim X} (\varphi ,\psi )$. </p>
 </article> 

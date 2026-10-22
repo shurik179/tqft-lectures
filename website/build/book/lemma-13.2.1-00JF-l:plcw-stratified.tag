@@ -1,0 +1,3 @@
+<article class="env-lemma" id="00JF">
+  <p><a class="environment-identifier" href="/tag/00JF">Lemma <span data-tag="00JF">13.2.1</span>.</a> Let $M$ be a closed stratified 2-manifold, and $K$, $K'$ two PLCW decompositions of $M$ which are transversal to the stratification. Then one can connect $K$, $K'$ by a sequence of elementary subdivisions and their inverses so that all PLCW decomposition appearing in the process are again transversal to the stratification. </p>
+</article>

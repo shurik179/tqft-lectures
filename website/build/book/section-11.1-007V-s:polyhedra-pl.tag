@@ -13,7 +13,7 @@
 Any face of a simplex $\sigma \in S$ is again a simplex in $S$. 
 </p>
 </li><li><p>
-The intersection of any two simplices from $S$ is a face of each of them. 
+The intersection of any two simplices from $S$ is either empty or a face of each of them. 
 </p>
 </li>
 </ol></p>
@@ -33,7 +33,7 @@ Any two triangulations of a finite polyhedron $P$ admit a common subdivision: if
 </li>
 </ol></p>
 </article> We refer the reader to <span class="cite">[<a href="/bibliography/rourke">RS1982</a>, <span class="postnote">Theorem 2.11, Addendum 2.12</span>]</span> for the proof. <article class="env-definition" id="">
-  <p><a class="environment-identifier" href="/tag/">Definition <span data-tag="">11.1.3</span>.</a> Let $P$ be a polyhedron. A function $f\colon P\to \mathbb {R}^ m$ is called <em>piecewise linear</em> (PL) if it is continuous and there exists a triangulation of $P$ such that the restriction of $f$ to each simplex of the triangulation is linear. </p>
+  <p><a class="environment-identifier" href="/tag/">Definition <span data-tag="">11.1.3</span>.</a> Let $P$ be a polyhedron. A function $f\colon P\to \mathbb {R}^ m$ is called <em>piecewise linear</em> (PL) if it is continuous and there exists a triangulation of $P$ such that the restriction of $f$ to each simplex of the triangulation is affine. </p>
   <p>For polyhedra $P\subset \mathbb {R}^ N$, $L\subset \mathbb {R}^ m$, a map $f\colon P\to L$ is piecewise linear if it is piecewise linear as a map $P\to \mathbb {R}^ m$. </p>
 </article> It is easy to see that the composition of PL maps is again PL; thus, we get a category of PL polyhedra. 
 </p>
@@ -44,8 +44,8 @@ Any two triangulations of a finite polyhedron $P$ admit a common subdivision: if
 </p>
 <p>
 <article class="env-definition" id="007Y">
-  <p><a class="environment-identifier" href="/tag/007Y">Definition <span data-tag="007Y">11.1.4</span>.</a> Let $M$ be a polyhedron. We will say that $M$ is a <em>PL manifold</em> of dimension $n$ if, for every point $x \in M$, there exists an open neighborhood $U \subset M$ containing $x$ and a piecewise linear homeomorphism $f\colon U \to U'$ where $U'$ is a neighborhood of 0 in $\mathbb {R}^ n$. </p>
-</article> <article class="env-remark" id="">
+  <p><a class="environment-identifier" href="/tag/007Y">Definition <span data-tag="007Y">11.1.4</span>.</a> Let $M$ be a polyhedron. We will say that $M$ is a <em>PL manifold</em> of dimension $n$ if every point $x \in M$ has a neighborhood $N\subset M$ which is itself a polyhedron, together with a piecewise linear homeomorphism $f\colon N \to \sigma $ onto an $n$-simplex $\sigma $ such that $f(x)$ lies in the interior of $\sigma $. </p>
+</article> (Equivalently, as in <span class="cite">[<a href="/bibliography/rourke">RS1982</a>, <span class="postnote">1.8</span>]</span>, one can require that $x$ have an open neighborhood which is PL homeomorphic to an open subset of $\mathbb {R}^ n$; this, however, requires defining PL maps on open subsets of polyhedra, which we skip.) <article class="env-remark" id="">
   <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">11.1.2</span>.</a>If $M$ is a PL manifold, then its underlying topological space is automatically a topological manifold. The converse, however, is not true: it is possible to construct a polyhedron $P$ such that the underlying topological space is a topological manifold, yet $P$ is not a PL manifold. </p>
 </article> 
 </p>

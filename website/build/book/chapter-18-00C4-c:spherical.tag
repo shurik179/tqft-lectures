@@ -10,5 +10,5 @@ Throughout this chapter, $\mathcal{C}$ is a spherical fusion category over an al
 We denote by $\mathcal{O}(\mathcal{C})$ the set of isomorphism classes of simple objects in $\mathcal{C}$; by definition of a fusion category, it is a finite set, and we will choose a representative $X_ i\in \mathcal{C}$ for every $i\in \mathcal{O}(\mathcal{C})$. Abusing the language, we will write things such as $\bigoplus _{X\in \mathcal{O}(\mathcal{C})} \operatorname{End}(X)$ instead of $\bigoplus _{i\in \mathcal{O}(\mathcal{C})}\operatorname{End}(X_ i)$. All our formulas will be independent of the choice of representatives. 
 </p>
 <p>
-It is known that any pivotal category is monoidally equivalent to a strictly pivotal category, i.e., a category in which $V^{**}=V$. Therefore in most formulas below we will suppress $\delta $, in the same way as when working with monoidal categories, we frequently suppress the associativity isomorphisms. 
+It is known that any pivotal category is monoidally equivalent to a strictly pivotal category, i.e., a category in which $V^{**}=V$ and $\delta =\operatorname{id}$. Therefore in most formulas below we will suppress $\delta $, in the same way as when working with monoidal categories, we frequently suppress the associativity isomorphisms. 
 </p>

@@ -1,0 +1,3 @@
+<article class="env-remark" id="00K1">
+  <p><a class="environment-identifier" href="/tag/00K1">Remark <span data-tag="00K1">18.6.1</span>.</a> If we consider $E$ as an object in $\mathcal{C}\boxtimes \mathcal{C}^{\mathrm{mp}}$, then one can show that it has a canonical structure of an algebra in that category; this algebra is sometimes called the <em>canonical algebra</em> of $\mathcal{C}$, see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Example 7.9.14</span>]</span>, where it is shown that $E\simeq \underline{\operatorname{Hom}}(\mathbf{1},\mathbf{1})$, where $\underline{\operatorname{Hom}}$ is the so-called inner hom. </p>
+</article>

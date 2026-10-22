@@ -17,14 +17,17 @@ A <em>monoid</em> is a set together with an associative multiplication operation
 <p>
 <article class="env-theorem" id="000G">
   <p><a class="environment-identifier" href="/tag/000G">Theorem <span data-tag="000G">2.3.1</span>.</a> Let $M$ be a monoid and $a_1, \dots , a_ n\in M$. Consider all possible expressions obtained by writing $a_1, \dots , a_ n$ (in this order), then inserting some copies of $1$ and then putting parentheses so that multiplications are just binary products, e.g., $(a_1 \cdot 1) \cdot (1 \cdot a_2) $. Then all of them are equal: if $X_1, X_2$ are two such expressions (with the same $a_1, \dots , a_ n$), then $X_1=X_2$. </p>
-</article> It may seem obvious, but in fact it is not quite trivial; essentially it is the statement that if we construct a graph whose vertices correspond to different expressions written above, and edges to applications of the associativity and unit relations, then this graph is connected. 
+</article> It may seem obvious, but in fact it is not quite trivial; essentially it is the statement that if we construct a graph whose vertices correspond to different expressions written above, and edges correspond to applications of the associativity and unit relations, then this graph is connected. 
 </p>
 <p>
 If we only include $a_1, \dots , a_ n$ but no 1's, then such expressions are naturally described by planar binary trees. For example, the bracketings $((a_1 a_2)a_3) a_4$ and $(a_1 a_2)(a_3 a_4)$ correspond to the trees below: 
 </p>
 <div class="centered"> <img class="includegraphics" src="/static/figures/c2-fig01.svg" /> &#8195;&#8195;<img class="includegraphics" src="/static/figures/c2-fig02.svg" /> </div>
 <p>
- Adding ones requires a minor modification, adding appropriately colored leaves to the tree. 
+ In particular, this implies that the number of such bracketings is given by the famous Catalan numbers. 
+</p>
+<p>
+Adding ones requires a minor modification, adding appropriately colored leaves to the tree. 
 </p>
 <p>
 For categories, the analogous structure is that of a monoidal category: a category with a functor $\otimes \colon \mathcal{C}\times \mathcal{C}\to \mathcal{C}$ and a unit object $\mathbf{1}\in \mathcal{C}$. 
@@ -207,6 +210,15 @@ This is a natural generalization of the coherence theorem for monoids (Theorem&#
 </article> 
 </p>
 <p>
+<article class="env-remark" id="00HX">
+  <p><a class="environment-identifier" href="/tag/00HX">Remark <span data-tag="00HX">2.3.3</span>.</a> If $\mathcal{A}$ is a semisimple locally finite $\mathbf{k}$-linear monoidal category, with simple objects $X_ i$, $i\in I$, then tensor product allows us to define structure constants $N_{ij}^ k$ by </p>
+  <div class="equation">
+  \[  X_ i \otimes X_ j \simeq \bigoplus _ k N_{ij}^ k X_ k  \]
+</div>
+  <p> (in physics, these formulas are sometimes called <em>fusion rules</em>). However, as Exercise&#160;<a href="/tag/000U" data-tag="000U">2.3.2</a> shows, fusion coefficients $N_{ij}^ k$ are not enough to define the monoidal structure on $\mathcal{A}$. Indeed, for $\mathbf{Vec}_ G^\omega $ the fusion coefficients are the same as for $\mathbf{Vec}_ G$, but in general, these two categories are not monoidally equivalent. </p>
+</article> 
+</p>
+<p>
 We can restate Mac Lane's coherence theorem as follows. <article class="env-theorem" id="000V">
   <p><a class="environment-identifier" href="/tag/000V">Theorem <span data-tag="000V">2.3.3</span>.</a> Any monoidal category is monoidally equivalent to a strict monoidal category. </p>
 </article> 
@@ -219,4 +231,7 @@ We can restate Mac Lane's coherence theorem as follows. <article class="env-theo
 
 </figure></p>
 </article> 
+</p>
+<p>
+Note that at the moment, these diagrams are just for illustration purposes, to make it easier to follow algebraic proofs. We will later discuss that in fact, one can prove algebraic results by manipulating diagrams; see Section&#160;<a href="/tag/00C5" data-tag="00C5">18.1</a>. 
 </p>

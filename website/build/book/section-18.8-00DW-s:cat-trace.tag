@@ -2,9 +2,9 @@
 <p>
  Recall from Section&#160;<a href="/tag/006X" data-tag="006X">9.4</a> that for a bimodule $M$ over an associative algebra $A$, we defined the spaces of invariants and coinvariants by 
 </p>
-<div class="equation" >
-    <span class="equation-label">18.8.1</span>
-    <div>\begin{equation}  \begin{aligned}  M^{A}& =\operatorname{Hom}(A,M)=\{ m\in M\;  | \; am=ma \text{ for any } a\in A\} \\  M_{A}& =A\otimes _{A^ e} M = M/\langle am-ma\rangle  \end{aligned} \end{equation}</div>
+<div class="equation" id="00K4">
+    <span class="equation-label"><a href="/tag/00K4" data-tag="00K4">18.8.1</a></span>
+    <div>\begin{equation} \label{e:inv-coinv} \begin{aligned}  M^{A}& =\operatorname{Hom}(A,M)=\{ m\in M\;  | \; am=ma \text{ for any } a\in A\} \\  M_{A}& =A\otimes _{A^ e} M = M/\langle am-ma\rangle  \end{aligned} \end{equation}</div>
 </div>
 <p>
  where $\operatorname{Hom}$ is computed in the category of $A$-bimodules, or equivalently, modules over $A^ e=A\otimes A^{\mathrm{op}}$. In particular, for $M=A$, these definitions give 
@@ -107,14 +107,14 @@ As with the definition of the balanced tensor product, it is easy to show that $
 </article> A proof of this theorem can be found in <span class="cite">[<a href="/bibliography/fuchs-schaumann-schweigert-trace">FSS2017</a>, <span class="postnote">Theorem 3.3</span>]</span>. 
 </p>
 <p>
-Finally, recall that for a module over a separable symmetric Frobenius algebra, one has isomorphism $M_{(A)}\simeq M^{(A)}$ given by $m\mapsto \sum x_ imx^ i$, see Section&#160;<a href="/tag/006Z" data-tag="006Z">9.4.1</a>. The following theorem is a categorical analog of this statement. 
+Finally, recall that for a bimodule $M$ over a separable symmetric Frobenius algebra $A$, one has an isomorphism $M_{A}\simeq M^{A}$ given by $m\mapsto \sum x_ imx^ i$, see Lemma&#160;<a href="/tag/006Z" data-tag="006Z">9.4.1</a>. The following theorem is a categorical analog of this statement. 
 </p>
 <p>
 <article class="env-theorem" id="00E3">
   <p><a class="environment-identifier" href="/tag/00E3">Theorem <span data-tag="00E3">18.8.3</span>.</a> Let $\mathcal{M}$ be a finite bimodule category over a pivotal fusion category $\mathcal{C}$. Let functor $I\colon \mathcal{M}\to \mathcal{Z}(\mathcal{M})$ be defined by </p>
-  <div class="equation" >
-    <span class="equation-label">18.8.4</span>
-    <div>\begin{equation}  I(M)= \bigoplus X_ i\otimes M\otimes X_ i^* \end{equation}</div>
+  <div class="equation" id="00K5">
+    <span class="equation-label"><a href="/tag/00K5" data-tag="00K5">18.8.4</a></span>
+    <div>\begin{equation} \label{e:induction-bimodule} I(M)= \bigoplus X_ i\otimes M\otimes X_ i^* \end{equation}</div>
 </div>
   <p> with the half-braiding on $I(M)$ defined in the same way as in Theorem&#160;<a href="/tag/00DU" data-tag="00DU">18.7.5</a>. </p>
   <p>Then $I$ has a natural structure of a balanced functor, and it gives an equivalence of categories $\mathcal{Z}(\mathcal{M})\simeq \setbox 0\hbox{\large $\circlearrowleft $} \rlap {\hbox to\wd 0{\hss }}$×$\hss $</p>

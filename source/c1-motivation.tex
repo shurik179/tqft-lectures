@@ -63,7 +63,7 @@ equations of motion in classical mechanics.
 In quantum mechanics, the state of the particle is described by the wave
 function $\psi$, a vector in some Hilbert space $\calH_N$; for a single
 particle moving in the configuration space $N$, $\calH_N$ is the space of
-square-integrable functions on $N$:
+complex-valued square-integrable functions on $N$:
 \begin{equation*}
 	\psi \in \calH_N \cong L^2(N).
 \end{equation*}
@@ -94,17 +94,17 @@ particle from $x_0$ at $t_0$ to $x_1$ at $t_1$ contribute to its evolution.
 This prescription of integration over all trajectories is sometimes called
 ``sum over histories''.
 
-Formula \eqref{e:feynman1} expresses the evolution operator in terms of
-an integral over the infinite-dimensional space of paths. Making sense of such
+Formula \eqref{e:feynman1} expresses the evolution operator in terms of an
+integral over the infinite-dimensional space of paths. Making sense of such
 integrals is non-trivial; however, heuristically one can argue that in the
 limit $\hbar \to 0$, the integral in \eqref{e:feynman1} is dominated by the
 contributions from neighborhoods of the critical points of the action. For
-finite-dimensional integrals of this form, the method of stationary phase allows
-one to write an asymptotic expansion in powers of $\hbar$; using that as
-inspiration, one can also write similar formulas for the asymptotic expansion of
-the integral \eqref{e:feynman1}. The lowest-order term in this expansion
-corresponds to the contribution from the classical path defined in
-\eqref{e:stationary-path}.
+finite-dimensional integrals of this form, this can be made rigorous: the
+method of stationary phase allows one to write an asymptotic expansion in
+powers of $\hbar$; using that as inspiration, one can also write similar
+formulas for the asymptotic expansion of the integral \eqref{e:feynman1}. The
+lowest-order term in this expansion corresponds to the contribution from the
+classical path defined in \eqref{e:stationary-path}.
 
 In Table~\ref{tab:mechanics}, we summarize the main structures of classical
 mechanics and the analogous quantities in quantum mechanics. In the next
@@ -128,7 +128,7 @@ evolution in a quantum field theory.
       %& $K(x_1,x_0) = \int e^{\frac{i}{\hbar} S[\gamma]} D\ga$
       \\[5pt]
     Laws of motion
-    &\parbox[t]{5cm}{Stationary action principle\par
+    &\parbox[t]{4.5cm}{Stationary action principle\par
     	\quad $\delta S[\ga]=0$ (fixed endpoints)
     }
     & \parbox[t]{5.5cm}{
@@ -234,11 +234,11 @@ operator $U\colon \calH_{N_0}\to \calH_{N_1}$.
 
 
 The above formulas freely use integrals over infinite-dimensional spaces of
-paths/fields, which are very hard to define rigorously; there are many
-continuum quantum field theories for which a complete rigorous construction of
-the path integral is not currently available. Usually the best one can do is to
-write the asymptotic formulas, expanding the operator $U$ or the kernel $K$ as
-a series in powers of $\hbar$, and even that requires a lot of work.
+paths/fields, which are very hard to define rigorously. For that reason, for a
+general quantum field theory no  complete rigorous construction of the path
+integral is currently available. Usually the best one can do is to write the
+asymptotic formulas, expanding the operator $U$ or the kernel $K$ as a series
+in powers of $\hbar$, and even that requires a lot of work.
 
 However, if we are willing to ignore these problems for now, we can
 use the path integral formula \eqref{e:time-evolution} to establish various
@@ -286,16 +286,17 @@ Table~\ref{tab:qft}.
 		& \multicolumn{2}{c|}{$S[\ph]=\int_M \calL(\ph, \del_\mu\ph) d^{n}x$}
 		%&$K(\ph_1,\ph_0) = \int e^{\frac{i}{\hbar} S[\Phi]} D\Phi$
     \\[5pt]
-		Laws of motion
-		&\parbox[t]{5cm}{Euler--Lagrange equations\par
+		\parbox[t]{1.4cm}{Laws of \par motion}
+		&\parbox[t]{4cm}{Euler--Lagrange equations\par
 			\quad $\delta S[\ph]=0$
 		}
-		& \parbox[t]{6cm}{
+		& \parbox[t]{5.8cm}{
 			$(U \psi)[\ph_1] = \int_{\calF_N} K(\ph_1,\ph_0) \psi[\ph_0] D \ph_0$\par
       $K(\ph_1,\ph_0) = \int e^{\frac{i}{\hbar} S[\Phi]} D\Phi$
 		}\\
 		\hline
 	\end{tabular}
+  \medskip
 	\caption{A schematic comparison of main structures in classical
     and quantum field theory. See main text for details.}
 	\label{tab:qft}
@@ -331,8 +332,8 @@ These two pieces of data should satisfy certain conditions for consistency:
     \begin{equation}\label{e:qft_axiom1a}
       \calH_{N_1\sqcup N_2} \cong \calH_{N_1}\otimes \calH_{N_2}.
     \end{equation}
-  
-    Similarly, for a disjoint union of two $n$-manifolds with boundary, we 
+
+    Similarly, for a disjoint union of two $n$-manifolds with boundary, we
     require
     \begin{equation}\label{e:qft_axiom1b}
       Z_{M_1\sqcup M_2} = Z_{M_1}\otimes Z_{M_2}.
@@ -456,8 +457,8 @@ These two pieces of data should satisfy certain conditions for consistency:
     			\draw [bend left=15, looseness=0.75] (51.center) to (52.center);
     			\draw [bend right=45, looseness=0.50] (51.center) to (31.center);
     			\draw [bend left=60, looseness=0.50] (51.center) to (31.center);
-    			\draw [bend right=15] (53.center) to (54.center);
-    			\draw [dashed, bend left=15] (53.center) to (54.center);
+    			\draw [cut, bend right=15] (53.center) to (54.center);
+    			\draw [cut, dashed, bend left=15] (53.center) to (54.center);
     			\node[left] at ($(45.center)+(9.00,0.80)$) {$M_1$};
     			\node[right] at ($(45.center)+(+0.00,0.90)$) {$M_2$};
     			\node[left] at ($(45.center)+(+5.00,-0.50)$) {$N$};
@@ -505,14 +506,13 @@ signature $(1, n-1)$. However, we will be interested in a very special case,
 namely when all the structures above do not use the metric on spacetime; thus,
 we only require $M$ to be an oriented smooth manifold. Such theories are called
 \emph{topological}. The most famous example of such a theory is Chern--Simons
-theory\footnote{This is a minor simplification: Chern--Simons theory is not 
-  strictly topological -- it has framing anomaly. We will discuss it in 
-  more detail in \chref{c:321}} (see \ocite{witten-jones}), in which the 
-spacetime $M$ must be
-3-dimensional, and fields are $\SU(r)$ connections on $M$. After choosing a
-trivialization of the bundle, these fields can be described by one-forms,
-usually denoted by $A$, with values in the Lie algebra $\su(r)$. The action is
-then given by
+theory\footnote{This is a minor simplification: Chern--Simons theory is not
+  strictly topological --- it has a framing anomaly. We will discuss it in
+  more detail in \chref{c:321}.} (see \ocite{witten-jones}), in which the
+spacetime $M$ must be 3-dimensional, and fields are $\SU(r)$ connections on
+$M$. After choosing a trivialization of the bundle, these fields can be
+described by one-forms, usually denoted by $A$, with values in the Lie algebra
+$\su(r)$. The action is then given by
 \begin{equation}
   S[A] = \frac{k}{4 \pi} \int_M \tr(A\wedge dA + \tfrac{2}{3}A\wedge A\wedge A).
 \end{equation}
@@ -574,15 +574,14 @@ disk, the cylinder, and the pair of pants.
 
 Of course, we need to have some compatibility conditions to ensure that
 different ways of gluing the manifold from pieces give the same result;
-essentially, we are trying to define manifolds by ``generators and
-relations''. For $n=2$ it is not too hard (we will do so in
-\chref{c:2d-classification}); for larger $n$, it is harder --- e.g., for
-$n=3$ we can consider the so-called Heegaard decompositions (which already
-requires infinitely many blocks, namely all handlebodies of arbitrary
-genus) or use surgery along (framed) links. The difficulty lies in how fast the data
-grows with higher dimensions. Ideally, we would want the number of
-generators/relations to be as small as possible in a TQFT, or at least
-finite. This leads to the notion of an extended TQFT.
+essentially, we are trying to define manifolds by ``generators and relations''.
+For $n=2$ it is not too hard (we will do so in \chref{c:2d-classification}); for
+larger $n$, it is harder --- e.g., for $n=3$ we can consider the so-called
+Heegaard decompositions (which already requires infinitely many blocks, namely
+all handlebodies of arbitrary genus) or use surgery along (framed) links. The
+difficulty lies in how fast the data grows with higher dimensions. Ideally, we
+would want the number of generators/relations to be as small as possible in a
+TQFT, or at least finite. This leads to the notion of an extended TQFT.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Toward extended TQFT}\label{s:xtqft}
@@ -602,14 +601,14 @@ manifolds, what kind of data should be assigned to them? And then what about the
 next level?
 
 
-One possible approach to describing  TQFTs with pieces of any codimensions
+One possible approach to describing TQFTs with pieces of any codimension
 is by using the language of higher categories. Very informally, an
 $n$-category is an algebraic structure which has objects, 1-morphisms
 between them, 2-morphisms between 1-morphisms, and so on, up to
-$n$-morphisms. Defining it rigorously quite difficult (we will talk more
+$n$-morphisms. Defining it rigorously is quite difficult (we will talk more
 about higher categories in \chref{c:higher-cat}). Thus, we could try to
-assign to a every zero-dimensional manifold an object of $n$-category, to a
-1-dimensional object, a 1-morphism, and so on. This leads to the notion of
+assign to every zero-dimensional manifold an object of an $n$-category, to a
+1-dimensional manifold, a 1-morphism, and so on. This leads to the notion of
 \emph{extended TQFT}.
 
 

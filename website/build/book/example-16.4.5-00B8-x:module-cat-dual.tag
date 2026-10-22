@@ -4,7 +4,7 @@
   \[  \mathcal{M}^\vee = \operatorname{Fun}_\mathcal{C}(\mathcal{M}, \mathcal{C}).  \]
 </div>
   <p> This category is naturally a finite $\mathcal{D}$-$\mathcal{C}$ bimodule category (compare with Exercise&#160;<a href="/tag/003J" data-tag="003J">5.2.1</a>). </p>
-  <p>In a similar way, we can define category </p>
+  <p>In a similar way, we can define the category </p>
   <div class="equation">
   \[  {}^\vee \mathcal{M}= \operatorname{Fun}_{\mathcal{D}^{\mathrm{mp}}}(\mathcal{M}, \mathcal{D})  \]
 </div>

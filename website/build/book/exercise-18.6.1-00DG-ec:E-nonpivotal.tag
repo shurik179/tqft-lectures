@@ -1,5 +1,5 @@
 <article class="env-exercise" id="00DG">
-  <p><a class="environment-identifier" href="/tag/00DG">Exercise <span data-tag="00DG">18.6.1</span>.</a> Let $\mathcal{C}$ be a fusion category (not necessary pivotal), and let $E$ be defined by (<a href="/tag/00DD" data-tag="00DD">18.6.1</a>). </p>
+  <p><a class="environment-identifier" href="/tag/00DG">Exercise <span data-tag="00DG">18.6.1</span>.</a> Let $\mathcal{C}$ be a fusion category (not necessarily pivotal), and let $E$ be defined by (<a href="/tag/00DD" data-tag="00DD">18.6.1</a>). </p>
   <p><ol>
   <li><p>
 Show that $P(E)\simeq (D \otimes 1)E \simeq (1\otimes D^{-1})E$, where functor $D\colon \mathcal{C}\to \mathcal{C}$ is given by $D(X)=X^{**}$. 

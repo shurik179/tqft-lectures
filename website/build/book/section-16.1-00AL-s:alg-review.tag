@@ -4,16 +4,16 @@
 </p>
 <ul>
   <li><p>
-We start with the category $\mathbf{Vec}$ of $\mathbf{k}$-vector spaces and define the tensor product functor $\otimes \colon \mathbf{Vec}\times \mathbf{Vec}\to \mathbf{Vec}$ 
+We start with the category $\mathbf{Vec}$ of $\mathbf{k}$-vector spaces and define the tensor product functor $\otimes \colon \mathbf{Vec}\times \mathbf{Vec}\to \mathbf{Vec}$. 
 </p>
 </li><li><p>
 Next, we define an algebra $A$ as an object $A\in \mathbf{Vec}$ together with a morphism $m\colon A\otimes A\to A$ and an element $1\in A$ satisfying associativity and unit axioms. We also define the notion of morphisms between algebras. 
 </p>
 </li><li><p>
-We define the notion of left and right $A$-module and $A$-$B$-bimodules, together with module homomorphisms. 
+We define the notions of left and right $A$-modules and $A$-$B$-bimodules, together with module homomorphisms. 
 </p>
 </li><li><p>
-Finally, we define the notion of tensor product over an algebra: given right $A$-module $M$ and left $A$-module $N$, we define $M\otimes _ A N$ 
+Finally, we define the notion of tensor product over an algebra: given a right $A$-module $M$ and a left $A$-module $N$, we define $M\otimes _ A N$. 
 </p>
 </li>
 </ul>

@@ -1,0 +1,3 @@
+<article class="env-remark" id="00JT">
+  <p><a class="environment-identifier" href="/tag/00JT">Remark <span data-tag="00JT">18.2.3</span>.</a> If $\mathcal{C}$ is a fusion category which is pivotal but not necessarily spherical, we can still define its dimension by $\dim \mathcal{C}=\sum d_ X d_{X^*}$. Moreover, one can show that $|X|^2=d_ X d_{X^*}$ is independent of a choice of the pivotal structure and in fact can be defined without using pivotal structure at all (<span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.21</span>]</span>); thus, $\dim \mathcal{C}$ is well-defined for any fusion category. However, we will only be using it for spherical categories. </p>
+</article>

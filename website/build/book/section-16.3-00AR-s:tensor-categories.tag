@@ -52,17 +52,17 @@ Below are some examples of finite tensor categories.
 </p>
 <p>
 <article class="env-example" id="00AV">
-  <p><a class="environment-identifier" href="/tag/00AV">Example <span data-tag="00AV">16.3.1</span>.</a> The category $\mathbf{Vec_ f}$ of finite-dimensional vector spaces over $\mathbf{k}$ is a finite tensor category. This theory is the categorical analog of the trivial algebra $A=\mathbf{k}$. </p>
+  <p><a class="environment-identifier" href="/tag/00AV">Example <span data-tag="00AV">16.3.1</span>.</a> The category $\mathbf{Vec_ f}$ of finite-dimensional vector spaces over $\mathbf{k}$ is a finite tensor category. This category is the categorical analog of the trivial algebra $A=\mathbf{k}$. </p>
 </article> 
 </p>
 <p>
 <article class="env-example" id="00AW">
-  <p><a class="environment-identifier" href="/tag/00AW">Example <span data-tag="00AW">16.3.2</span>.</a> Let $G$ be a finite group. The category $\operatorname{Rep}G$ of finite-dimensional representations of $G$ is a finite tensor category. </p>
-</article> Note that if we replaced finite group by a compact group, the resulting category would not be finite. 
+  <p><a class="environment-identifier" href="/tag/00AW">Example <span data-tag="00AW">16.3.2</span>.</a> Let $G$ be a finite group. The category $\operatorname{Rep}G$ of finite-dimensional representations of $G$ over $\mathbf{k}$ is a finite tensor category. </p>
+</article> Note that if we replaced a finite group by a compact group, the resulting category would not be finite. 
 </p>
 <p>
 <article class="env-example" id="00AX">
-  <p><a class="environment-identifier" href="/tag/00AX">Example <span data-tag="00AX">16.3.3</span>.</a> Let $H$ be a finite-dimensional Hopf algebra. Then category of finite-dimensional $H$-modules is a finite tensor category. </p>
+  <p><a class="environment-identifier" href="/tag/00AX">Example <span data-tag="00AX">16.3.3</span>.</a> Let $H$ be a finite-dimensional Hopf algebra. Then the category of finite-dimensional $H$-modules is a finite tensor category. </p>
 </article> 
 </p>
 <p>
@@ -71,5 +71,5 @@ Below are some examples of finite tensor categories.
 </article> 
 </p>
 <p>
-As for algebras, for finite tensor categories we have the notion of “opposite” multiplication: if $\mathcal{C}$ is a finite tensor category, we denote by $\mathcal{C}^{\mathrm{mp}}$ the same category but with opposite tensor product: $A\otimes ^{{\mathrm{mp}}} B=B \otimes A$. (Notation ${\mathrm{mp}}$ is an abbreviation for “monoidally opposite”; it should not be confused with $\mathcal{C}^{\mathrm{op}}$, which is obtained from $\mathcal{C}$ by reversing all arrows.) 
+As with algebras, for finite tensor categories we have the notion of “opposite” multiplication: if $\mathcal{C}$ is a finite tensor category, we denote by $\mathcal{C}^{\mathrm{mp}}$ the same category but with opposite tensor product: $A\otimes ^{{\mathrm{mp}}} B=B \otimes A$. (Notation ${\mathrm{mp}}$ is an abbreviation for “monoidally opposite”; it should not be confused with $\mathcal{C}^{\mathrm{op}}$, which is obtained from $\mathcal{C}$ by reversing all arrows.) 
 </p>

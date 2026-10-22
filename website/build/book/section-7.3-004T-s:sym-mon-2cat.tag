@@ -14,10 +14,10 @@ As with a usual monoidal category, the starting point is a tensor product functo
 when defining a monoid, we had a map of sets $M\times M \to M$ and we required $a(bc) = (ab)c$ 
 </p>
 </li><li><p>
-when defining a monoidal category, we had a functor $\otimes \colon \mathcal{C}\times \mathcal{C}\to \mathcal{C}$; the requirement $A\otimes (B \otimes C) = (A\otimes B) \otimes C$ does not make sense (objects in a category are never equal), so instead we introduced the associativity isomorphism $\alpha \colon (A\otimes B)\otimes C \to A\otimes (B \otimes C)$ and imposed an extra consistency relation, the pentagon axiom (which comes from trying to identify all 5 possible ways of bracketing the tensor product of 4 objects) 
+when defining a monoidal category, we had a functor $\otimes \colon \mathcal{C}\times \mathcal{C}\to \mathcal{C}$; the requirement $A\otimes (B \otimes C) = (A\otimes B) \otimes C$ does not make sense (objects in a category are rarely equal), so instead we introduced the associativity isomorphism $\alpha \colon (A\otimes B)\otimes C \to A\otimes (B \otimes C)$ and imposed an extra consistency relation, the pentagon axiom (which comes from trying to identify all 5 possible ways of bracketing the tensor product of 4 objects) 
 </p>
 </li><li><p>
-now, in a 2-category, we need to have the tensor product functor and the associativity isomorphism $\alpha $. But now each side of the pentagon axiom is a composition of 1-morphisms. By the same logic, it is meaningless to require that this diagram is commutative — 1-morphisms in a 2-category are rarely equal, just isomorphic. Thus, we need to provide a 2-isomorphism $\pi $ between the two sides of the pentagon diagram; we will call it “pentagrammator”. 
+now, in a monoidal 2-category, we need to have the tensor product functor and the associativity isomorphism $\alpha $. But now each side of the pentagon axiom is a composition of 1-morphisms. By the same logic, it is meaningless to require that this diagram is commutative — 1-morphisms in a 2-category are rarely equal, just isomorphic. Thus, we need to provide a 2-isomorphism $\pi $ between the two sides of the pentagon diagram; we will call it “pentagonator”. 
 </p>
 </li>
 </ul>
@@ -26,7 +26,7 @@ now, in a 2-category, we need to have the tensor product functor and the associa
     <div class="centered"><img class="includegraphics" src="/static/figures/c7-fig06.svg"></div>
 </div>
 <p>
-The so-defined pentagrammator must itself satisfy some compatibility conditions. Not surprisingly, it comes from a cell of dimension 3 in Stasheff's associahedron $K_5$ (see Remark&#160;<a href="/tag/000N" data-tag="000N">2.3.1</a>). Recall that this polyhedron has 14 vertices, corresponding to 14 bracketings of the tensor product of 5 objects; edges of $K_5$ correspond to application of associativity isomorphisms, and 2-cells correspond to pentagon axiom and functoriality relation. As discussed before, the MacLane coherence axiom for monoidal categoires implies that the 2-skeleton of $K_5$ is simply-connected. In fact, it is homeomorphic to a 2-sphere: $K_5$ is topologically a 3-ball, and the 2-skeleton is the boundary of that ball. 
+The so-defined pentagonator must itself satisfy some compatibility conditions. Not surprisingly, it comes from a cell of dimension 3 in Stasheff's associahedron $K_5$ (see Remark&#160;<a href="/tag/000N" data-tag="000N">2.3.1</a>). Recall that this polyhedron has 14 vertices, corresponding to 14 bracketings of the tensor product of 5 objects; edges of $K_5$ correspond to applications of associativity isomorphisms, and 2-cells correspond to pentagon axioms and functoriality relations. As discussed before, Mac Lane's coherence theorem for monoidal categories implies that the 2-skeleton of $K_5$ is simply connected. In fact, it is homeomorphic to a 2-sphere: $K_5$ is topologically a 3-ball, and the 2-skeleton is the boundary of that ball. 
 </p>
 <p>
 We now add a relation corresponding to the single 3-cell in $K_5$; this relation has the form 
@@ -35,7 +35,7 @@ We now add a relation corresponding to the single 3-cell in $K_5$; this relation
   \begin{align*} & \text{(composition of 2-morphisms in the 2-cells in the upper hemisphere)}\\ &  \qquad = \text{(composition of 2-morphisms in the 2-cells in the lower hemisphere)}. \end{align*}
 </div>
 <p>
-This gives us a consistency relation for the pentagrammator 2-morphism, called the <em>associahedron</em> equation. To give you some idea of what it looks like, Figure&#160;<a href="/tag/004U" data-tag="004U">7.3.1</a> shows the pasting diagram for one side of the associahedron equation, which corresponds to the upper hemisphere in the 14-vertex 3-cell. The lower side is similar. (This diagram is copied from <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>, <span class="postnote">Appendix C</span>]</span>; he uses $a$ instead of $\alpha $ for the associativity 1-morphism.) 
+This gives us a consistency relation for the pentagonator 2-morphism, called the <em>associahedron</em> equation. To give you some idea of what it looks like, Figure&#160;<a href="/tag/004U" data-tag="004U">7.3.1</a> shows the pasting diagram for one side of the associahedron equation, which corresponds to the upper hemisphere in the 14-vertex 3-cell. The lower side is similar. (This diagram is copied from <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>, <span class="postnote">Appendix C</span>]</span>; he uses $a$ instead of $\alpha $ for the associativity 1-morphism.) 
 </p>
 <figure class="figure">
   <p>
@@ -59,6 +59,40 @@ We will not be providing any details of this, referring the reader to <span clas
 </p>
 <p>
 <article class="env-remark" id="">
-  <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">7.3.1</span>.</a>Recall that a monoidal category $\mathcal{C}$ is essentially the same as a weak 2-category $\mathcal{B}\mathcal{C}$ with one object. Similarly, a monoidal 2-category is the same as a weak 3-category with one object; the associahedron equation is a special case of a consistency equation for associativity of composition of 1-morphisms in a 3-category. </p>
+  <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">7.3.1</span>.</a>Recall that a monoidal category $\mathcal{C}$ is essentially the same as a weak 2-category $\mathcal{B}\mathcal{C}$ with one object (see Example&#160;<a href="/tag/004N" data-tag="004N">7.2.2</a>). Similarly, a monoidal 2-category is the same as a weak 3-category with one object; the associahedron equation is a special case of a consistency equation for associativity of composition of 1-morphisms in a 3-category. </p>
 </article> 
+</p>
+<p>
+Recall that in the case of usual monoidal categories, we were frequently using graphical language, illustrating morphisms between tensor products of objects by diagrams, see Convention&#160;<a href="/tag/000W" data-tag="000W">2.3.1</a>. For monoidal 2-categories, we will extend this convention. 
+</p>
+<p>
+<article class="env-convention" id="00J3">
+  <p><a class="environment-identifier" href="/tag/00J3">Convention <span data-tag="00J3">7.3.1</span>.</a> We will illustrate 1- and 2-morphisms in a monoidal 2-category by diagrams in 3d as follows, see Figure&#160;<a href="/tag/00J4" data-tag="00J4">7.3.2</a>: </p>
+  <p><ul>
+  <li><p>
+1-morphisms are depicted horizontally ($x$-adirection), going from right to left 
+</p>
+</li><li><p>
+2-morphisms are depicted vertically ($z$-direction), going top to bottom 
+</p>
+</li><li><p>
+tensor products are in the direction perpendicular to the plane of the paper ($y$-direction) 
+</p>
+</li>
+</ul></p>
+</article> Of course, since the printed version of the book is printed on 2-dimensional paper, we will project these diagrams to two dimensions. 
+</p>
+<figure class="figure">
+  <p>
+ <img class="includegraphics" src="/static/figures/c7-fig08.svg" /> &#8195;&#8195;<img class="includegraphics" src="/static/figures/c7-fig09.svg" /> 
+</p>
+<figcaption class="figcaption">Figure 7.3.2. Convention for diagrams in monoidal 2-categories. Diagram on the right shows 2-morphism $f\implies g$ where $f,g$ are 1-morphisms $A\to B_1\otimes B_2$</figcaption>
+
+
+</figure>
+<p>
+Note that different references use different conventions, so care should be taken when combining results from different sources. 
+</p>
+<p>
+So far we have only discussed the monoidal structure. A braiding on a monoidal 2-category is an equivalence $c_{A,B}\colon A\otimes B\to B\otimes A$, natural up to isomorphism, together with 2-isomorphisms filling the two hexagon diagrams; a symmetric structure requires, in addition, a 2-isomorphism $c_{B,A}\circ c_{A,B}\simeq 1$ (called the <em>syllepsis</em>) and further coherence relations. Writing all of this out takes several pages; the complete definition can be found in <span class="cite">[<a href="/bibliography/schommer-pries">SP2009</a>, <span class="postnote">Appendix C</span>]</span>, and <span class="cite">[<a href="/bibliography/shulman">Shu2010</a>]</span> gives a practical way of constructing such structures. In the language of the remark above, monoidal, braided, and symmetric monoidal 2-categories correspond to 3-, 4-, and higher categories with only one object, one 1-morphism, and so on, as in the “periodic table” of <span class="cite">[<a href="/bibliography/baez-dolan-tqft">BD1995</a>]</span>; see also <span class="cite">[<a href="/bibliography/gordon-power-street">GPS1995</a>]</span> for the theory of tricategories. 
 </p>

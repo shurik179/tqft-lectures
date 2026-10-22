@@ -88,27 +88,18 @@ It is an easy exercise to show that for an algebra described in Theorem&#160;<a 
   \begin{align*}  (b\lambda ) (m) &  = \lambda (mb),\qquad \lambda \in M^*, m\in M\\  (\lambda a) (m) & = \lambda (am). \end{align*}
 </div>
   <p> In particular, the dual of an $A$-bimodule is again an $A$-bimodule. </p>
-  <p>Let $A$ be a symmetric Frobenius algebra. </p>
-  <p><ol>
-  <li><p>
-Show that the map $A\to A^*\colon a\mapsto (a, -)$ is a morphism of $A$-bimodules. 
-</p>
-</li><li><p>
-More generally, let $M$ be a finite-dimensional left $A$-module. Let $M^\vee =\operatorname{Hom}_ A(M, A)$; it has a natural structure of a right $A$-module. Show that then the map below is an isomorphism of right $A$-modules: 
-</p>
-<div class="equation">
-  \begin{align*}  M^\vee & \to M^*\\  f& \mapsto \varepsilon (f(-)), \end{align*}
+  <p>Let $A$ be a symmetric Frobenius algebra. Show that $a\mapsto (a, -)$ defines an isomorphism of $A$-bimodules $A\to A^*$. </p>
+</article> <article class="env-exercise" id="00HZ">
+  <p><a class="environment-identifier" href="/tag/00HZ">Exercise <span data-tag="00HZ">5.2.2</span>.</a> Let $A$, $B$ be associative algebras over $\mathbf{k}$. Let $M$ be a finite-dimensional $A$-$B$-bimodule, and let $M^*$ be the dual vector space; by the previous exercise, $M^*$ is then a $B$-$A$-bimodule. Let $m_ i$, $m^ i$ be dual bases in $M$, $M^*$. Prove that the element </p>
+  <div class="equation">
+  \[  C=\sum m_ i\otimes m^ i \in M\otimes M^*  \]
 </div>
-<p>
- and the inverse is given by 
-</p>
-<div class="equation">
-  \begin{align*}  M^* & \to M^\vee \\  \lambda & \mapsto \sum \lambda (x_ im)x^ i, \end{align*}
+  <p> is bicentral: for any $a\in A$, $b\in B$, we have </p>
+  <div class="equation">
+  \begin{align*} & \sum (am_ i)\otimes m^ i= \sum m_ i \otimes (m^ ia),\\ & \sum m_ ib\otimes m^ i = \sum m_ i\otimes bm^ i. \end{align*}
 </div>
-<p>
- where $x_ i, x^ i$ are as in (<a href="/tag/0032" data-tag="0032">5.1.4</a>). 
+</article> 
 </p>
-</li>
-</ol></p>
-</article> <br /> 
+<p>
+<br /> 
 </p>

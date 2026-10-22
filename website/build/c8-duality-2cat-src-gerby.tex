@@ -8,7 +8,7 @@ notion of left and right duals. We will now extend this notion to objects and
 defining a monoidal structure on $\calC$; duality for 1-morphisms (also known as
 adjunction) can be defined in any 2-category.
 
-Throughout this section $\calC$ is a weak 2-category.
+Throughout this chapter, $\calC$ is a weak 2-category.
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Adjunction for 1-morphisms}\label{s:adjunction}
 \begin{definition}\label{d:adjunction}\index{adjunction!in 2-category}
@@ -24,10 +24,10 @@ Throughout this section $\calC$ is a weak 2-category.
     \begin{aligned}
       &(f\xto{} f \circ 1_X \xto{1_f\circ \eta}
         f\circ g\circ f \xto{\eps \circ 1}
-        f\circ 1_Y \xto{} f)=1_f\\
+        1_Y\circ f \xto{} f)=1_f\\
       &(g\xto{}  1_X \circ g \xto{\eta\circ 1_g}
         g\circ f\circ g \xto{1 \circ \eps}
-        1_X\circ g \xto{} g)=1_g
+        g\circ 1_Y \xto{} g)=1_g
     \end{aligned}
   \end{equation}
 
@@ -40,7 +40,8 @@ Throughout this section $\calC$ is a weak 2-category.
 \end{definition}
 
 To understand the adjunction equations, we can use pasting diagrams to describe
-the 2-morphisms in the left-hand side of these equations:
+the 2-morphisms in the left-hand side of these equations (as before, in our
+diagrams the 1-morphisms go from right to left):
 
 \includegraphics{figures/c8-fig01.svg}
 \qquad
@@ -63,7 +64,7 @@ graphical depiction.
 \begin{figure}[ht]
   \begin{center}
     \includegraphics{figures/c8-fig04.svg}
-    \caption{Adjunction equations via string diagrams}
+    \caption{Adjunction equations via string diagrams.}
     \label{f:AdjunctionStringDiagram}
   \end{center}
 \end{figure}
@@ -72,36 +73,36 @@ The definition of adjunction given above generalizes two well-known examples:
 duality in a monoidal category and adjunction of functors.
 
 \begin{example}\label{x:adjunction-monoidal}
-  Let $\calC$ be a monoidal category, and let $B\calC$ be the corresponding
+  Let $\calC$ be a monoidal category, and let $\calB\calC$ be the corresponding
   2-category with one object as defined in \exref{x:BC}. Then the definition of
-  adjunction for 1-morphisms in $B\calC$ coincides with the notion of dual pairs
-  of objects in $\calC$: $A\dashv B$ as 1-morphisms in $B\calC$ if and only if
-  $B$ is the right dual of $A$ in $\calC$.
+  adjunction for 1-morphisms in $\calB\calC$ coincides with the notion of dual
+  pairs of objects in $\calC$: $A\dashv B$ as 1-morphisms in $\calB\calC$ if and
+  only if $B$ is the right dual of $A$ in $\calC$.
 \end{example}
 
 \begin{theorem}\label{t:adjunction-cat}\index{adjunction!for functors}
-  Let $\cat$ be the 2-category of small categories. Let $f\colon \calC\to
-  \calD$, $g\colon \calD\to \calC$ be 1-morphisms in $\cat$ \textup{(}i.e., functors
-  between the corresponding categories\textup{)}. Then defining adjunction data
-  $\eta, \eps$ as in \deref{d:adjunction} is equivalent to defining
-  a functorial isomorphism
+  Let $\cat$ be the 2-category of small categories. Let
+  $f\colon \calC\to \calD$, $g\colon \calD\to \calC$ be 1-morphisms in $\cat$
+  \textup{(}i.e., functors between the corresponding categories\textup{)}. Then
+  defining adjunction data $\eta, \eps$ as in \deref{d:adjunction} is equivalent
+  to defining a functorial isomorphism
   \begin{equation}\label{e:adjunction-cat}
     \Hom_{\calD}(f(-), -)\simeq \Hom_{\calC}(-, g(-)).
   \end{equation}
 \end{theorem}
-\begin{proof}
-  (Sketch of proof)
-
+\begin{proof}[Sketch of proof]
   Suppose we are given a functorial isomorphism \eqref{e:adjunction-cat}. Then
-  for any object $c\in \calC$, we have isomorphism $\Hom_{\calD}(f(c),
-  f(c))\simeq \Hom_{\calC}(c, g(f(c)))$. In particular, applying it to the
-  identity morphism $1_{f(c)}$, we get a canonical element $\eta\in \Hom(c,
-  g(f(c)))$, or equivalently, a functorial morphism $\id_{\calC}\to g\circ f$,
-  which can be used as the unit of adjunction as in \deref{d:adjunction}.
-  Similarly we get a functorial morphism $\eps\colon fg(d)\to d$, which is the
-  counit of adjunction. The adjunction relations shown in
-  \firef{f:AdjunctionStringDiagram} follow from the functoriality of
-  \eqref{e:adjunction-cat}.
+  for any object $c\in \calC$, we have an isomorphism
+  $$
+    \Hom_{\calD}(f(c), f(c))\simeq \Hom_{\calC}(c, g(f(c))).
+  $$
+  In particular, applying it to the identity morphism $1_{f(c)}$, we get a
+  canonical element $\eta\in \Hom(c, g(f(c)))$, or equivalently, a functorial
+  morphism $\id_{\calC}\to g\circ f$, which can be used as the unit of
+  adjunction as in \deref{d:adjunction}. Similarly we get a functorial morphism
+  $\eps\colon fg(d)\to d$, which is the counit of adjunction. The adjunction
+  relations shown in \firef{f:AdjunctionStringDiagram} follow from the
+  functoriality of \eqref{e:adjunction-cat}.
 
   We leave the construction in the opposite direction as an exercise to the
   reader.
@@ -128,7 +129,7 @@ Adjoint functors between categories frequently appear as
   functor $F\colon \calC\to\sets$. This functor has a left adjoint
   $I\colon\sets\to \calC$; namely, $I(S)$ is the abelian group freely generated
   by elements of $S$. Again, we take it as the definition of ``freely
-  generated''; the nontrivial fact is that such a left adjoint exists.
+  generated''; the non-trivial fact is that such a left adjoint exists.
 \end{example}
 
 
@@ -136,13 +137,13 @@ Returning to adjunction in an arbitrary 2-category $\calC$,
 here are some useful results about adjunctions.
 
 \begin{lemma}\label{l:adjunction-unique}
-  Let $f\colon X\to Y$ be a 1-morphism in a weak 2-category $\calC$. Then
-  the remaining adjunction data, $g, \eta, \eps$ \textup{(}as in
-  \deref{d:adjunction}\textup{)}, if it exists, is unique up to unique isomorphism: if
-  $(f,g,\eta,\eps)$ and $(f, \tilde g, \tilde \eta, \tilde \eps)$ are two
-  different sets of adjunction data with the same $f$, then there is a
-  unique 2-morphism $\al\colon g\to \tilde g$ which makes the appropriate
-  diagrams commutative.
+  Let $f\colon X\to Y$ be a 1-morphism in a weak 2-category $\calC$. Then the
+  remaining adjunction data, $g, \eta, \eps$ \textup{(}as in
+  \deref{d:adjunction}\textup{)}, if it exists, is unique up to unique
+  isomorphism: if $(f,g,\eta,\eps)$ and
+  $(f, \tilde g, \tilde \eta, \tilde \eps)$ are two different sets of adjunction
+  data with the same $f$, then there is a unique 2-morphism
+  $\al\colon g\to \tilde g$ which makes the appropriate diagrams commutative.
 \end{lemma}
 We leave the proof as an exercise (see also \cite[Section IV.1]{mac-lane}).
 
@@ -184,15 +185,23 @@ an invertible morphism --- requiring that $fg=1_Y$ would be too strict, since
   $$
   \theta = (f\xto{ \al^{-1} \ccirc 1_f} fgf\xto{1_f\ccirc \be} f)
   $$
-  is an invertible 2-morphism $f\to f$. Thus, setting $\eta = (\theta^{-1}\ccirc
-  1_g) \al^{-1}$, $\eps = \be$ we see that the so-defined $\eta, \eps$ satisfy one
-  of the adjunction equations. In a similar way we can find $\eta', \eps$ which
-  satisfy the other adjunction equation. Now the result follows from
-  \leref{l:adjunction-unique2}.
+  is an invertible 2-morphism $f\to f$. Thus, setting
+  $\eta = (\theta^{-1}\ccirc 1_g) \al^{-1}$, $\eps = \be$ we see that the
+  so-defined $\eta, \eps$ satisfy one of the adjunction equations. In a similar
+  way we can find $\eta', \eps$ which satisfy the other adjunction equation. Now
+  the result follows from \leref{l:adjunction-unique2}.
 \end{proof}
 In other words, every equivalence can be upgraded to an adjoint equivalence.
 
-
+\begin{remark}\label{r:left-right-adjoints}
+  As in the case of duals in a monoidal category (compare with
+  \reref{r:left-right-duals}), even if a 1-morphism $f$ in a 2-category $\calC$
+  has both left and right adjoints, there is no reason to expect them to be
+  equal or even isomorphic. 2-categories where each 1-morphism has both left and
+  right adjoints, and we have an isomorphism between left and right adjoints
+  (satisfying suitable compatibility conditions), are called \emph{pivotal}; see
+  \reref{r:pivotal-2cat} for some references.
+\end{remark}
 
 %In a monoidal category, given an object $B$ which has a left dual $B^*$,
 %we have functorial isomiorphisms
@@ -208,6 +217,22 @@ In other words, every equivalence can be upgraded to an adjoint equivalence.
 %where $g^*$ is right adjoint of $g$.
 %
 %FIXME
+\begin{exercise}\label{ec:adjoint-composition}\par\noindent
+  \begin{enumerate}
+    \item Let $f_1\colon X \to Y$, $f_2\colon Y\to Z$ be 1-morphisms in a weak
+      2-category $\calC$. Assume that $f_1, f_2$ have right adjoints $g_1$,
+      $g_2$ respectively: $f_i\dashv g_i$. Prove that then the composition
+      $g_1g_2$ is a right adjoint of $f_2 f_1$:
+      $$
+         f_2f_1\dashv g_1g_2.
+      $$
+    \item Let $f\colon X\to Y$, $g\colon Y\to X$ be an adjoint pair of
+      1-morphisms in a weak 2-category $\calC$: $f\dashv g$. Let
+      $\ph \colon W\to X$ be an invertible 1-morphism. Prove that then
+      $f\ph \dashv \ph^{-1} g$.
+  \end{enumerate}
+\end{exercise}
+
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Dual objects in 2-categories}\label{s:coherent-dual-pair}
@@ -239,12 +264,12 @@ themselves should satisfy some compatibility relations. Following
 
 Let $zz_+$ be the ``double zigzag'' 1-morphism
 \begin{equation}\includegraphics{figures/c8-eqfig01.svg}\end{equation}
-(we have turned the picture 90 degrees counterclockwise, to match our
-convention that in 2-categories, 1-morphisms go ``from left to right'').
+(recall Convention~\ref{c:graphical-2monoidal}: 1-morphisms are shown
+going right to left, 2-morphisms, top to bottom).
 
 Then we have two different 2-morphisms $zz_+\to \ev$: $\al\otimes 1$, obtained
-by using $\al$ on the lower part of zigzag, and $1\otimes \be$, obtained by using
-$\be$ on the top part of zigzag (we leave it to the reader to write them
+by using $\al$ on the upper part of zigzag, and $1\otimes \be$, obtained by
+using $\be$ on the lower part of zigzag (we leave it to the reader to write them
 algebraically).
 
 It is natural to require that these 2-morphisms are equal:
@@ -253,8 +278,7 @@ Similarly, we can define a 1-morphism $zz_-\colon \one\to B\otimes A$ by the
 picture below
 \begin{center}\includegraphics{figures/c8-eqfig02.svg}\end{center}
 As with $zz_+$, there are two different 2-morphisms $zz_-\to \coev$, and we
-require that they
-are equal:
+require that they are equal:
 \begin{equation}\label{e:swallowtail2}\includegraphics{figures/c8-fig06.svg}\end{equation}
 We will call relations \eqref{e:swallowtail1}, \eqref{e:swallowtail2}
 \emph{swallowtail relations}\index{swallowtail relations}.
@@ -290,6 +314,7 @@ Thus, we are led to the following definition (we use the terminology of
   Then one can replace $\be$ by another
   2-isomorphism $\tilde \be$ so that
   $(A, B, \ev, \coev, \al, \tilde \be)$ is a coherent dual pair.
+  Moreover, this uniquely defines $\tilde\be$.
 \end{lemma}
 
 In other words, if you have any isomorphisms $z_A\to 1_A$, $z_B\to 1_B$,
@@ -302,15 +327,15 @@ property). We refer the reader to \cite[Theorem 2.7]{pstragowski} for
 details of the proof.
 
 Recall that for a weak 2-category $\calC$, we defined a (usual) category
-$h\calC$ by making 1-morphisms that were isomorphic in $\calC$ equal in
-$h\calC$, see \deref{d:hC}. Then \leref{l:dual-pair-upgrade} implies that
-any dual pair $(A,B, \ev, \coev)$ in $h\calC$ can be ``upgraded'' to a
-coherent dual pair in $\calC$. In particular, this implies the following.
+$h\calC$ so that morphisms in $h\calC$ are isomorphism classes of 1-morphisms in
+$\calC$, see \deref{d:hC}. Then \leref{l:dual-pair-upgrade} implies that any
+dual pair $(A,B, \ev, \coev)$ in $h\calC$ can be ``upgraded'' to a coherent dual
+pair in $\calC$. In particular, this implies the following.
 
 \begin{corollary}\label{c:dual-objects-2cat}
-  An object $A\in \calC$ has a right \textup{(}respectively, left\textup{)} dual in $\calC$
-  if and only if it has the right \textup{(}respectively, left\textup{)}
-  dual in the homotopy category $h\calC$.
+  An object $A\in \calC$ has a right \textup{(}respectively, left\textup{)} dual
+  in $\calC$ if and only if it has a right \textup{(}respectively,
+  left\textup{)} dual in the homotopy category $h\calC$.
 \end{corollary}
 
 We can also ask whether, for a given $A$, all coherent dual pairs
@@ -340,11 +365,11 @@ object $A\in \calC$ which has a right dual in $h\calC$.
 
 \begin{remark}
   In all our discussions in this section, we ignored associativity and unit
-  isomorphisms in the monoidal 2-category $\calC$. Technically speaking,
-  this is not correct, and we must include them. Unfortunately, if we do
-  that, all diagrams become hopelessly complicated --- for example, here is
-  the diagram of one of the swallowtail relations in all glorious detail, taken
-  from \cite{pstragowski}:
+  isomorphisms in the monoidal 2-category $\calC$. Technically speaking, this is
+  not correct, and we must include them. Unfortunately, if we do that, all
+  diagrams become hopelessly complicated --- for example, here is the diagram of
+  one of the swallowtail relations in all its glorious detail, taken from
+  \cite{pstragowski}:
 
   \includegraphics[width = 0.8\textwidth]{swallowtail.pdf}
 \end{remark}
@@ -374,15 +399,15 @@ have left and right adjoints. Moreover, the existence of adjoints for $\ev$
 implies the existence of adjoints for $\coev$ and vice versa.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-\section{Serre functor}\label{s:serre}
+\section{Serre automorphism}\label{s:serre}
 Let $\calC$ be a symmetric monoidal 2-category, and let $A$ be a fully
-dualizable object in $\calC$. Denote by $B=A^*$ the dual of $A$ and by
+dualizable object in $\calC$. Denote by $B={}^*A$ the dual of $A$ and by
 $\ev\colon A\otimes B\to \one$, $\coev\colon \one \to B\otimes A$ the
 corresponding evaluation and coevaluation morphisms.
 
-By the definition of a fully dualizable object, the morphism $\ev$ must have right and
-left adjoints, which we will denote by $\ev^R$, $\ev^L$ respectively. Both of
-them are morphisms $\one \to A\otimes B$; thus, we have adjunctions
+By the definition of a fully dualizable object, the morphism $\ev$ must have
+right and left adjoints, which we will denote by $\ev^R$, $\ev^L$ respectively.
+Both of them are morphisms $\one \to A\otimes B$; thus, we have adjunctions
 \begin{align*}
 &A\otimes B \xrightleftharpoons[\ev^R]{\ev}\one,\\
 &\one \xrightleftharpoons[\ev]{\ev^L}A \otimes B.
@@ -391,27 +416,62 @@ them are morphisms $\one \to A\otimes B$; thus, we have adjunctions
 It is natural to ask what is the relation between these adjoints and the
 coevaluation morphism $\coev\colon \one \to B \otimes A$. Note that here $A$ and
 $B$ go in the opposite order, but since $\calC$ is a symmetric monoidal
-category, we can use the commutativity isomorphism to exchange them, defining
-$\widetilde\coev = c_{B,A}\coev\colon \one \to A\otimes B$. It turns out that
-while in general, $\widetilde\coev$ is different from $\ev^L$, $\ev^R$, they can
-be related using the so-called \emph{Serre automorphism}.
+2-category, we can use the commutativity isomorphism to exchange them, defining
+$\tcoev = c_{B,A}\coev\colon \one \to A\otimes B$. It turns out that while in
+general, $\tcoev$ is different from $\ev^L$, $\ev^R$, they can be related using
+the so-called \emph{Serre automorphism}. It was introduced in
+\cite[Section 4.2]{lurie-cobordism}; our exposition follows
+\cite[Section 3.1]{pstragowski}.
 
 \begin{definition}\label{d:serre}\index{Serre automorphism}
-  Let $A$ be a fully dualizable object in $\calC$. The Serre morphism $S_A$ is the
-  1-morphism $A\to A$ defined by
+  Let $A$ be a fully dualizable object in $\calC$. The Serre automorphism $S_A$
+  is the 1-morphism $A\to A$ defined by
   \begin{equation}\label{e:serre-formula}
     S_A=\Bigl(
-     A\xto{1_A\otimes \ev^R} A\otimes A\otimes B \xto{c_{A,A}\otimes 1_B}
-     A\otimes A\otimes B \xto{1_A\otimes \ev} A
+     A\xto{\coev\otimes 1_A} B\otimes A\otimes A \xto{1_B\otimes c_{A,A}}
+     B\otimes A\otimes A \xto{\coev^L\otimes 1_A} A
          \Bigr).
    \end{equation}
-   Graphically, this composition is represented by the picture
-   \eqref{e:serre-picture} below:
+   Graphically, this composition is represented by the diagram
+   \eqref{e:serre-picture} below (remember that 1-morphisms go from right to
+   left, and tensor product goes from top to bottom):
+%   \begin{equation}
+%     \begin{tikzpicture}[thick, baseline=0, scale=0.9]
+%       %% Input A on the left
+%       \node[left] at (0,1) {$A$};
+%       %% Output A on the right
+%       \node[right] at (7,1) {$A$};
+%
+%       %% Input A goes from left to the braiding at x=2.8
+%       \draw (0,1) -- (2.8,1);
+%
+%       \draw (2, 0.4) arc (90:270:0.4);
+%       \node[left] at (1.55,0) {\small$\ev$};
+%
+%       %% new A continues from (2, 0.4) to braiding at x=2.8
+%       \draw (2, 0.4) -- (2.8, 0.4);
+%
+%       %% new B continues from (2,-0.4) to ev at x=5.2
+%       \draw (2, -0.4) -- (5.2, -0.4);
+%       \node[fill = white] at (3.6,-0.4) {$B$};
+%
+%       %% Braiding c_{A,A}: input A (y=1) crosses with new A (y=0.4)
+%       \draw (2.8, 1) to[out=0, in=180] (3.8, 0.4);  % input A goes down
+%       \draw (2.8, 0.4) to[out=0, in=180] (3.8, 1);  % new A goes up
+%
+%       %% After braiding: new A at y=1 (continues to output),
+%       %% input A at y=0.4 (continues to ev)
+%       \draw (3.8, 1) -- (7, 1);
+%       \draw (3.8, 0.4) -- (5.2, 0.4);
+%
+%       %% ev cup (closes input A with new B): opens at x=5.6
+%       \draw (5.2, 0.4) arc (90:-90:0.4);
+%       \node[right] at (5.65,0) {\small$\ev^R$};
+%     \end{tikzpicture}
+%   \end{equation}
+
    \begin{equation}\label{e:serre-picture}\includegraphics{figures/c8-fig07.svg}\end{equation}
-   where the input/output of $S_A$ are the two horizontal strands labeled $A$,
-   and the loop formed by $\ev^R$ and $\ev$ represents the auxiliary
-   $A\otimes B$ pair created and then annihilated; the crossing in the middle
-   is the symmetry isomorphism $c_{A,A}$.
+   where the crossing in the middle is the symmetry isomorphism $c_{A,A}$.
 \end{definition}
 
 \begin{remark}
@@ -422,41 +482,89 @@ be related using the so-called \emph{Serre automorphism}.
 
 
 \begin{theorem}\label{t:serre}
-  Let $A$ be a fully dualizable object in $\calC$ and let
-  $S_A\colon A\to A$ be the Serre morphism defined by \deref{d:serre}.
-   Then $S_A$ is invertible, and we have an isomorphism of 1-morphisms
+  Let $A$ be a fully dualizable object in $\calC$ and let $S_A\colon A\to A$ be
+  the Serre automorphism defined by \deref{d:serre}. Then $S_A$ is invertible,
+  with the inverse given by
+  \begin{center}\includegraphics{figures/c8-eqfig03.svg}\end{center}
+  and we have an isomorphism of 1-morphisms
    \begin{align*}
-   \ev^L&\simeq (S\otimes 1_B)  \widetilde \coev \\
-   \ev^R&\simeq (S^{-1}\otimes 1_B)\widetilde \coev.
+   \ev^L&\simeq (S_A^{-1}\otimes 1_B)  \widetilde \coev \\
+   \ev^R&\simeq (S_A\otimes 1_B)\widetilde \coev.
    \end{align*}
 \end{theorem}
-We refer the reader to \cite[Section 3.1]{pstragowski} for the proof.
+\begin{proof}[Sketch of proof]
+  We outline the proof, referring the reader to \cite[Section
+  3.1]{pstragowski} for details (note that he uses $L, R$ for our $A,B$ respectively).
+
+  First, recall the rigidity conditions \eqref{e:zigzags}:
+  \begin{center}\includegraphics{figures/c8-eqfig04.svg}\end{center}
+  By using \ecref{ec:adjoint-composition}, this implies similar isomorphisms for
+  $\ev^L, \coev^L$ (where $\coev^L$ is the left adjoint of $\coev$):
+  \begin{center}\includegraphics{figures/c8-eqfig05.svg}\end{center}
+
+  Using these isomorphisms and functoriality of $c_{X,Y}$, it is straightforward
+  to prove that $S_A S^{-1}_{A}\simeq 1_A$, $S^{-1}_A S_{A}\simeq 1_A$; it is
+  easiest to do that in the graphical language, by manipulating the diagrams.
+
+  In the same way, one proves
+  \begin{align*}
+    \ev^L&\simeq (S_A^{-1}\otimes 1_B)   \tcoev\\
+    \coev^L&\simeq \widetilde \ev (1_B\otimes S_A)
+  \end{align*}
+  where $\widetilde \ev = \ev\circ c_{B,A}\colon B\otimes A\to \one$. Rewriting
+  the last isomorphism in the form
+  $\widetilde \ev (1_B\otimes S_A)\dashv \coev$, and using the second part of
+  \ecref{ec:adjoint-composition} with $\ph=(1_B\otimes S_A^{-1})\circ
+  c_{A,B}\colon A\otimes B\to B\otimes A$, we get
+  $$
+  \ev\dashv ( S_A \otimes 1_B)\tcoev
+  $$
+  which is equivalent to $\ev^R\simeq ( S_A \otimes 1_B)\tcoev$.
+  \end{proof}
 
 In particular, this theorem implies that if the Serre automorphism is trivial
-(i.e., one has a 2-isomorphism $S_A\simeq 1_A$), then $\ev, \widetilde\coev$ are
+(i.e., one has a 2-isomorphism $S_A\simeq 1_A$), then $\ev, \tcoev$ are
 two-sided adjoints of each other. More precisely, a choice of an isomorphism
-$S_A\simeq 1_A$ defines the unit and counit of adjunctions $\ev\dashv
-\widetilde\coev$, $\widetilde\coev\dashv\ev$.
+$S_A\simeq 1_A$ defines the unit and counit of adjunctions $\ev\dashv \tcoev$,
+$\tcoev\dashv\ev$.
 
+\begin{definition}\label{d:calabi-yau}
+  Let $\calC$ be a symmetric monoidal 2-category. A
+  \emph{Calabi-Yau object}\index{Calabi-Yau object} in
+  $\calC$ is a fully dualizable object $A\in \calC$ together with a choice
+  of isomorphism $S_A\simeq 1_A$.
+\end{definition}
+\begin{remark}\label{r:calabi-yau}
+  This is slightly more restrictive than
+  \cite[Definition 4.2.6]{lurie-cobordism}: Lurie only requires $A$
+  to be dualizable, and not necessarily  fully dualizable.
+\end{remark}
+
+
+
+\begin{remark}\label{r:serre-LR}
+  We have defined $S_A, S_A^{-1}$ using left adjoint morphisms $\ev^L$,
+  $\coev^L$. Alternatively, one can also define them using $\ev^R$, $\coev^R$.
+\end{remark}
 
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Duality in $\Linlf$}\label{s:lin-duals}
 As the simplest example of duality in a 2-category, let us consider the
-2-category $\Linlf$ of locally finite $\kk$-linear  categories, introduced in
-\seref{s:deligne-product}. Recall that objects of that category are $\kk$-linear
-abelian categories such that all $\Hom$ spaces are finite-dimensional and every
-object has finite length. This 2-category has a natural symmetric monoidal
-structure, given by Deligne's product $\boxtimes$.
+2-category $\Linlf$ of locally finite $\kk$-linear categories, introduced in
+\seref{s:deligne-product}. Recall that objects of this 2-category are
+$\kk$-linear abelian categories such that all $\Hom$ spaces are
+finite-dimensional and every object has finite length. This 2-category has a
+natural symmetric monoidal structure, given by Deligne's product $\boxtimes$.
 
 Let us now analyze which objects of $\Linlf$ are rigid, i.e., for which
 categories $\calC$ there exist a category $\calD$ and functors
 \begin{align*}
   \eta&\colon \vecf \to \calD\boxtimes \calC\\
-  \epsilon&\colon \calC\boxtimes \calD\to \vecf
+  \eps&\colon \calC\boxtimes \calD\to \vecf
 \end{align*}
-satisfying the rigidity axioms. Clearly, defining the functor $\eta$ is equivalent
-to choosing an object
+satisfying the rigidity axioms. Clearly, defining the functor $\eta$ is
+equivalent to choosing an object
 $$
   e=\eta (\kk)=\bigoplus_{i=1}^k Y_i\boxtimes X_i\in \calD\boxtimes \calC
 $$
@@ -498,36 +606,37 @@ for every $X\in \calC$, $Y\in \calD$.
 
   First, finiteness easily follows from the observation that by
   \eqref{e:rigidity-lin}, any $X\in \calC$ is a subobject in a finite direct sum
-  of copies of $X_1, \dots, X_k$. Thus, the only simple objects that can appear
-  in the Jordan--H\"older series for $X$ are those simple objects that appear in
-  the Jordan--H\"older series for one of the $X_i$; which implies that there are only
-  finitely many of them.
+  of copies of $X_1, \dots, X_k$ (similar to the proof that a rigid object of
+  $\vect$ must be finite-dimensional, see \leref{l:rigidity_vect}). Thus, the
+  only simple objects that can appear in the Jordan--H\"older series for $X$ are
+  those simple objects that appear in the Jordan--H\"older series for one of the
+  $X_i$; this implies that there are only finitely many of them.
 
   To prove semisimplicity, let $0\to A_1\to A_2\to A_3\to 0$ be a short exact
   sequence in $\calC$. Using \eqref{e:rigidity-lin}, we can rewrite it as a
   short exact sequence
   $$
-  0 \to \bigoplus \eps(Y_i, A_1)\otimes X_i
-    \to \bigoplus \eps(Y_i, A_2)\otimes X_i
-    \to \bigoplus \eps(Y_i, A_3)\otimes X_i
+  0 \to \bigoplus \eps(A_1, Y_i)\otimes X_i
+    \to \bigoplus \eps(A_2, Y_i)\otimes X_i
+    \to \bigoplus \eps(A_3, Y_i)\otimes X_i
   \to 0.
   $$
   Since a direct sum of complexes is exact if and only if each summand is
   exact, this implies that each complex
   $$
   K_i = \Bigl(
-      0 \to  \eps(Y_i, A_1)\otimes X_i
-          \to  \eps(Y_i, A_2)\otimes X_i
-          \to \eps(Y_i, A_3)\otimes X_i
+      0 \to  \eps(A_1, Y_i)\otimes X_i
+          \to  \eps(A_2, Y_i)\otimes X_i
+          \to \eps(A_3, Y_i)\otimes X_i
         \to 0
         \Bigr)
   $$
   is exact. This in turn is equivalent to the requirement that the complex of
   vector spaces
   $$
-    0 \to  \eps(Y_i, A_1)
-            \to  \eps(Y_i, A_2)
-            \to \eps(Y_i, A_3)
+    0 \to  \eps(A_1, Y_i)
+            \to  \eps(A_2, Y_i)
+            \to \eps(A_3, Y_i)
     \to 0
   $$
   is exact. But each short exact sequence of vector spaces splits; thus, each
@@ -544,8 +653,9 @@ for every $X\in \calC$, $Y\in \calD$.
  smaller 2-category of \emph{finite} $\kk$-linear categories.
 
  \begin{definition}\label{d:finite}
-    A locally finite $\kk$-linear category $\calA$ is called \emph{finite}\index{category!finite} if
-    it satisfies the following additional conditions
+    A locally finite $\kk$-linear category $\calA$ is called
+    \emph{finite}\index{category!finite} if it satisfies the following
+    additional conditions:
     \begin{itemize}
       \item The set of isomorphism classes of simple objects in $\calA$ is
         finite.
@@ -570,9 +680,9 @@ not written down prior to this paper).
 \end{corollary}
 
 \begin{exercise}\label{ec:adjoint-semisimple}
-  Under the assumptions of \coref{c:adjoint-semisimple}, let $X_i$, $i=1, \dots,
-  n$ be simple objects of $\calC$ and $Y_j, j=1, \dots, m$ be simple objects of
-  $\calD$.
+  Under the assumptions of \coref{c:adjoint-semisimple}, let $X_i$,
+  $i=1, \dots, n$, be the simple objects of $\calC$ and $Y_j$, $j=1, \dots, m$,
+  the simple objects of $\calD$ (up to isomorphism).
 
   \begin{enumerate}
     \item Show that the category of functors $\Fun(\calC, \calD)$ is naturally

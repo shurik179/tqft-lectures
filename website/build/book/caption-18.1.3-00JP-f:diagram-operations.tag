@@ -1,0 +1,1 @@
+<figcaption class="figcaption">Figure 18.1.3. Composition and tensor product of diagrams.</figcaption>

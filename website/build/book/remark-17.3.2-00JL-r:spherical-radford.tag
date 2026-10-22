@@ -1,0 +1,3 @@
+<article class="env-remark" id="00JL">
+  <p><a class="environment-identifier" href="/tag/00JL">Remark <span data-tag="00JL">17.3.2</span>.</a> Let $\mathcal{C}$ be a pivotal fusion category. It can be shown that this pivotal structure is spherical if and only if $\delta ^2\colon V\to V^{****}$ coincides with the canonical isomorphism $V\xrightarrow {\sim }V^{****}$ mentioned in Remark&#160;<a href="/tag/00BV" data-tag="00BV">17.3.1</a>, see <span class="cite">[<a href="/bibliography/dsps-dualizable">DSPS2020</a>, <span class="postnote">Proposition 3.5.4</span>]</span>. </p>
+</article>

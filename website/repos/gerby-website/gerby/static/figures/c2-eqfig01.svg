@@ -23,7 +23,7 @@
 <use xlink:href="#glyph-0-0" x="6.670308" y="13.058761"/>
 </g>
 <g clip-path="url(#clip-0)">
-<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000908835 -0.000300926 L 0.000908835 -28.344901 C 0.000908835 -32.260725 3.171235 -35.434975 7.087059 -35.434975 C 10.998959 -35.434975 14.173209 -32.260725 14.173209 -28.344901 C 14.173209 -24.433001 17.347459 -21.258751 21.259359 -21.258751 C 25.175183 -21.258751 28.345509 -24.433001 28.345509 -28.344901 L 28.345509 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 10.38972, 14.620794)"/>
+<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 100%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.000908835 -0.000300926 L 0.000908835 -28.344901 C 0.000908835 -32.260725 3.171235 -35.434975 7.087059 -35.434975 C 10.998959 -35.434975 14.173209 -32.260725 14.173209 -28.344901 C 14.173209 -24.433001 17.347459 -21.258751 21.259359 -21.258751 C 25.175183 -21.258751 28.345509 -24.433001 28.345509 -28.344901 L 28.345509 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 10.38972, 14.620794)"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="48.864132" y="44.660822"/>
@@ -31,12 +31,12 @@
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-0" x="63.111591" y="13.058761"/>
 </g>
-<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.694033 -3.617926 L 56.694033 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 10.38972, 14.620794)"/>
+<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 100%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 56.694033 -3.617926 L 56.694033 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 10.38972, 14.620794)"/>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-1" x="138.037437" y="13.058761"/>
 </g>
 <g clip-path="url(#clip-1)">
-<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00168042 -0.000300926 L -0.00168042 -28.344901 C -0.00168042 -32.260725 -3.172007 -35.434975 -7.08783 -35.434975 C -10.999731 -35.434975 -14.17398 -32.260725 -14.17398 -28.344901 C -14.17398 -24.433001 -17.344307 -21.258751 -21.26013 -21.258751 C -25.172031 -21.258751 -28.34628 -24.433001 -28.34628 -28.344901 L -28.34628 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 142.048548, 14.620794)"/>
+<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 100%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M -0.00168042 -0.000300926 L -0.00168042 -28.344901 C -0.00168042 -32.260725 -3.172007 -35.434975 -7.08783 -35.434975 C -10.999731 -35.434975 -14.17398 -32.260725 -14.17398 -28.344901 C -14.17398 -24.433001 -17.344307 -21.258751 -21.26013 -21.258751 C -25.172031 -21.258751 -28.34628 -24.433001 -28.34628 -28.344901 L -28.34628 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 142.048548, 14.620794)"/>
 </g>
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-1-0" x="152.300825" y="44.660822"/>
@@ -44,5 +44,5 @@
 <g fill="rgb(0%, 0%, 0%)" fill-opacity="1">
 <use xlink:href="#glyph-0-1" x="166.258576" y="13.058761"/>
 </g>
-<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 0%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.346843 -3.617926 L 28.346843 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 142.048548, 14.620794)"/>
+<path fill="none" stroke-width="0.59776" stroke-linecap="butt" stroke-linejoin="miter" stroke="rgb(0%, 100%, 0%)" stroke-opacity="1" stroke-miterlimit="10" d="M 28.346843 -3.617926 L 28.346843 -56.693425 " transform="matrix(0.99556, 0, 0, -0.99556, 142.048548, 14.620794)"/>
 </svg>

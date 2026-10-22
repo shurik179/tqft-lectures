@@ -1,12 +1,12 @@
 \documentclass[border=3pt]{standalone}
 \input{figpre.tex}
 \begin{document}
-\begin{tikzcd}[column sep=5mm, row sep=large]
-          A\otimes B\otimes Z
-          \arrow[rr,"\ga_{A\otimes B}"]
-          \arrow[dr,"1_A\otimes \ga_B"']
-          && Z\otimes A\otimes B\\
-          & A\otimes Z\otimes B
-          \arrow[ur,"\ga_A\otimes 1_B"] &
-        \end{tikzcd}
+\begin{tikzpicture}[vcenter]
+          \node (a) at (-2.6,0) {$A\otimes B\otimes Z$};
+          \node (b) at (2.6,0) {$Z\otimes A\otimes B$};
+          \node (c) at (0,-1.5) {$A\otimes Z\otimes B$};
+          \draw[->] (a) -- node[above, scale=0.7] {$\ga_{A\otimes B}$} (b);
+          \draw[->] (a) -- node[below left, scale=0.7] {$1_A\otimes \ga_B$} (c);
+          \draw[->] (c) -- node[above left, scale=0.7] {$\ga_A\otimes 1_B$} (b);
+        \end{tikzpicture}
 \end{document}

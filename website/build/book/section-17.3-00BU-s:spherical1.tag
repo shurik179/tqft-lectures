@@ -10,14 +10,14 @@ FIXME: this section is a very rough draft
 Recall that $\pi _1(\mathrm{SO}(3))=\mathbb {Z}_2$. Arguing the same way as in FIXME, we see that this shows that we must have an action of $\mathbb {Z}_2$ on $\mathbf{Tens}^{\mathrm{ss}}$; the action of generator of $\mathbb {Z}_2$ is called the <em>Serre automorphism</em>. <span class="cite">[<a href="/bibliography/dsps-dualizable">DSPS2020</a>]</span> has a detailed description of this action in terms of framing. 
 </p>
 <p>
-It takes some time to unravel that definition, but the end result is that the Serre automorphism gives a twist: it sends a $\mathcal{C}$-$\mathcal{D}$ bimodule category $\mathcal{M}$ to the category ${}_{\langle rr&gt;}\mathcal{M}$, which is again a $\mathcal{C}$-$\mathcal{D}$ bimodule category. It coincides with $\mathcal{M}$ as abelian category, but now the right action of $\mathcal{C}$ is given by $c\times m\to c^{**}\otimes m$. 
+It takes some time to unravel that definition, but the end result is that the Serre automorphism gives a twist: it sends a $\mathcal{C}$-$\mathcal{D}$ bimodule category $\mathcal{M}$ to the category ${}_{\langle rr\rangle }\mathcal{M}$, which is again a $\mathcal{C}$-$\mathcal{D}$ bimodule category. It coincides with $\mathcal{M}$ as abelian category, but now the right action of $\mathcal{C}$ is given by $c\times m\to c^{**}\otimes m$. 
 </p>
 <p>
 This suggests that a homotopy fixed point for $\mathrm{SO}(3)$ action should be a fusion category $\mathcal{C}$ together with functorial isomorphism $c\to c^{**}$ (and possibly some other structures). 
 </p>
 <p>
 <article class="env-remark" id="00BV">
-  <p><a class="environment-identifier" href="/tag/00BV">Remark <span data-tag="00BV">17.3.1</span>.</a> These ideas suggest that in any fusion category there should be a natural isomorphism $c\to c^{****}$. This is indeed true, but highly non-trivial; see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Corollary 7.19.3</span>]</span>. It is closely related with classical result of Radford that in a finite-dimensional Hopf algebra, fourth power of antipode is an inner automorphism. We refer the reader to <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.19</span>]</span> for discussion of this. </p>
+  <p><a class="environment-identifier" href="/tag/00BV">Remark <span data-tag="00BV">17.3.1</span>.</a> These ideas suggest that in any fusion category there should be a natural isomorphism $c\to c^{****}$. This is indeed true, but highly non-trivial; see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Corollary 7.19.3</span>]</span>. It is closely related to the classical result of Radford that in a finite-dimensional Hopf algebra, the fourth power of the antipode is an inner automorphism. We refer the reader to <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 7.19</span>]</span> for discussion of this. </p>
 </article> 
 </p>
 <p>
@@ -25,25 +25,25 @@ This naturally leads us to the following definition.
 </p>
 <p>
 <article class="env-definition" id="00BW">
-  <p><a class="environment-identifier" href="/tag/00BW">Definition <span data-tag="00BW">17.3.1</span>.</a> A <em>pivotal</em> category is a rigid monoidal category $\mathcal{C}$ together with a functorial isomorphism $\delta \colon X\to X^{**}$ such that $\delta _{X\otimes Y} = \delta _ X \otimes \delta _ Y$, $\delta _{\mathbf{1}}=1$. </p>
+  <p><a class="environment-identifier" href="/tag/00BW">Definition <span data-tag="00BW">17.3.1</span>.</a> A <em>pivotal</em> category is a rigid monoidal category $\mathcal{C}$ together with a functorial isomorphism $\delta \colon X\to X^{**}$ such that $\delta _{X\otimes Y} = \delta _ X \otimes \delta _ Y$. </p>
 </article> 
 </p>
 <p>
 <article class="env-example" id="00BX">
-  <p><a class="environment-identifier" href="/tag/00BX">Example <span data-tag="00BX">17.3.1</span>.</a> The category $\mathbf{Vec_ f}$ of finite-dimensional vector spaces has a canonical pivotal structure. Same holds for the category $\operatorname{Rep}G$ of finite-dimensional representations of a group $G$. </p>
+  <p><a class="environment-identifier" href="/tag/00BX">Example <span data-tag="00BX">17.3.1</span>.</a> The category $\mathbf{Vec_ f}$ of finite-dimensional vector spaces has a canonical pivotal structure. The same holds for the category $\operatorname{Rep}G$ of finite-dimensional representations of a group $G$. </p>
 </article> 
 </p>
 <p>
 <article class="env-exercise" id="00BY">
-  <p><a class="environment-identifier" href="/tag/00BY">Exercise <span data-tag="00BY">17.3.1</span>.</a> Show that $\delta $ is automatically compatible with duals:<br />$\delta _{X^*}=\bigl ((\delta _ X)^*\bigr )^{-1}$. </p>
+  <p><a class="environment-identifier" href="/tag/00BY">Exercise <span data-tag="00BY">17.3.1</span>.</a> Show that in a pivotal category, $\delta $ is automatically compatible with duals: $\delta _{X^*}=\bigl ((\delta _ X)^*\bigr )^{-1}$ where $\delta ^*$ is defined by Exercise&#160;<a href="/tag/001P" data-tag="001P">2.5.3</a>. </p>
 </article> 
 </p>
 <p>
-Note that pivotal structure is extra data: the same monoidal category can have more than one pivotal structure. It is currently unknown whether every fusion category admits at least one pivotal structure. 
+Note that a pivotal structure is extra data: the same monoidal category can have more than one pivotal structure. It is currently unknown whether every fusion category admits at least one pivotal structure. 
 </p>
 <p>
 <article class="env-example" id="00BZ">
-  <p><a class="environment-identifier" href="/tag/00BZ">Example <span data-tag="00BZ">17.3.2</span>.</a> Let $\mathcal{C}$ be the category of finite-dimensional representations of Lie algebra $\mathfrak {sl}(2,\mathbb {C})$. Define the pivotal structure by </p>
+  <p><a class="environment-identifier" href="/tag/00BZ">Example <span data-tag="00BZ">17.3.2</span>.</a> Let $\mathcal{C}$ be the category of finite-dimensional representations of the Lie algebra $\mathfrak {sl}(2,\mathbb {C})$. Define the pivotal structure by </p>
   <div class="equation">
   \[  \delta =\delta _0\circ z  \]
 </div>
@@ -55,24 +55,24 @@ Note that pivotal structure is extra data: the same monoidal category can have m
 
 & -1
 
-\end{pmatrix}\in \mathfrak {sl}(2)$; thus, $z=+1$ on irreducible representations with even highest weight (or integer spin) and $z=-1$ on representations wiht odd highest weight (half-integer spin). </p>
-  <p>This example might seem artificial, but in fact it (or rather similar pivotal structure for representations of the corresponding quantum group) frequently appears in the literature in implicit form. For example, in the standard definition of the Kauffman bracket invariant of links (see <span class="cite">[<a href="/bibliography/kauffman">Kau1987</a>]</span>), the invariant of the unknot is equal to $-(A^2+A^{-2})$, so even in the classical limit $A=1$, we get answer $-2$. The reason for that is that in fact that invariant can be described in terms of knot invariants coming from the category of representations of $U_ q\mathfrak {sl}(2)$ but with the pivotal structure defined as in this example. </p>
+\end{pmatrix}\in \mathfrak {sl}(2)$; thus, $z=+1$ on irreducible representations with even highest weight (or integer spin) and $z=-1$ on representations with odd highest weight (half-integer spin). </p>
+  <p>This example might seem artificial, but in fact it (or rather similar pivotal structure for representations of the corresponding quantum group) frequently appears in the literature in implicit form. For example, in the standard definition of the Kauffman bracket invariant of links (see <span class="cite">[<a href="/bibliography/kauffman">Kau1987</a>]</span>), the invariant of the unknot is equal to $-(A^2+A^{-2})$, so even in the classical limit $A=1$, we get the answer $-2$. The reason for that is that in fact that invariant can be described in terms of knot invariants coming from the category of representations of $U_ q\mathfrak {sl}(2)$ but with the pivotal structure defined as in this example. </p>
 </article> 
 </p>
 <p>
 The pivotal structure allows us to define a trace of an endomorphism. Recall that rigidity provides evaluation and coevaluation morphisms (see Section&#160;<a href="/tag/001A" data-tag="001A">3.2</a>) 
 </p>
 <div class="equation">
-  \[  \operatorname{ev}_ X\colon X^*\otimes X\to \mathbf{1},\qquad \operatorname{coev}_ X\colon \mathbf{1}\to X\otimes X^*,  \]
+  \[  \mathrm{ev}_ X\colon X^*\otimes X\to \mathbf{1},\qquad \mathrm{coev}_ X\colon \mathbf{1}\to X\otimes X^*,  \]
 </div>
 <p>
- and similarly $\operatorname{ev}_{X^*}\colon X^{**}\otimes X^*\to \mathbf{1}$, $\operatorname{coev}_{X^*}\colon \mathbf{1}\to X^*\otimes X^{**}$ for the dual object $X^*$. 
+ and similarly $\mathrm{ev}_{X^*}\colon X^{**}\otimes X^*\to \mathbf{1}$, $\mathrm{coev}_{X^*}\colon \mathbf{1}\to X^*\otimes X^{**}$ for the dual object $X^*$. 
 </p>
 <p>
 <article class="env-definition" id="00C0">
   <p><a class="environment-identifier" href="/tag/00C0">Definition <span data-tag="00C0">17.3.2</span>.</a> Let $\mathcal{C}$ be a pivotal category with pivotal structure $\delta _ X\colon X\xrightarrow {\sim }X^{**}$. For $f\in \operatorname{End}(X)$, the <em>left trace</em> and <em>right trace</em> $\operatorname{tr}^ L(f),\operatorname{tr}^ R(f)\in \operatorname{End}(\mathbf{1})$ are defined by </p>
   <div class="equation">
-  \begin{align*}  \operatorname{tr}^ L(f) & = \operatorname{ev}_{X^*}\circ \bigl ((\delta _ X\circ f)\otimes \operatorname{id}_{X^*}\bigr )\circ \operatorname{coev}_ X,\\  \operatorname{tr}^ R(f) & = \operatorname{ev}_ X\circ \bigl (\operatorname{id}_{X^*}\otimes (f\circ \delta _ X^{-1})\bigr )\circ \operatorname{coev}_{X^*}. \end{align*}
+  \begin{align*}  \operatorname{tr}^ L(f) & = \mathrm{ev}_{X^*}\circ \bigl ((\delta _ X\circ f)\otimes \operatorname{id}_{X^*}\bigr )\circ \mathrm{coev}_ X,\\  \operatorname{tr}^ R(f) & = \mathrm{ev}_ X\circ \bigl (\operatorname{id}_{X^*}\otimes (f\circ \delta _ X^{-1})\bigr )\circ \mathrm{coev}_{X^*}. \end{align*}
 </div>
   <p> (see Figure&#160;<a href="/tag/00C1" data-tag="00C1">17.3.1</a>). The <em>left</em> and <em>right dimensions</em> of $X$ are $\dim ^ L(X)=\operatorname{tr}^ L(\operatorname{id}_ X)$ and $\dim ^ R(X)=\operatorname{tr}^ R(\operatorname{id}_ X)$. </p>
 </article> 
@@ -81,7 +81,7 @@ The pivotal structure allows us to define a trace of an endomorphism. Recall tha
   <p>
  <img class="includegraphics" src="/static/figures/c17-fig01.svg" /> &#8195;&#8195;<img class="includegraphics" src="/static/figures/c17-fig02.svg" /> 
 </p>
-<figcaption class="figcaption">Figure 17.3.1. Left and right traces; pivotal isomorphism $\delta _ X$ and its inverse are not shown.</figcaption>
+<figcaption class="figcaption">Figure 17.3.1. Left and right traces; pivotal isomorphism $\delta _ X$ and its inverse are suppressed in the picture.</figcaption>
 
 
 </figure>
@@ -120,22 +120,25 @@ The pivotal structure allows us to define a trace of an endomorphism. Recall tha
 <p>
 Note that it is immediate from Lemma&#160;<a href="/tag/00C2" data-tag="00C2">17.3.1</a> that in a spherical category, $\operatorname{tr}(f)=\operatorname{tr}(f^*)$; in particular, 
 </p>
-<div class="equation" >
-    <span class="equation-label">17.3.1</span>
-    <div>\begin{equation}  \dim (X)=\dim (X^*). \end{equation}</div>
+<div class="equation" id="00JK">
+    <span class="equation-label"><a href="/tag/00JK" data-tag="00JK">17.3.1</a></span>
+    <div>\begin{equation} \label{e:dim-dual} \dim (X)=\dim (X^*). \end{equation}</div>
 </div>
 <p>
-<article class="env-remark" id="">
-  <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">17.3.2</span>.</a>All known examples of pivotal categories are spherical. It is an open problem if there exist non-spherical pivotal categories. </p>
+ Moreover, it can be shown (see <span class="cite">[<a href="/bibliography/etingof-fusion">EGNO2015</a>, <span class="postnote">Section 4.7</span>]</span>) that the converse is also true: if $\delta $ is a pivotal structure such that for any object $X$, we have $\dim ^ L(X)=\dim ^ L(X^*)$, then $\delta $ is spherical. 
+</p>
+<p>
+<article class="env-remark" id="00JL">
+  <p><a class="environment-identifier" href="/tag/00JL">Remark <span data-tag="00JL">17.3.2</span>.</a> Let $\mathcal{C}$ be a pivotal fusion category. It can be shown that this pivotal structure is spherical if and only if $\delta ^2\colon V\to V^{****}$ coincides with the canonical isomorphism $V\xrightarrow {\sim }V^{****}$ mentioned in Remark&#160;<a href="/tag/00BV" data-tag="00BV">17.3.1</a>, see <span class="cite">[<a href="/bibliography/dsps-dualizable">DSPS2020</a>, <span class="postnote">Proposition 3.5.4</span>]</span>. </p>
 </article> 
 </p>
 <p>
-<article class="env-remark" id="">
-  <p><a class="environment-identifier" href="/tag/">Remark <span data-tag="">17.3.3</span>.</a>Let $\mathcal{C}$ be a pivotal fusion category. It can be shown that this pivotal structure is spherical if and only if $\delta ^2\colon V\to V^{****}$ coincides with the canonical isomorphism $V\xrightarrow {\sim }V^{****}$ mentioned in Remark&#160;<a href="/tag/00BV" data-tag="00BV">17.3.1</a>, see <span class="cite">[<a href="/bibliography/dsps-dualizable">DSPS2020</a>, <span class="postnote">Proposition 3.5.4</span>]</span>. </p>
-</article> 
-</p>
-<p>
-<article class="env-conjecture" id="">
-  <p><a class="environment-identifier" href="/tag/">Conjecture <span data-tag="">17.3.2</span>.</a>Homotopy fixed points of $\mathrm{SO}(3)$ action on $\mathbf{Tens}^{\mathrm{ss}}$ are spherical fusion categories. </p>
+<article class="env-conjecture" id="00JM">
+  <p><a class="environment-identifier" href="/tag/00JM">Conjecture <span data-tag="00JM">17.3.2</span>.</a> Homotopy fixed points of $\mathrm{SO}(3)$ action on $\mathbf{Tens}^{\mathrm{ss}}$ are spherical fusion categories. </p>
 </article> Reference: <span class="cite">[<a href="/bibliography/dsps-dualizable">DSPS2020</a>, <span class="postnote">Conjecture 3.5.10</span>]</span>. 
+</p>
+<p>
+<article class="env-remark" id="00JN">
+  <p><a class="environment-identifier" href="/tag/00JN">Remark <span data-tag="00JN">17.3.3</span>.</a> Above, we defined notions of pivotal and spherical structures on a monoidal category. Recalling that a monoidal category is the same as weak 2-category with a single object, it is natural to ask if these definitions can be generalized to more arbitrary weak 2-categories. As is common in this area, the answer is positive, but there are several subtly different versions. The first definition of a spherical 2-category appeared in <span class="cite">[<a href="/bibliography/mackaay-spherical">Mac1999</a>]</span>; for more recent work, check <span class="cite">[<a href="/bibliography/douglas-reutter">DR2018</a>]</span>, <span class="cite">[<a href="/bibliography/fuchs-galindo-jaklitsch-schweigert">FGJS2025</a>]</span>, and <span class="cite">[<a href="/bibliography/fuchs-schweigert-yang">FSY2025</a>]</span>. </p>
+</article> 
 </p>

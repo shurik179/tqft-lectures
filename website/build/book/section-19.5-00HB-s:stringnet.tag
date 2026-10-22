@@ -1,23 +1,23 @@
 <h2 id="s:stringnet" class="tex-section"><span data-tag="00HB">19.5</span> String-net model</h2>
 
 <p>
-In this section we look at a physics model which, in a certain limit, is described by Turaev–Viro TQFT. This model was introduced by Levin-Wen <span class="cite">[<a href="/bibliography/levin-wen">LW2005</a>]</span>, and is known as the string-net model. Roughly speaking, a state in this model consists of highly fluctuating “string-nets” on a closed surface $N$, which are colored graphs on $N$ modulo some local relations. The allowed graphs on these string-nets alongwith the local relations encode the data of a spherical fusion category $\mathcal{C}$. We will here outline the correspondence between the string-net model and Turaev–Viro TQFT. Formal details, including the most general proof for this correspondence can be found in <span class="cite">[<a href="/bibliography/kirillov-stringnet">Kir2011</a>]</span>. We also use this section to make some general comments about how TQFTs are viewed in relation to gapped quantum systems in physics. 
+In this section we look at a physics model which, in a certain limit, is described by Turaev–Viro TQFT. This model was introduced by Levin-Wen <span class="cite">[<a href="/bibliography/levin-wen">LW2005</a>]</span>, and is known as the string-net model. Roughly speaking, a state in this model consists of highly fluctuating “string-nets” on a closed 2d surface $M$, which are colored graphs on $N$ modulo some local relations. The allowed graphs on these string-nets alongwith the local relations encode the data of a spherical fusion category $\mathcal{C}$. We will here outline the correspondence between the string-net model and Turaev–Viro TQFT. Formal details, including the most general proof for this correspondence can be found in <span class="cite">[<a href="/bibliography/kirillov-stringnet">Kir2011</a>]</span>. We also use this section to make some general comments about how TQFTs are viewed in relation to gapped quantum systems in physics. 
 </p>
 <p>
 Using the Definition&#160;<a href="/tag/00GV" data-tag="00GV">18.5.1</a> of a colored graph, we denote 
 </p>
 <div class="equation">
-  \[  \mathrm{Graph}(N)=\text{set of all $\mathcal{C}$-colored graphs in $N$ }  \]
+  \[  \mathrm{Graph}(M)=\text{set of all $\mathcal{C}$-colored graphs in $M$ }  \]
 </div>
 <p>
 We can also consider formal linear combinations of colored graphs. We denote 
 </p>
 <div class="equation">
-  \[  \mathrm{VGraph}(N)=\text{formal linear combinations of graphs }\Gamma \in \mathrm{Graph}(N)  \]
+  \[  \mathrm{VGraph}(M)=\text{formal linear combinations of graphs }\Gamma \in \mathrm{Graph}(M)  \]
 </div>
 <p>
 <article class="env-definition" id="00HC">
-  <p><a class="environment-identifier" href="/tag/00HC">Definition <span data-tag="00HC">19.5.1</span>.</a> Let $D \in N$ be an embedded disk. We define a null graph $\boldsymbol {\Gamma } = c_1 \Gamma _1 + \cdots + c_ n \Gamma _ n \in \mathrm{VGraph}(N)$ to be a linear combination of clolored graphs in $N$ such that: </p>
+  <p><a class="environment-identifier" href="/tag/00HC">Definition <span data-tag="00HC">19.5.1</span>.</a> Let $D \in M$ be an embedded disk. We define a null graph $\boldsymbol {\Gamma } = c_1 \Gamma _1 + \cdots + c_ n \Gamma _ n \in \mathrm{VGraph}(M)$ to be a linear combination of clolored graphs in $M$ such that: </p>
   <p><ol>
   <li><p>
 $\Gamma $ is transerversal to $\partial D$ (i.e., no vertices of $\Gamma _ i$ are on the boundary of $D$ and edges of each $\Gamma _ i$ meet $\partial D$ transversally). 
@@ -37,11 +37,11 @@ The local relations ( adapted to our discussion ) are given in Figure&#160;<a hr
 </p>
 <p>
 <article class="env-definition" id="">
-  <p><a class="environment-identifier" href="/tag/">Definition <span data-tag="">19.5.2</span>.</a>Let $N$ be an oriented closed surface. The string-net space $H^{string}(N)$ is the quotient space </p>
+  <p><a class="environment-identifier" href="/tag/">Definition <span data-tag="">19.5.2</span>.</a>Let $M$ be an oriented closed surface. The string-net space $H^{string}(M)$ is the quotient space </p>
   <div class="equation">
-  \[  H^{string}(N) = \mathrm{VGraph}(N)/\mathrm{VGraph}_0(N)  \]
+  \[  H^{string}(M) = \mathrm{VGraph}(M)/\mathrm{VGraph}_0(M)  \]
 </div>
-  <p> where $\mathrm{VGraph}_0(N)$ is the subspace spanned by null graphs ( for all possible embedded disks $D \in N$). </p>
+  <p> where $\mathrm{VGraph}_0(M)$ is the subspace spanned by null graphs ( for all possible embedded disks $D \in M$). </p>
 </article> 
 </p>
 <p>
@@ -51,9 +51,9 @@ The correspondence between Turaev–Viro TQFT and string-net models is the follo
 <article class="env-theorem" id="00HD">
   <p><a class="environment-identifier" href="/tag/00HD">Theorem <span data-tag="00HD">19.5.1</span>.</a> Let $N$ be a closed oriented surface. Then one has a canonical isomorphism </p>
   <div class="equation">
-  \[  H^{string}(N) \simeq Z(N),  \]
+  \[  H^{string}(M) \simeq Z(M),  \]
 </div>
-  <p> where the Turaev–Viro functor $Z(N)$ was defined in Definition&#160;<a href="/tag/00GX" data-tag="00GX">19.2.4</a>. </p>
+  <p> where the Turaev–Viro functor $Z(M)$ was defined in Definition&#160;<a href="/tag/00GX" data-tag="00GX">19.2.4</a>. </p>
 </article> 
 </p>
 <p>
